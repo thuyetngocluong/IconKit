@@ -868,7 +868,7 @@ test('lucide: every module carries the ISC text and the NOTICE under a path uniq
   assert.ok(notice.includes(verbatim), 'the LICENSE of lucide-static is inside the NOTICE, verbatim (indented)')
 })
 
-test('lucide: the gallery index and catalog are generated for the pack', async () => {
+test('lucide: the gallery index and catalog are generated for the pack', () => {
   const { indexDir, assetsDir } = sampleDirs(ROOT)
   const index = indexSource(indexDir, 'GalleryLucideIndex.kt')
   assert.ok(index.includes(`import ${L.drawableNamespace}.R\n`))
@@ -1061,7 +1061,7 @@ test('heroicons: build scripts and licence files exist for every module (MIT, Ta
   assert.ok(notice.includes(verbatim), 'the LICENSE of the pinned heroicons package is inside the NOTICE, verbatim (indented)')
 })
 
-test('heroicons: the gallery index, packs list and catalog are generated for the pack', async () => {
+test('heroicons: the gallery index, packs list and catalog are generated for the pack', () => {
   const { indexDir, assetsDir } = sampleDirs(ROOT)
   for (const style of Object.keys(HSIZES)) {
     const index = indexSource(indexDir, `GalleryHeroicons${pascalCase(style)}Index.kt`)
@@ -1290,7 +1290,7 @@ test('phosphor: file counts, the core object and the Compose accessor', () => {
   assert.ok(kt.includes('name = "PhosphorIcons.Regular.Heart"'))
 })
 
-test('phosphor: the drawable and Compose size is 24 dp and the viewport is the 256 grid, in every file of every style', async () => {
+test('phosphor: the drawable and Compose size is 24 dp and the viewport is the 256 grid, in every file of every style', () => {
   assert.deepEqual(PSTYLES.map((s) => phosphor.sizeOf(s)), PSTYLES.map(() => PSIZE))
   for (const style of PSTYLES) {
     const sizes = new Set()
@@ -1540,7 +1540,7 @@ test('tabler: filled-and-stroked shapes keep both paints in both formats; the on
   for (const name of tabler.namesIn('filled')) assert.ok(!/android:(fill|stroke)Alpha=/.test(tDrawable('filled', name)) && !/(fill|stroke)Alpha = /.test(tCompose('filled', name)), name)
 })
 
-test('tabler: filled uses the even-odd fill rule where upstream does', async () => {
+test('tabler: filled uses the even-odd fill rule where upstream does', () => {
   assert.ok(tDrawable('filled', 'parking').includes('android:fillType="evenOdd"'))
   assert.ok(tCompose('filled', 'parking').includes('PathFillType.EvenOdd'))
 })
@@ -1796,7 +1796,7 @@ test('bootstrap: fill-only output, a constant opacity on one icon only, even-odd
   assert.ok(withEvenOdd.length > 300)
 })
 
-test('bootstrap: an outline icon and its -fill twin are two separate drawables and accessors', async () => {
+test('bootstrap: an outline icon and its -fill twin are two separate drawables and accessors', () => {
   assert.equal(bootstrap.fillTwinOf('heart'), 'heart-fill')
   for (const [outline, filled] of bootstrap.twinPairs.slice(0, 50)) {
     assert.notEqual(bDrawable(outline), bDrawable(filled), `${outline} and ${filled} differ`)
@@ -2007,7 +2007,7 @@ test('material: fill-only output with the one fill paint, no stroke, no alpha, n
   assert.deepEqual(evenOdd, upstream, 'the even-odd rule reaches the drawable exactly where upstream has it (none in the current source)')
 })
 
-test('material: the source files have no paint, so the generated paint is the tint colour: black at full alpha', async () => {
+test('material: the source files have no paint, so the generated paint is the tint colour: black at full alpha', () => {
   const xml = noComments(mDrawable('outlined', 'home'))
   assert.ok(xml.includes('android:fillColor="#FF000000"') && !xml.includes('fillAlpha'))
   assert.ok(!material.readSvg('home', 'outlined').includes('fill='), 'upstream really has no fill attribute')

@@ -757,6 +757,7 @@ Verified, and how:
 - **Rendering parity**: for every Material Symbols icon and style, the generated SVG, VectorDrawable/Compose and web output are compared with the upstream drawing at three targets, with a deliberately wrong translation as a negative control that the check must catch. The other packs are covered by per-pack render and structure tests in `tools/test`.
 - **Real builds**: the Swift package builds with `swift build` and `xcodebuild` for the iOS Simulator, and a throwaway package that depends on the Git URL of this repository resolves and builds; the Android libraries build, publish, and are consumed by a throwaway Gradle app in debug and release with R8; the web packages are packed, installed from the tarball and bundled in a throwaway project.
 - **Environments**: the iOS Simulator, an Android emulator and Google Chrome.
+- **CI**: the workflow in `.github/workflows` runs on GitHub for every push and pull request. On Linux it regenerates everything from a fresh clone and compares the result with the committed files byte for byte, checks that a second run writes nothing, and runs the Node tests in five shards; on a macOS runner it runs the Swift tests through `xcodebuild`. The badge at the top of this page shows the state of the latest run.
 
 Not verified:
 
@@ -765,7 +766,6 @@ Not verified:
 - **Browsers other than Chrome.** Safari, Firefox and other engines were not tried.
 - **VoiceOver and TalkBack speech.** Tests check the accessibility label strings; nobody listened to a screen reader read them.
 - **Registries.** Nothing is published to a registry, so `npm install` and a Maven Central dependency are untested. The Claude Code plugin install, `npx skills add` and the Gemini and Codex install paths are checked against their documentation only.
-- **CI.** The workflow in `.github/workflows` runs on GitHub for every push and pull request: generation is reproducible on Linux (a fresh clone regenerates the committed files byte for byte), the Node tests pass there in five shards, and the Swift tests pass on the macOS runner through `xcodebuild`.
 - **Node 18** for the skill CLI (the script declares it; Node 22 is what was run).
 - **The licence of the Material Symbols tag and category data** (see [Licences](#licences-attribution-and-trademarks)).
 

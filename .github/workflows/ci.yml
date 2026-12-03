@@ -76,7 +76,7 @@ jobs:
       - run: node tools/cli.mjs lint-search
 
   # The default test suite (`pnpm test`), split over several runners. One test file can take
-  # several GB of memory on Linux (web.test.mjs: close to 7 GB), so the files of a shard run one at a
+  # several GB of memory on Linux, so the files of a shard run one at a
   # time (--test-concurrency=1) and the heavy files get a runner each. Locally `pnpm test` runs them all at once.
   # Opt-in consumer builds (ICONKIT_SWIFT, ICONKIT_ANDROID_CONSUMER, ICONKIT_WEB_CONSUMER) stay off here.
   test:
