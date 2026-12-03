@@ -61,7 +61,7 @@ targets: [
 ]
 ```
 
-This is the exact form `icons.mjs get ... --platform swiftui` prints: `apple/Sources` is committed, so the package resolves as soon as the Git URL and the `0.1.0` tag exist, with nothing to build first. A published SwiftPM tag has not actually been resolved from this repository yet (see [Verified and not verified](#verified-and-not-verified)); until the tag is pushed, use `branch: "main"` or a local clone with `.package(path: "../IconKit")`.
+This is the exact form `icons.mjs get ... --platform swiftui` prints: `apple/Sources` is committed, so the package resolves from the Git URL and the `0.1.0` tag with nothing to build first. To follow unreleased changes use `branch: "main"`, or a local clone with `.package(path: "../IconKit")`.
 
 **Size of the first resolve.** SwiftPM clones the whole repository. `apple/Sources` alone holds about 110,000 files (54,968 SVG files, each in an image set with a `Contents.json`) and is about 430 MB on disk in a working tree. Link only the products you need: an unlinked product costs your app nothing, and every style is its own product.
 
@@ -667,7 +667,7 @@ Verified, and how:
 
 - **903 tests** in the default suite (generated and hand-written): 879 pass, 24 skipped, 0 fail, at the last full run before this README was written. The 24 skips are 12 opt-in consumer builds (10 Swift, 1 Android, 1 web; set `ICONKIT_SWIFT`, `ICONKIT_ANDROID_CONSUMER` or `ICONKIT_WEB_CONSUMER` to run them) and 12 "no partial style" checks that don't apply to the six packs with no partial-coverage style (2 each). A second `gen` writes 0 files; `check` and `lint-search` pass (0 errors).
 - **Rendering parity**: for every Material Symbols icon and style, the generated SVG, VectorDrawable/Compose and web output are compared with the upstream drawing at three targets, with a deliberately wrong translation as a negative control that the check must catch. The other packs are covered by per-pack render and structure tests in `tools/test`.
-- **Real builds**: the Swift package builds with `swift build` and `xcodebuild` for the iOS Simulator; the Android libraries build, publish, and are consumed by a throwaway Gradle app in debug and release with R8; the web packages are packed, installed from the tarball and bundled in a throwaway project.
+- **Real builds**: the Swift package builds with `swift build` and `xcodebuild` for the iOS Simulator, and a throwaway package that depends on the Git URL of this repository resolves and builds; the Android libraries build, publish, and are consumed by a throwaway Gradle app in debug and release with R8; the web packages are packed, installed from the tarball and bundled in a throwaway project.
 - **Environments**: the iOS Simulator, an Android emulator and Google Chrome.
 
 Not verified:
@@ -676,7 +676,8 @@ Not verified:
 - **Older OS versions.** iOS 15, macOS 12 and `minSdk` 24 are the declared minimums; nothing was run on a simulator or emulator image that old.
 - **Browsers other than Chrome.** Safari, Firefox and other engines were not tried.
 - **VoiceOver and TalkBack speech.** Tests check the accessibility label strings; nobody listened to a screen reader read them.
-- **Registries.** Nothing is published, so `npm install`, a Maven Central dependency and a published SwiftPM tag are untested. The Claude Code plugin install, `npx skills add` and the Gemini and Codex install paths are checked against their documentation only. The CI workflow in `.github/workflows` has not run on GitHub.
+- **Registries.** Nothing is published to a registry, so `npm install` and a Maven Central dependency are untested. The Claude Code plugin install, `npx skills add` and the Gemini and Codex install paths are checked against their documentation only.
+- **CI.** The workflow in `.github/workflows` has run on GitHub: generation is reproducible on Linux (a fresh clone regenerates the committed files byte for byte), and every test file passes there except `tools/test/ir.test.mjs`, which needs a 16 GB runner and had not run on GitHub when this was written (it runs in a public repository only). The Swift tests pass on the macOS runner through `xcodebuild`.
 - **Node 18** for the skill CLI (the script declares it; Node 22 is what was run).
 - **The licence of the Material Symbols tag and category data** (see [Licences](#licences-attribution-and-trademarks)).
 
