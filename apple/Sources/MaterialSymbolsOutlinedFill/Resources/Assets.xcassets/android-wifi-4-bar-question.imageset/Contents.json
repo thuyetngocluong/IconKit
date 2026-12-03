@@ -1,0 +1,16 @@
+{
+  "images": [
+    {
+      "filename": "android-wifi-4-bar-question.svg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "preserves-vector-representation": true,
+    "template-rendering-intent": "template"
+  }
+}

@@ -1,0 +1,11 @@
+[
+  "apple/Sources/*",
+  "android/*/src/main/res/drawable",
+  "android/*/src/main/kotlin/**/generated",
+  "android/sample/src/gallery/kotlin/**/generated",
+  "android/sample/src/gallery/assets",
+  "samples/apple/IconGallery/SearchCatalog",
+  "web/*/dist",
+  "skills/*",
+  "android/*/src/main/resources/META-INF"
+]

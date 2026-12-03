@@ -1,0 +1,40 @@
+{
+  "id": "phosphor",
+  "displayName": "Phosphor",
+  "source": {
+    "type": "npm",
+    "package": "@phosphor-icons/core",
+    "version": "2.1.1",
+    "tarball": "https://registry.npmjs.org/@phosphor-icons/core/-/core-2.1.1.tgz",
+    "integrity": "sha512-v4ARvrip4qBCImOE5rmPUylOEK4iiED9ZyKjcvzuezqMaiRASCHKcRIuvvxL/twvLpkfnEODCOJp5dM4eZilxQ=="
+  },
+  "viewBox": 256,
+  "size": 24,
+  "docExample": "shopping-cart",
+  "defaultStrokeWidth": 16,
+  "secondaryOpacity": 0.2,
+  "styles": [
+    { "id": "thin", "kind": "fill", "duotone": false },
+    { "id": "light", "kind": "fill", "duotone": false },
+    { "id": "regular", "kind": "fill", "duotone": false },
+    { "id": "bold", "kind": "fill", "duotone": false },
+    { "id": "fill", "kind": "fill", "duotone": false },
+    { "id": "duotone", "kind": "fill", "duotone": true }
+  ],
+  "looks": { "filled": { "style": "fill" }, "outline": { "style": "regular" } },
+  "license": {
+    "attribution": "none",
+    "artwork": "MIT",
+    "artworkAuthor": "Phosphor Icons",
+    "artworkUrl": "https://phosphoricons.com",
+    "upstream": "https://github.com/phosphor-icons/core",
+    "textFile": "LICENSE",
+    "changes": [
+      "Changes made: the SVG sources were converted mechanically to platform formats.",
+      "Inherited paint attributes were resolved, and the opacity attribute upstream puts on the",
+      "secondary layer of the duotone weight was turned into the platform's secondary-layer",
+      "opacity. The names upstream has renamed or kept only as aliases were not shipped as",
+      "icons (their names remain searchable)."
+    ]
+  }
+}

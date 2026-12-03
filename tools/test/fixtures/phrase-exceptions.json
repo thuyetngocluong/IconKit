@@ -1,0 +1,30 @@
+{
+ "_comment": "Glossary phrases that do not find their icon in the top 8 rows or report a syllable as unmatched when typed as they are (42108 checked, 14 frozen). The property test of search-round8 fails on a phrase that is not listed here and on a listed phrase that now passes. Regenerate with: node tools/test/helpers/phrase-property.mjs > tools/test/fixtures/phrase-exceptions.json",
+ "bootstrap": [
+  "bookmark-check|đã lưu",
+  "cloud-lightning-rain-fill|giông bão tô đặc",
+  "patch-check|huy hiệu đã xác minh",
+  "patch-check-fill|huy hiệu đã xác minh"
+ ],
+ "heroicons": [],
+ "lucide": [
+  "badge-check|huy hiệu xác thực"
+ ],
+ "material": [
+  "contacts-product|người dùng dạng đặc",
+  "toolbar|thanh công cụ",
+  "verified-off|hủy xác minh"
+ ],
+ "phosphor": [
+  "seal-check|huy hiệu xác minh"
+ ],
+ "solar": [
+  "home-angle-2|trang chủ"
+ ],
+ "tabler": [
+  "bookmark-check|đã lưu",
+  "brand-c-sharp|c#",
+  "brand-cpp|c++",
+  "layout-navbar|navbar"
+ ]
+}

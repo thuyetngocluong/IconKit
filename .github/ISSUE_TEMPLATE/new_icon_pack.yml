@@ -1,0 +1,40 @@
+name: New icon pack request
+description: Ask for another open-source icon set to be added.
+labels: [new-pack]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Icon set name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (repository and npm package)
+      description: Link to the repository and, if one exists, the npm package that holds the SVG files.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Licence of the icon artwork (SPDX id) and a link to the licence text
+      placeholder: "MIT, https://github.com/.../LICENSE"
+    validations:
+      required: true
+  - type: dropdown
+    id: attribution
+    attributes:
+      label: Does the licence require visible credit in the product?
+      options: ["No", "Yes", "Not sure"]
+    validations:
+      required: true
+  - type: textarea
+    id: shape
+    attributes:
+      label: Icon count, styles, and anything unusual
+      description: Styles (outline, fill, duotone, ...), approximate icon count, brand logos, non-SVG formats.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this set

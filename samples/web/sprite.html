@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Solar, Lucide, Heroicons and Phosphor - sprite</title>
+    <link rel="stylesheet" href="/src/page.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Sprite</h1>
+      <nav><a href="./">Gallery</a> <a href="./vanilla.html">No framework</a></nav>
+    </header>
+    <main class="page">
+      <p class="lede">
+        Solar has one sprite file per style, referenced with <code>&lt;use href="sprite/linear.svg#solar-heart-linear"&gt;</code>;
+        Lucide has a single style and a single file, <code>&lt;use href="sprite.svg#lucide-heart"&gt;</code>.
+        Heroicons has one file per style too (<code>sprite/mini.svg#heroicons-heart-mini</code>), and each style is drawn on its own grid:
+        the <code>&lt;svg&gt;</code> that uses a symbol is given that style's design size (outline 24, solid 24, mini 20, micro 16).
+        Phosphor has one file per weight (<code>sprite/duotone.svg#phosphor-heart-duotone</code>); every symbol is drawn on a 256 grid
+        (<code>viewBox="0 0 256 256"</code>) and the <code>&lt;svg&gt;</code> that uses it is 24 wide by default. It has no stroke width; the duotone
+        weight takes <code>--icon-secondary-color</code> and <code>--icon-secondary-opacity</code> (default 0.2).
+        Color and the three CSS variables set on the outer <code>&lt;svg&gt;</code> (or any ancestor) reach the icon through the
+        <code>&lt;use&gt;</code> boundary.
+      </p>
+      <section>
+        <h2>CSS variables through &lt;use&gt;</h2>
+        <div id="demo" class="row"></div>
+      </section>
+      <section>
+        <h2>Lucide: the same through <code>&lt;use&gt;</code> (default stroke 2)</h2>
+        <div id="demo-lucide" class="row"></div>
+      </section>
+      <section>
+        <h2>Heroicons: each style at its design size through <code>&lt;use&gt;</code>, stroke width on outline</h2>
+        <div id="demo-heroicons" class="row"></div>
+      </section>
+      <section>
+        <h2>Phosphor: every weight at 24 through <code>&lt;use&gt;</code>, the secondary variables on duotone</h2>
+        <div id="demo-phosphor" class="row"></div>
+      </section>
+      <section>
+        <h2>Tabler: outline with the stroke variable, filled (only 1,056 of 5,525 icons) through <code>&lt;use&gt;</code></h2>
+        <div id="demo-tabler" class="row"></div>
+      </section>
+      <section>
+        <h2>Bootstrap Icons: one sprite at its own 16, colour only; <code>heart-fill</code> is the filled twin, <code>0-circle</code> starts with a digit (symbol id <code>bootstrap-0-circle</code>)</h2>
+        <div id="demo-bootstrap" class="row"></div>
+      </section>
+      <section>
+        <h2>Material Symbols: one sprite per style at 24 (the viewBox starts at <code>0 -960</code>); <code>outlined</code> idle, <code>outlined-fill</code> selected; <code>3d-rotation</code> starts with a digit (symbol id <code>material-3d-rotation-sharp</code>)</h2>
+        <div id="demo-material" class="row"></div>
+      </section>
+      <section>
+        <h2>Pack and style</h2>
+        <section class="controls" aria-label="Controls">
+          <label>Pack <select id="pack"><option value="solar" selected>Solar</option><option value="lucide">Lucide</option><option value="heroicons">Heroicons</option><option value="phosphor">Phosphor</option><option value="tabler">Tabler</option><option value="bootstrap">Bootstrap Icons</option><option value="material">Material Symbols</option></select></label>
+          <label id="style-label">Style <select id="style"></select></label>
+          <label>Color <input id="color" type="color" value="#0ea5e9" /></label>
+          <label id="stroke-label">Stroke <input id="stroke" type="range" min="0.5" max="3" step="0.25" value="1.5" /> <output id="stroke-out">1.5</output></label>
+          <label id="secondary-label">Secondary color <input id="secondary" type="color" value="#f43f5e" /></label>
+        </section>
+        <div id="grid" class="row"></div>
+      </section>
+    </main>
+    <script type="module" src="/src/sprite.ts"></script>
+  </body>
+</html>

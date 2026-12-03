@@ -1,0 +1,158 @@
+{
+  "_comment": "Brand names that are also ordinary words, for the search engine's brand rules (see brand.mjs wellKnownBrands). The engine knows a brand name when two or more packs ship its logo (the brand lists of all packs are the data). A request for such a name in a pack that has no logo of it is answered with a note and never with high confidence, and a typed brand name is never spelling-corrected into another word. `generic` lists the brand names whose ordinary meaning is the one a person almost always wants: they are left out of both rules, with the reason. `glyphs` (optional): { pack: { icon: why } } icons whose drawing IS a brand's mark although no tag of theirs says \"<name> logo\" (Material Symbols `android`): the pack answers that brand with them. `ordinary` (optional): for a generic word that is no intent key (a key of the word would also answer \"needle thread\" with the conversation icon), the icons of its ordinary reading per pack, which the answer lists beside a logo that leads; a generic word without an entry uses the pack's list for the intent key of the word.",
+  "glyphs": {
+    "solar": {
+      "file-figma": "a file badge that carries the Figma mark (its tag says figma-logo)"
+    },
+    "material": {
+      "android": "the robot (bugdroid) is Android's own mark, drawn as a product glyph",
+      "chromecast-2": "Google's Chromecast product mark",
+      "chromecast-device": "Google's Chromecast product, drawn as a device glyph",
+      "flutter": "the Flutter framework's logo",
+      "flutter-dash": "Dash, the Flutter mascot",
+      "g-translate": "the Google Translate mark (the letter G with a translation glyph)",
+      "ios": "the letters iOS, Apple's operating-system wordmark",
+      "javascript": "the letters JS, the way icon sets draw JavaScript's mark",
+      "php": "the letters php, the way the PHP wordmark is drawn",
+      "upi-pay": "the UPI payments mark"
+    }
+  },
+  "generic": {
+    "line": "a line or a divider; the LINE messenger logo is the rarer reading",
+    "signal": "signal strength; the Signal messenger logo is the rarer reading",
+    "windows": "application windows; the Microsoft Windows logo is the rarer reading",
+    "medium": "a size or a level; the Medium blogging logo is the rarer reading",
+    "threads": "conversation threads; the Threads app logo is the rarer reading",
+    "steam": "vapour or a hot drink; the Steam game-store logo is the rarer reading",
+    "matrix": "a grid of numbers; the Matrix chat logo is the rarer reading",
+    "thread": "conversation threads (the singular of threads); the Threads app logo is the rarer reading"
+  },
+  "ordinary": {
+    "medium": {
+      "bootstrap": [
+        "reception-2"
+      ],
+      "solar": [
+        "signal-medium"
+      ],
+      "lucide": [
+        "signal-medium"
+      ],
+      "heroicons": [
+        "bars-3"
+      ],
+      "phosphor": [
+        "cell-signal-medium"
+      ],
+      "tabler": [
+        "antenna-bars-3"
+      ]
+    },
+    "threads": {
+      "bootstrap": [
+        "chat-left-text",
+        "chat-dots"
+      ],
+      "solar": [
+        "chat-round",
+        "chat-square"
+      ],
+      "lucide": [
+        "message-circle",
+        "message-square"
+      ],
+      "heroicons": [
+        "chat-bubble-left-right"
+      ],
+      "phosphor": [
+        "chat-circle",
+        "chat"
+      ],
+      "tabler": [
+        "message-circle",
+        "message"
+      ]
+    },
+    "steam": {
+      "bootstrap": [
+        "cup-hot"
+      ],
+      "solar": [
+        "cup-hot"
+      ],
+      "lucide": [
+        "coffee"
+      ],
+      "heroicons": [],
+      "phosphor": [
+        "bowl-steam"
+      ],
+      "tabler": [
+        "steam",
+        "mug"
+      ]
+    },
+    "matrix": {
+      "bootstrap": [
+        "grid-3x3"
+      ],
+      "solar": [
+        "grid-3x3"
+      ],
+      "lucide": [
+        "grid-3x3"
+      ],
+      "heroicons": [
+        "squares-2x2"
+      ],
+      "phosphor": [
+        "grid-nine"
+      ],
+      "tabler": [
+        "matrix",
+        "grid-3x3"
+      ]
+    },
+    "thread": {
+      "bootstrap": [
+        "chat-left-text",
+        "chat-dots"
+      ],
+      "solar": [
+        "chat-round",
+        "chat-square"
+      ],
+      "lucide": [
+        "message-circle",
+        "message-square"
+      ],
+      "heroicons": [
+        "chat-bubble-left-right"
+      ],
+      "phosphor": [
+        "chat-circle",
+        "chat"
+      ],
+      "tabler": [
+        "message-circle",
+        "message"
+      ]
+    }
+  },
+  "names": {
+    "momo": "MoMo, the Vietnamese e-wallet (also a dumpling dish)",
+    "zalo": "Zalo, the Vietnamese messenger",
+    "shopee": "Shopee, the e-commerce app",
+    "tiki": "Tiki, the Vietnamese online store",
+    "grab": "Grab, the ride and delivery app (also a verb: grab, a drag handle)",
+    "vnpay": "VNPay, the Vietnamese payment gateway",
+    "zalopay": "ZaloPay, the Vietnamese e-wallet",
+    "apple": "Apple, the company (also a fruit)"
+  },
+  "companions": [
+    "video",
+    "videos",
+    "channel",
+    "channels"
+  ]
+}

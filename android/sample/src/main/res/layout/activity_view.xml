@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    The classic delivery path: drawables referenced from XML, tinted with app:tint.
+    Solar: three styles (stroke, fill, duotone), each a separate Gradle module. Heroicons: outline, solid and mini (each its own
+    module and its own design size: 24, 24 and 20 dp). Lucide: one drawable module, no styles. Phosphor: regular, fill and duotone, each
+    drawn on a 256 grid and shown at 24 dp (the secondary layer of duotone at 20%). Tabler: outline (stroke 2, round) and filled (only
+    the icons that have it), both 24 dp. Bootstrap Icons: one drawable module, filled shapes drawn on a 16 grid and shown at 16 dp
+    (the heart pair is an outline and its -fill twin; a name that starts with a digit keeps it in the resource name). Material Symbols: outlined
+    and outlined-fill, drawn on a 960 grid whose viewBox starts at 0 -960 (the drawable translates the path), shown at 24 dp.
+-->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Linear (stroke)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/solar_heart_linear"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/solar_bell_linear"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/solar_heart_linear"
+                app:tint="#E91E63" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bold (fill)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/solar_heart_bold"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:id="@+id/fromCode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/solar_heart_bold"
+                app:tint="#E91E63" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bold duotone (one tint, secondary layer at 50%)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/solar_heart_bold_duotone"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/solar_bell_bold_duotone"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/solar_heart_bold_duotone"
+                app:tint="#E91E63" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Heroicons (outline 24dp, solid 24dp, mini 20dp)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/heroicons_heart_outline"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:id="@+id/heroiconsFromCode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/heroicons_heart_solid"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/heroicons_heart_mini"
+                app:tint="#E91E63" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Lucide (one style, stroke)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/lucide_heart"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:id="@+id/lucideFromCode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/lucide_map_pin"
+                app:tint="#E91E63" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Phosphor (regular, fill, duotone: shown at 24dp, secondary layer at 20%)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/phosphor_heart_regular"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:id="@+id/phosphorFromCode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/phosphor_heart_fill"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/phosphor_heart_duotone"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/phosphor_heart_duotone"
+                app:tint="#E91E63" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Tabler (outline: stroke 2, round; filled: only the icons that have it)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/tabler_heart_outline"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:id="@+id/tablerFromCode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/tabler_heart_filled"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/tabler_heart_filled"
+                app:tint="#E91E63" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Bootstrap Icons (one style, drawn at 16; -fill twins)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/bootstrap_heart"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/bootstrap_heart_fill"
+                app:tint="#E91E63" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/bootstrap_0_circle"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:id="@+id/bootstrapFromCode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/bootstrap_1_square_fill"
+                app:tint="?attr/colorOnSurface" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Material Symbols (outlined and outlined-fill, weight 400)"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textColor="?attr/colorOnSurface" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/material_home_outlined"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/material_home_outlined_fill"
+                app:tint="#E91E63" />
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/material_3d_rotation_outlined"
+                app:tint="?attr/colorOnSurface" />
+
+            <ImageView
+                android:id="@+id/materialFromCode"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                app:tint="?attr/colorPrimary" />
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="center_vertical"
+                android:src="@drawable/material_home_outlined"
+                app:tint="?attr/colorOnSurface" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

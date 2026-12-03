@@ -1,0 +1,1295 @@
+{
+ "generatedBy": "node tools/packs/refresh-tabler-metadata.mjs",
+ "upstream": {
+  "repository": "https://github.com/tabler/tabler-icons",
+  "ref": "v3.54.0",
+  "commit": "b017fb60d39cdbbbac76cf318feb8b91cd9452df",
+  "aliases": {
+   "source": "aliases.json at v3.54.0 (upstream repository root; not part of the npm package). The old names upstream keeps working after a rename: { style: { old name: current name } }",
+   "url": "https://github.com/tabler/tabler-icons/blob/v3.54.0/aliases.json",
+   "outline": {
+    "123": "number-123",
+    "360": "view-360-arrow",
+    "12-hours": "hours-12",
+    "24-hours": "hours-24",
+    "2fa": "auth-2fa",
+    "360-view": "view-360-number",
+    "3d-cube-sphere": "cube-3d-sphere",
+    "3d-cube-sphere-off": "cube-3d-sphere-off",
+    "3d-rotate": "rotate-3d",
+    "align-justified": "align-left-justified",
+    "box-seam": "package",
+    "brand-adobe-after-effect": "brand-adobe-after-effects",
+    "brand-adobe-premier": "brand-adobe-premiere",
+    "brand-kako-talk": "brand-kakao-talk",
+    "circle-0": "circle-number-0",
+    "circle-1": "circle-number-1",
+    "circle-2": "circle-number-2",
+    "circle-3": "circle-number-3",
+    "circle-4": "circle-number-4",
+    "circle-5": "circle-number-5",
+    "circle-6": "circle-number-6",
+    "circle-7": "circle-number-7",
+    "circle-8": "circle-number-8",
+    "circle-9": "circle-number-9",
+    "circle-dashed-letter-letter-v": "circle-dashed-letter-v",
+    "code-asterix": "code-asterisk",
+    "currency-rubel": "currency-ruble",
+    "discount-2": "rosette-discount",
+    "discount-2-off": "rosette-discount-off",
+    "discount-check": "rosette-discount-check",
+    "foodsteps": "footsteps",
+    "gender-trasvesti": "gender-travesti",
+    "hand-rock": "hand-love-you",
+    "hexagon-0": "hexagon-number-0",
+    "hexagon-1": "hexagon-number-1",
+    "hexagon-2": "hexagon-number-2",
+    "hexagon-3": "hexagon-number-3",
+    "hexagon-4": "hexagon-number-4",
+    "hexagon-5": "hexagon-number-5",
+    "hexagon-6": "hexagon-number-6",
+    "hexagon-7": "hexagon-number-7",
+    "hexagon-8": "hexagon-number-8",
+    "hexagon-9": "hexagon-number-9",
+    "ikosaedr": "icosahedron",
+    "kering": "kerning",
+    "message-circle-2": "message-circle",
+    "mood-confuzed": "mood-confused",
+    "mood-suprised": "mood-surprised",
+    "physotherapist": "physiotherapist",
+    "seeding": "seedling",
+    "seeding-off": "seedling-off",
+    "shi-jumping": "ski-jumping",
+    "sort-deacending-small-big": "sort-descending-small-big",
+    "sport-billard": "sport-billiard",
+    "square-0": "square-number-0",
+    "square-1": "square-number-1",
+    "square-2": "square-number-2",
+    "square-3": "square-number-3",
+    "square-4": "square-number-4",
+    "square-5": "square-number-5",
+    "square-6": "square-number-6",
+    "square-7": "square-number-7",
+    "square-8": "square-number-8",
+    "square-9": "square-number-9"
+   },
+   "filled": {
+    "discount-check": "rosette-discount-check",
+    "message-circle-2": "message-circle",
+    "seeding": "seedling"
+   }
+  },
+  "renames": {
+   "source": "GitHub release notes of 263 releases up to v3.54.0, the list under \"Renamed icons:\"",
+   "url": "https://github.com/tabler/tabler-icons/releases",
+   "rows": [
+    {
+     "tag": "v1.1.0",
+     "style": null,
+     "from": "ajdustments",
+     "to": "adjustments"
+    },
+    {
+     "tag": "v1.9.0",
+     "style": null,
+     "from": "chrome",
+     "to": "brand-chrome"
+    },
+    {
+     "tag": "v1.9.0",
+     "style": null,
+     "from": "dribbble",
+     "to": "brand-dribbble"
+    },
+    {
+     "tag": "v1.9.0",
+     "style": null,
+     "from": "facebook",
+     "to": "brand-facebook"
+    },
+    {
+     "tag": "v1.9.0",
+     "style": null,
+     "from": "github",
+     "to": "brand-github"
+    },
+    {
+     "tag": "v1.9.0",
+     "style": null,
+     "from": "google",
+     "to": "brand-google"
+    },
+    {
+     "tag": "v1.9.0",
+     "style": null,
+     "from": "twitter",
+     "to": "brand-twitter"
+    },
+    {
+     "tag": "v1.10.0",
+     "style": null,
+     "from": "ball",
+     "to": "ball-basketball"
+    },
+    {
+     "tag": "v1.11.0",
+     "style": null,
+     "from": "building-skyscrappers",
+     "to": "building-skyscraper"
+    },
+    {
+     "tag": "v1.11.0",
+     "style": null,
+     "from": "pillow",
+     "to": "pill"
+    },
+    {
+     "tag": "v1.12.0",
+     "style": null,
+     "from": "letter-case",
+     "to": "letters-case"
+    },
+    {
+     "tag": "v1.15.0",
+     "style": null,
+     "from": "swiming",
+     "to": "swimming"
+    },
+    {
+     "tag": "v1.18.0",
+     "style": null,
+     "from": "electric-scooter",
+     "to": "scooter-electric"
+    },
+    {
+     "tag": "v1.19.0",
+     "style": null,
+     "from": "activity",
+     "to": "wave-triangle"
+    },
+    {
+     "tag": "v1.26.0",
+     "style": null,
+     "from": "wave-triangle",
+     "to": "activity"
+    },
+    {
+     "tag": "v1.35.0",
+     "style": null,
+     "from": "grid",
+     "to": "layout-grid-add"
+    },
+    {
+     "tag": "v1.35.0",
+     "style": null,
+     "from": "sthetoscope",
+     "to": "stethoscope"
+    },
+    {
+     "tag": "v1.35.0",
+     "style": null,
+     "from": "tax",
+     "to": "receipt-tax"
+    },
+    {
+     "tag": "v1.39.0",
+     "style": null,
+     "from": "buldozer",
+     "to": "bulldozer"
+    },
+    {
+     "tag": "v1.40.0",
+     "style": null,
+     "from": "sunshine",
+     "to": "sunrise"
+    },
+    {
+     "tag": "v1.40.0",
+     "style": null,
+     "from": "vector-beizer",
+     "to": "vector-bezier"
+    },
+    {
+     "tag": "v1.44.0",
+     "style": null,
+     "from": "brand-stack-ofverflow",
+     "to": "brand-stackoverflow"
+    },
+    {
+     "tag": "v1.60.0",
+     "style": null,
+     "from": "currency-bath",
+     "to": "currency-baht"
+    },
+    {
+     "tag": "v1.66.0",
+     "style": null,
+     "from": "vector-beizer-2",
+     "to": "vector-bezier-2"
+    },
+    {
+     "tag": "v1.77.0",
+     "style": null,
+     "from": "ground",
+     "to": "circuit-ground"
+    },
+    {
+     "tag": "v1.86.0",
+     "style": null,
+     "from": "braces-asterix",
+     "to": "code-asterix"
+    },
+    {
+     "tag": "v1.95.1",
+     "style": null,
+     "from": "brand-vcypress",
+     "to": "brand-cypress"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "arrow-bottom-bar",
+     "to": "arrow-down-bar"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "arrow-bottom-square",
+     "to": "arrow-down-square"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "arrow-bottom-tail",
+     "to": "arrow-down-tail"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "arrow-top-bar",
+     "to": "arrow-up-bar"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "arrow-top-square",
+     "to": "arrow-up-square"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "arrow-top-tail",
+     "to": "arrow-up-tail"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "brand-albolia",
+     "to": "brand-algolia"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-0",
+     "to": "circle-number-0"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-1",
+     "to": "circle-number-1"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-2",
+     "to": "circle-number-2"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-3",
+     "to": "circle-number-3"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-4",
+     "to": "circle-number-4"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-5",
+     "to": "circle-number-5"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-6",
+     "to": "circle-number-6"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-7",
+     "to": "circle-number-7"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-8",
+     "to": "circle-number-8"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-9",
+     "to": "circle-number-9"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-a",
+     "to": "circle-letter-a"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-b",
+     "to": "circle-letter-b"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-c",
+     "to": "circle-letter-c"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-d",
+     "to": "circle-letter-d"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-e",
+     "to": "circle-letter-e"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-f",
+     "to": "circle-letter-f"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-g",
+     "to": "circle-letter-g"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-h",
+     "to": "circle-letter-h"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-i",
+     "to": "circle-letter-i"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-j",
+     "to": "circle-letter-j"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-k",
+     "to": "circle-letter-k"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-l",
+     "to": "circle-letter-l"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-m",
+     "to": "circle-letter-m"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-n",
+     "to": "circle-letter-n"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-o",
+     "to": "circle-letter-o"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-p",
+     "to": "circle-letter-p"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-q",
+     "to": "circle-letter-q"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-r",
+     "to": "circle-letter-r"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-s",
+     "to": "circle-letter-s"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-t",
+     "to": "circle-letter-t"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-u",
+     "to": "circle-letter-u"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-w",
+     "to": "circle-letter-w"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-y",
+     "to": "circle-letter-y"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "circle-z",
+     "to": "circle-letter-z"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-0",
+     "to": "square-number-0"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-1",
+     "to": "square-number-1"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-2",
+     "to": "square-number-2"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-3",
+     "to": "square-number-3"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-4",
+     "to": "square-number-4"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-5",
+     "to": "square-number-5"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-6",
+     "to": "square-number-6"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-7",
+     "to": "square-number-7"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-8",
+     "to": "square-number-8"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-9",
+     "to": "square-number-9"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-a",
+     "to": "square-letter-a"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-b",
+     "to": "square-letter-b"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-c",
+     "to": "square-letter-c"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-d",
+     "to": "square-letter-d"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-e",
+     "to": "square-letter-e"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-f",
+     "to": "square-letter-f"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-g",
+     "to": "square-letter-g"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-h",
+     "to": "square-letter-h"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-i",
+     "to": "square-letter-i"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-j",
+     "to": "square-letter-j"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-k",
+     "to": "square-letter-k"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-l",
+     "to": "square-letter-l"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-m",
+     "to": "square-letter-m"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-n",
+     "to": "square-letter-n"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-o",
+     "to": "square-letter-o"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-p",
+     "to": "square-letter-p"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-q",
+     "to": "square-letter-q"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-r",
+     "to": "square-letter-r"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-s",
+     "to": "square-letter-s"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-t",
+     "to": "square-letter-t"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-u",
+     "to": "square-letter-u"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-w",
+     "to": "square-letter-w"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-y",
+     "to": "square-letter-y"
+    },
+    {
+     "tag": "v1.97.0",
+     "style": null,
+     "from": "square-z",
+     "to": "square-letter-z"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-0",
+     "to": "hexagon-number-0"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-1",
+     "to": "hexagon-number-1"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-2",
+     "to": "hexagon-number-2"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-3",
+     "to": "hexagon-number-3"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-4",
+     "to": "hexagon-number-4"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-5",
+     "to": "hexagon-number-5"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-6",
+     "to": "hexagon-number-6"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-7",
+     "to": "hexagon-number-7"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-a",
+     "to": "hexagon-letter-a"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-b",
+     "to": "hexagon-letter-b"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-c",
+     "to": "hexagon-letter-c"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-d",
+     "to": "hexagon-letter-d"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-e",
+     "to": "hexagon-letter-e"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-f",
+     "to": "hexagon-letter-f"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-g",
+     "to": "hexagon-letter-g"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-h",
+     "to": "hexagon-letter-h"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-i",
+     "to": "hexagon-letter-i"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-j",
+     "to": "hexagon-letter-j"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-k",
+     "to": "hexagon-letter-k"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-l",
+     "to": "hexagon-letter-l"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-m",
+     "to": "hexagon-letter-m"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-n",
+     "to": "hexagon-letter-n"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-o",
+     "to": "hexagon-letter-o"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-p",
+     "to": "hexagon-letter-p"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-q",
+     "to": "hexagon-letter-q"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-r",
+     "to": "hexagon-letter-r"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-s",
+     "to": "hexagon-letter-s"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-t",
+     "to": "hexagon-letter-t"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-u",
+     "to": "hexagon-letter-u"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-w",
+     "to": "hexagon-letter-w"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-x",
+     "to": "hexagon-letter-x"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-y",
+     "to": "hexagon-letter-y"
+    },
+    {
+     "tag": "v1.103.0",
+     "style": null,
+     "from": "hexagon-z",
+     "to": "hexagon-letter-z"
+    },
+    {
+     "tag": "v1.104.0",
+     "style": null,
+     "from": "hexagon-8",
+     "to": "hexagon-number-8"
+    },
+    {
+     "tag": "v1.104.0",
+     "style": null,
+     "from": "hexagon-9",
+     "to": "hexagon-number-9"
+    },
+    {
+     "tag": "v2.0.0",
+     "style": null,
+     "from": "c-sharp",
+     "to": "brand-c-sharp"
+    },
+    {
+     "tag": "v2.1.0",
+     "style": null,
+     "from": "arrow-big-top",
+     "to": "arrow-big-up"
+    },
+    {
+     "tag": "v2.2.0",
+     "style": null,
+     "from": "ballon",
+     "to": "balloon"
+    },
+    {
+     "tag": "v2.2.0",
+     "style": null,
+     "from": "ballon-off",
+     "to": "balloon-off"
+    },
+    {
+     "tag": "v2.2.0",
+     "style": null,
+     "from": "braile",
+     "to": "braille"
+    },
+    {
+     "tag": "v2.2.0",
+     "style": null,
+     "from": "brand-amongus",
+     "to": "brand-among-us"
+    },
+    {
+     "tag": "v2.2.0",
+     "style": null,
+     "from": "brand-blackbery",
+     "to": "brand-blackberry"
+    },
+    {
+     "tag": "v2.2.0",
+     "style": null,
+     "from": "packge-export",
+     "to": "package-export"
+    },
+    {
+     "tag": "v2.2.0",
+     "style": null,
+     "from": "packge-import",
+     "to": "package-import"
+    },
+    {
+     "tag": "v2.16.0",
+     "style": null,
+     "from": "http-path",
+     "to": "http-patch"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-bolt",
+     "to": "shopping-cart-bolt"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-cancel",
+     "to": "shopping-cart-cancel"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-check",
+     "to": "shopping-cart-check"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-code",
+     "to": "shopping-cart-code"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-cog",
+     "to": "shopping-cart-cog"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-copy",
+     "to": "shopping-cart-copy"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-dollar",
+     "to": "shopping-cart-dollar"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-down",
+     "to": "shopping-cart-down"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-exclamation",
+     "to": "shopping-cart-exclamation"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-heart",
+     "to": "shopping-cart-heart"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-minus",
+     "to": "shopping-cart-minus"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-pause",
+     "to": "shopping-cart-pause"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-pin",
+     "to": "shopping-cart-pin"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-question",
+     "to": "shopping-cart-question"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-search",
+     "to": "shopping-cart-search"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-share",
+     "to": "shopping-cart-share"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-star",
+     "to": "shopping-cart-star"
+    },
+    {
+     "tag": "v2.30.0",
+     "style": null,
+     "from": "cart-up",
+     "to": "shopping-cart-up"
+    },
+    {
+     "tag": "v2.31.0",
+     "style": null,
+     "from": "brand-microsoft-teams",
+     "to": "brand-teams"
+    },
+    {
+     "tag": "v2.31.0",
+     "style": null,
+     "from": "brand-tikto-filled",
+     "to": "brand-tiktok-filled"
+    },
+    {
+     "tag": "v2.36.0",
+     "style": null,
+     "from": "device-game-pad",
+     "to": "device-gamepad-3"
+    },
+    {
+     "tag": "v3.0.0-alpha.1",
+     "style": null,
+     "from": "code-asterix",
+     "to": "code-asterisk"
+    },
+    {
+     "tag": "v3.0.0-alpha.1",
+     "style": null,
+     "from": "discount-2",
+     "to": "rosette-discount"
+    },
+    {
+     "tag": "v3.0.0-alpha.1",
+     "style": null,
+     "from": "discount-2-off",
+     "to": "rosette-discount-off"
+    },
+    {
+     "tag": "v3.0.0-alpha.1",
+     "style": null,
+     "from": "discount-check",
+     "to": "rosette-discount-check"
+    },
+    {
+     "tag": "v3.0.0-alpha.1",
+     "style": null,
+     "from": "discount-check-filled",
+     "to": "rosette-discount-check-filled"
+    },
+    {
+     "tag": "v3.0.0-alpha.1",
+     "style": null,
+     "from": "hand-rock",
+     "to": "hand-love-you"
+    },
+    {
+     "tag": "v3.0.0-alpha.1",
+     "style": null,
+     "from": "sort-deacending-small-big",
+     "to": "sort-descending-small-big"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "12-hours",
+     "to": "hours-12"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "123",
+     "to": "number-123"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "24-hours",
+     "to": "hours-24"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "2fa",
+     "to": "auth-2fa"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "360",
+     "to": "view-360-arrow"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "360-view",
+     "to": "view-360-number"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "3d-cube-sphere",
+     "to": "cube-3d-sphere"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "3d-cube-sphere-off",
+     "to": "cube-3d-sphere-off"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "3d-rotate",
+     "to": "rotate-3d"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "kering",
+     "to": "kerning"
+    },
+    {
+     "tag": "v3.0.0-beta.2",
+     "style": "outline",
+     "from": "shi-jumping",
+     "to": "ski-jumping"
+    },
+    {
+     "tag": "v3.7.0",
+     "style": "outline",
+     "from": "mood-suprised",
+     "to": "mood-surprised"
+    },
+    {
+     "tag": "v3.25.0",
+     "style": "filled",
+     "from": "seeding",
+     "to": "seedling"
+    },
+    {
+     "tag": "v3.25.0",
+     "style": "outline",
+     "from": "seeding",
+     "to": "seedling"
+    },
+    {
+     "tag": "v3.25.0",
+     "style": "outline",
+     "from": "seeding-off",
+     "to": "seedling-off"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "brand-adobe-after-effect",
+     "to": "brand-adobe-after-effects"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "brand-kako-talk",
+     "to": "brand-kakao-talk"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "currency-rubel",
+     "to": "currency-ruble"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "foodsteps",
+     "to": "footsteps"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "gender-trasvesti",
+     "to": "gender-travesti"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "ikosaedr",
+     "to": "icosahedron"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "filled",
+     "from": "mood-confuzed",
+     "to": "mood-confused"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "mood-confuzed",
+     "to": "mood-confused"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "physotherapist",
+     "to": "physiotherapist"
+    },
+    {
+     "tag": "v3.45.0",
+     "style": "outline",
+     "from": "sport-billard",
+     "to": "sport-billiard"
+    },
+    {
+     "tag": "v3.52.0",
+     "style": "outline",
+     "from": "align-justified",
+     "to": "align-left-justified"
+    }
+   ]
+  }
+ }
+}

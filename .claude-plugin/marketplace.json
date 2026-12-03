@@ -1,0 +1,14 @@
+{
+  "name": "iconkit",
+  "description": "IconKit: an agent skill that picks verified icons from seven open-source icon sets for iOS/macOS, Android and web.",
+  "owner": {
+    "name": "Zoro4rk"
+  },
+  "plugins": [
+    {
+      "name": "iconkit",
+      "source": "./",
+      "description": "Find and add UI icons to iOS/macOS, Android and web projects from seven open-source icon sets, searched by meaning in English or Vietnamese and verified offline."
+    }
+  ]
+}

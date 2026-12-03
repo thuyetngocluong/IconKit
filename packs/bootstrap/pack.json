@@ -1,0 +1,41 @@
+{
+  "id": "bootstrap",
+  "displayName": "Bootstrap Icons",
+  "source": {
+    "type": "npm",
+    "package": "bootstrap-icons",
+    "version": "1.13.2",
+    "tarball": "https://registry.npmjs.org/bootstrap-icons/-/bootstrap-icons-1.13.2.tgz",
+    "integrity": "sha512-fAU1Ly3dH7hwRg+CB8EZ0Vl0fF80zgXHeUVJyfUOKzoURr+TbwISbCW5tKUoQLERaWYG2emTCybcPbD96hdD1A=="
+  },
+  "metadataSource": {
+    "repository": "https://github.com/twbs/icons",
+    "ref": "v1.13.2"
+  },
+  "viewBox": 16,
+  "size": 16,
+  "docExample": "geo-alt",
+  "defaultStrokeWidth": 1,
+  "styles": [
+    {
+      "id": "regular",
+      "kind": "fill",
+      "duotone": false
+    }
+  ],
+  "looks": { "filled": { "twin": true }, "outline": { "twin": true } },
+  "license": {
+    "attribution": "none",
+    "artwork": "MIT",
+    "artworkAuthor": "The Bootstrap Authors",
+    "artworkUrl": "https://icons.getbootstrap.com",
+    "upstream": "https://github.com/twbs/icons",
+    "textFile": "LICENSE",
+    "changes": [
+      "Changes made: the SVG sources were converted mechanically to platform formats.",
+      "Inherited paint attributes were resolved, and the class attribute upstream puts on the",
+      "root of every file was dropped. The names upstream has renamed were not shipped as",
+      "icons (their names remain searchable)."
+    ]
+  }
+}

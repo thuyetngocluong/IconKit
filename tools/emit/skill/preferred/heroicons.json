@@ -1,0 +1,4836 @@
+{
+  "close": [
+    "x-mark"
+  ],
+  "dismiss": [
+    "x-mark"
+  ],
+  "x": [
+    "x-mark"
+  ],
+  "dong": [
+    "x-mark"
+  ],
+  "tat": [
+    "x-mark"
+  ],
+  "huy": [
+    "x-mark"
+  ],
+  "cancel": [
+    "x-mark"
+  ],
+  "add": [
+    "plus"
+  ],
+  "plus": [
+    "plus"
+  ],
+  "create": [
+    "plus"
+  ],
+  "them": [
+    "plus"
+  ],
+  "tao moi": [
+    "plus"
+  ],
+  "add friend": [
+    "user-plus"
+  ],
+  "them ban": [
+    "user-plus"
+  ],
+  "minus": [
+    "minus"
+  ],
+  "tru": [
+    "minus"
+  ],
+  "delete": [
+    "trash"
+  ],
+  "remove": [
+    "trash"
+  ],
+  "trash": [
+    "trash"
+  ],
+  "garbage": [
+    "trash"
+  ],
+  "bin": [
+    "trash"
+  ],
+  "recycle": [],
+  "xoa": [
+    "trash"
+  ],
+  "thung rac": [
+    "trash"
+  ],
+  "rac": [
+    "trash"
+  ],
+  "go bo": [
+    "trash"
+  ],
+  "edit": [
+    "pencil",
+    "pencil-square"
+  ],
+  "pencil": [
+    "pencil"
+  ],
+  "write": [
+    "pencil",
+    "pencil-square"
+  ],
+  "compose": [
+    "pencil-square",
+    "pencil"
+  ],
+  "sua": [
+    "pencil",
+    "pencil-square"
+  ],
+  "chinh sua": [
+    "pencil",
+    "pencil-square"
+  ],
+  "viet": [
+    "pencil"
+  ],
+  "but": [
+    "pencil"
+  ],
+  "soan thao": [
+    "pencil-square",
+    "pencil"
+  ],
+  "save": [
+    "arrow-down-on-square",
+    "arrow-down-tray",
+    "bookmark"
+  ],
+  "luu": [
+    "arrow-down-on-square",
+    "arrow-down-tray",
+    "bookmark"
+  ],
+  "luu lai": [
+    "arrow-down-on-square",
+    "arrow-down-tray",
+    "bookmark"
+  ],
+  "download": [
+    "arrow-down-tray"
+  ],
+  "tai xuong": [
+    "arrow-down-tray"
+  ],
+  "tai ve": [
+    "arrow-down-tray"
+  ],
+  "upload": [
+    "arrow-up-tray"
+  ],
+  "tai len": [
+    "arrow-up-tray"
+  ],
+  "dang tai": [
+    "arrow-path"
+  ],
+  "export": [
+    "arrow-up-tray",
+    "share"
+  ],
+  "import": [
+    "arrow-down-tray"
+  ],
+  "xuat": [
+    "arrow-up-tray",
+    "share"
+  ],
+  "nhap khau": [
+    "arrow-down-tray"
+  ],
+  "search": [
+    "magnifying-glass"
+  ],
+  "find": [
+    "magnifying-glass"
+  ],
+  "magnifier": [
+    "magnifying-glass"
+  ],
+  "magnifying glass": [
+    "magnifying-glass"
+  ],
+  "loupe": [
+    "magnifying-glass"
+  ],
+  "tim": [
+    "magnifying-glass"
+  ],
+  "tim kiem": [
+    "magnifying-glass"
+  ],
+  "kinh lup": [
+    "magnifying-glass"
+  ],
+  "zoom in": [
+    "magnifying-glass-plus"
+  ],
+  "zoom out": [
+    "magnifying-glass-minus"
+  ],
+  "phong to": [
+    "magnifying-glass-plus"
+  ],
+  "thu nho": [
+    "magnifying-glass-minus"
+  ],
+  "settings": [
+    "cog-6-tooth",
+    "cog-8-tooth",
+    "adjustments-horizontal"
+  ],
+  "setting": [
+    "cog-6-tooth",
+    "cog-8-tooth",
+    "adjustments-horizontal"
+  ],
+  "gear": [
+    "cog-6-tooth",
+    "cog-8-tooth",
+    "adjustments-horizontal"
+  ],
+  "cog": [
+    "cog",
+    "cog-6-tooth"
+  ],
+  "preferences": [
+    "adjustments-horizontal",
+    "cog-6-tooth"
+  ],
+  "options": [
+    "adjustments-horizontal",
+    "cog-6-tooth"
+  ],
+  "configuration": [
+    "adjustments-horizontal",
+    "cog-6-tooth"
+  ],
+  "config": [
+    "adjustments-horizontal",
+    "cog-6-tooth"
+  ],
+  "cai dat": [
+    "cog-6-tooth",
+    "cog-8-tooth",
+    "cog",
+    "adjustments-horizontal"
+  ],
+  "tuy chon": [
+    "adjustments-horizontal",
+    "cog-6-tooth"
+  ],
+  "cau hinh": [
+    "adjustments-horizontal",
+    "cog-6-tooth"
+  ],
+  "thiet lap": [
+    "adjustments-horizontal",
+    "cog-6-tooth"
+  ],
+  "tuy chinh": [
+    "adjustments-horizontal"
+  ],
+  "home": [
+    "home"
+  ],
+  "house": [
+    "home"
+  ],
+  "homepage": [
+    "home"
+  ],
+  "trang chu": [
+    "home"
+  ],
+  "nha": [
+    "home"
+  ],
+  "man hinh chinh": [
+    "home"
+  ],
+  "menu": [
+    "bars-3"
+  ],
+  "hamburger": [
+    "bars-3"
+  ],
+  "more": [
+    "ellipsis-horizontal",
+    "ellipsis-vertical"
+  ],
+  "overflow": [
+    "ellipsis-vertical",
+    "ellipsis-horizontal"
+  ],
+  "kebab": [
+    "ellipsis-vertical"
+  ],
+  "ellipsis": [
+    "ellipsis-horizontal"
+  ],
+  "them tuy chon": [
+    "ellipsis-horizontal",
+    "ellipsis-vertical"
+  ],
+  "ba cham": [
+    "ellipsis-horizontal",
+    "ellipsis-vertical"
+  ],
+  "xem them": [
+    "ellipsis-horizontal",
+    "ellipsis-vertical"
+  ],
+  "back": [
+    "arrow-left",
+    "chevron-left"
+  ],
+  "previous": [
+    "arrow-left",
+    "chevron-left"
+  ],
+  "return": [
+    "arrow-uturn-left"
+  ],
+  "quay lai": [
+    "arrow-left",
+    "chevron-left"
+  ],
+  "tro ve": [
+    "arrow-left",
+    "chevron-left"
+  ],
+  "lui": [
+    "arrow-left",
+    "chevron-left"
+  ],
+  "forward": [
+    "forward",
+    "arrow-uturn-right"
+  ],
+  "next": [
+    "chevron-right",
+    "arrow-right"
+  ],
+  "tiep": [
+    "arrow-right",
+    "chevron-right"
+  ],
+  "tiep theo": [
+    "arrow-right",
+    "chevron-right"
+  ],
+  "chevron": [
+    "chevron-right"
+  ],
+  "expand": [
+    "chevron-down",
+    "arrows-pointing-out"
+  ],
+  "collapse": [
+    "chevron-up",
+    "arrows-pointing-in"
+  ],
+  "dropdown": [
+    "chevron-down"
+  ],
+  "mo rong": [
+    "chevron-down",
+    "arrows-pointing-out"
+  ],
+  "thu gon": [
+    "chevron-up",
+    "arrows-pointing-in"
+  ],
+  "check": [
+    "check"
+  ],
+  "tick": [
+    "check"
+  ],
+  "done": [
+    "check"
+  ],
+  "ok": [
+    "check"
+  ],
+  "success": [
+    "check-circle",
+    "check"
+  ],
+  "complete": [
+    "check-circle",
+    "check"
+  ],
+  "confirm": [
+    "check"
+  ],
+  "xac nhan": [
+    "check"
+  ],
+  "hoan thanh": [
+    "check-circle",
+    "check"
+  ],
+  "thanh cong": [
+    "check-circle",
+    "check"
+  ],
+  "dong y": [
+    "check"
+  ],
+  "chon": [
+    "check"
+  ],
+  "info": [
+    "information-circle"
+  ],
+  "information": [
+    "information-circle"
+  ],
+  "thong tin": [
+    "information-circle"
+  ],
+  "help": [
+    "question-mark-circle"
+  ],
+  "question": [
+    "question-mark-circle"
+  ],
+  "tro giup": [
+    "question-mark-circle",
+    "lifebuoy"
+  ],
+  "hoi dap": [
+    "question-mark-circle"
+  ],
+  "faq": [
+    "question-mark-circle"
+  ],
+  "warning": [
+    "exclamation-triangle"
+  ],
+  "alert": [
+    "exclamation-triangle"
+  ],
+  "error": [
+    "x-circle",
+    "exclamation-circle"
+  ],
+  "danger": [
+    "exclamation-triangle"
+  ],
+  "canh bao": [
+    "exclamation-triangle"
+  ],
+  "loi": [
+    "x-circle",
+    "exclamation-circle"
+  ],
+  "nguy hiem": [
+    "exclamation-triangle"
+  ],
+  "forbidden": [
+    "no-symbol"
+  ],
+  "block": [
+    "no-symbol"
+  ],
+  "blocked": [
+    "no-symbol"
+  ],
+  "blocking": [
+    "no-symbol"
+  ],
+  "bi chan": [
+    "no-symbol"
+  ],
+  "favorite": [
+    "heart",
+    "star"
+  ],
+  "favourite": [
+    "heart",
+    "star"
+  ],
+  "like": [
+    "heart",
+    "hand-thumb-up"
+  ],
+  "love": [
+    "heart"
+  ],
+  "yeu thich": [
+    "heart",
+    "star"
+  ],
+  "thich": [
+    "heart",
+    "hand-thumb-up"
+  ],
+  "tha tim": [
+    "heart"
+  ],
+  "dislike": [
+    "hand-thumb-down"
+  ],
+  "khong thich": [
+    "hand-thumb-down"
+  ],
+  "star": [
+    "star"
+  ],
+  "rating": [
+    "star"
+  ],
+  "rate": [
+    "star"
+  ],
+  "review": [
+    "star",
+    "chat-bubble-left"
+  ],
+  "sao": [
+    "star"
+  ],
+  "danh gia": [
+    "star"
+  ],
+  "bookmark": [
+    "bookmark"
+  ],
+  "danh dau": [
+    "bookmark",
+    "flag"
+  ],
+  "flag": [
+    "flag"
+  ],
+  "bao cao": [
+    "flag",
+    "chart-bar"
+  ],
+  "share": [
+    "share",
+    "arrow-up-on-square"
+  ],
+  "chia se": [
+    "share",
+    "arrow-up-on-square"
+  ],
+  "copy": [
+    "document-duplicate",
+    "square-2-stack",
+    "clipboard-document"
+  ],
+  "duplicate": [
+    "document-duplicate",
+    "square-2-stack",
+    "clipboard-document"
+  ],
+  "clone": [
+    "document-duplicate",
+    "square-2-stack",
+    "clipboard-document"
+  ],
+  "sao chep": [
+    "document-duplicate",
+    "square-2-stack",
+    "clipboard-document"
+  ],
+  "nhan ban": [
+    "document-duplicate",
+    "square-2-stack",
+    "clipboard-document"
+  ],
+  "paste": [
+    "clipboard-document"
+  ],
+  "dan": [
+    "clipboard-document"
+  ],
+  "clipboard": [
+    "clipboard"
+  ],
+  "bo nho tam": [
+    "clipboard"
+  ],
+  "link": [
+    "link"
+  ],
+  "url": [
+    "link"
+  ],
+  "lien ket": [
+    "link"
+  ],
+  "duong dan": [
+    "link"
+  ],
+  "attach": [
+    "paper-clip"
+  ],
+  "attachment": [
+    "paper-clip"
+  ],
+  "paperclip": [
+    "paper-clip"
+  ],
+  "dinh kem": [
+    "paper-clip"
+  ],
+  "dinh kem tep": [
+    "paper-clip"
+  ],
+  "refresh": [
+    "arrow-path"
+  ],
+  "reload": [
+    "arrow-path"
+  ],
+  "sync": [
+    "arrow-path"
+  ],
+  "retry": [
+    "arrow-path"
+  ],
+  "lam moi": [
+    "arrow-path",
+    "arrow-path-rounded-square"
+  ],
+  "tai lai": [
+    "arrow-path"
+  ],
+  "dong bo": [
+    "arrow-path",
+    "arrow-path-rounded-square"
+  ],
+  "thu lai": [
+    "arrow-path"
+  ],
+  "undo": [
+    "arrow-uturn-left"
+  ],
+  "hoan tac": [
+    "arrow-uturn-left"
+  ],
+  "redo": [
+    "arrow-uturn-right"
+  ],
+  "lam lai": [
+    "arrow-uturn-right"
+  ],
+  "rotate": [
+    "arrow-path"
+  ],
+  "xoay": [
+    "arrow-path"
+  ],
+  "filter": [
+    "funnel"
+  ],
+  "loc": [
+    "funnel"
+  ],
+  "bo loc": [
+    "funnel"
+  ],
+  "sort": [
+    "bars-arrow-down",
+    "bars-arrow-up"
+  ],
+  "order by": [
+    "bars-arrow-down",
+    "bars-arrow-up"
+  ],
+  "sap xep": [
+    "bars-arrow-down",
+    "bars-arrow-up"
+  ],
+  "tune": [
+    "adjustments-horizontal"
+  ],
+  "slider": [
+    "adjustments-horizontal"
+  ],
+  "thanh truot": [
+    "adjustments-horizontal"
+  ],
+  "toggle": [],
+  "switch": [],
+  "cong tac": [],
+  "power": [
+    "power"
+  ],
+  "nguon": [
+    "power"
+  ],
+  "bat tat": [
+    "power"
+  ],
+  "drag": [],
+  "handle": [],
+  "reorder": ["bars-2"],
+  "keo tha": ["bars-2"],
+  "calendar": [
+    "calendar"
+  ],
+  "date": [
+    "calendar-days",
+    "calendar"
+  ],
+  "schedule": [
+    "calendar",
+    "clock"
+  ],
+  "lich": [
+    "calendar"
+  ],
+  "ngay": [
+    "calendar-days",
+    "calendar"
+  ],
+  "ngay thang": [
+    "calendar-days",
+    "calendar"
+  ],
+  "dat lich": [
+    "calendar"
+  ],
+  "clock": [
+    "clock"
+  ],
+  "time": [
+    "clock"
+  ],
+  "thoi gian": [
+    "clock"
+  ],
+  "dong ho": [
+    "clock"
+  ],
+  "gio": [
+    "clock"
+  ],
+  "alarm": [
+    "bell-alert"
+  ],
+  "bao thuc": [
+    "bell-alert"
+  ],
+  "timer": [
+    "clock"
+  ],
+  "stopwatch": [
+    "clock"
+  ],
+  "bam gio": [
+    "clock"
+  ],
+  "hourglass": [],
+  "dang cho": [
+    "clock"
+  ],
+  "waiting": [
+    "clock"
+  ],
+  "history": [
+    "clock"
+  ],
+  "lich su": [
+    "clock"
+  ],
+  "recent": [
+    "clock"
+  ],
+  "gan day": [
+    "clock"
+  ],
+  "camera": [
+    "camera"
+  ],
+  "photo": [
+    "photo"
+  ],
+  "may anh": [
+    "camera"
+  ],
+  "chup anh": [
+    "camera"
+  ],
+  "chup hinh": [
+    "camera"
+  ],
+  "image": [
+    "photo"
+  ],
+  "picture": [
+    "photo"
+  ],
+  "gallery": [
+    "photo"
+  ],
+  "hinh anh": [
+    "photo"
+  ],
+  "anh": [
+    "photo"
+  ],
+  "thu vien anh": [
+    "photo",
+    "square-2-stack"
+  ],
+  "album": [
+    "photo"
+  ],
+  "video": [
+    "video-camera"
+  ],
+  "movie": [
+    "film",
+    "video-camera"
+  ],
+  "quay phim": [
+    "video-camera"
+  ],
+  "phim": [
+    "film",
+    "video-camera"
+  ],
+  "play": [
+    "play"
+  ],
+  "phat": [
+    "play"
+  ],
+  "pause": [
+    "pause"
+  ],
+  "tam dung": [
+    "pause"
+  ],
+  "stop": [
+    "stop"
+  ],
+  "record": [],
+  "ghi hinh": [
+    "video-camera"
+  ],
+  "fullscreen": [
+    "arrows-pointing-out"
+  ],
+  "full screen": [
+    "arrows-pointing-out"
+  ],
+  "toan man hinh": [
+    "arrows-pointing-out"
+  ],
+  "microphone": [
+    "microphone"
+  ],
+  "mic": [
+    "microphone"
+  ],
+  "voice": [
+    "microphone"
+  ],
+  "ghi am": [
+    "microphone"
+  ],
+  "giong noi": [
+    "microphone"
+  ],
+  "volume": [
+    "speaker-wave"
+  ],
+  "sound": [
+    "speaker-wave"
+  ],
+  "speaker": [
+    "speaker-wave"
+  ],
+  "am thanh": [
+    "speaker-wave"
+  ],
+  "am luong": [
+    "speaker-wave"
+  ],
+  "loa": [
+    "speaker-wave"
+  ],
+  "mute": [
+    "speaker-x-mark"
+  ],
+  "tat tieng": [
+    "speaker-x-mark"
+  ],
+  "music": [
+    "musical-note"
+  ],
+  "song": [
+    "musical-note"
+  ],
+  "nhac": [
+    "musical-note"
+  ],
+  "bai hat": [
+    "musical-note"
+  ],
+  "playlist": [
+    "queue-list",
+    "musical-note"
+  ],
+  "headphones": [],
+  "tai nghe": [],
+  "shuffle": [],
+  "ngau nhien": [],
+  "repeat": [
+    "arrow-path"
+  ],
+  "lap lai": [
+    "arrow-path"
+  ],
+  "skip": [
+    "forward"
+  ],
+  "bo qua": [
+    "forward"
+  ],
+  "notification": [
+    "bell"
+  ],
+  "notifications": [
+    "bell"
+  ],
+  "bell": [
+    "bell"
+  ],
+  "reminder": [
+    "bell-alert"
+  ],
+  "thong bao": [
+    "bell"
+  ],
+  "chuong": [
+    "bell"
+  ],
+  "chuong thong bao": [
+    "bell"
+  ],
+  "nhac nho": [
+    "bell-alert"
+  ],
+  "tat thong bao": [
+    "bell-slash"
+  ],
+  "mute notifications": [
+    "bell-slash"
+  ],
+  "mail": [
+    "envelope"
+  ],
+  "email": [
+    "envelope"
+  ],
+  "e mail": [
+    "envelope"
+  ],
+  "envelope": [
+    "envelope"
+  ],
+  "inbox": [
+    "inbox"
+  ],
+  "hop thu": [
+    "inbox"
+  ],
+  "thu": [
+    "envelope"
+  ],
+  "thu dien tu": [
+    "envelope"
+  ],
+  "send": [
+    "paper-airplane"
+  ],
+  "gui": [
+    "paper-airplane"
+  ],
+  "gui di": [
+    "paper-airplane"
+  ],
+  "message": [
+    "chat-bubble-left-right"
+  ],
+  "messages": [
+    "chat-bubble-left-right"
+  ],
+  "chat": [
+    "chat-bubble-oval-left-ellipsis",
+    "chat-bubble-left-right"
+  ],
+  "conversation": [
+    "chat-bubble-left-right"
+  ],
+  "comment": [
+    "chat-bubble-left",
+    "chat-bubble-bottom-center-text"
+  ],
+  "comments": [
+    "chat-bubble-left",
+    "chat-bubble-bottom-center-text"
+  ],
+  "tin nhan": [
+    "chat-bubble-left-right",
+    "chat-bubble-left"
+  ],
+  "nhan tin": [
+    "chat-bubble-left-right"
+  ],
+  "tro chuyen": [
+    "chat-bubble-left-right"
+  ],
+  "binh luan": [
+    "chat-bubble-left",
+    "chat-bubble-bottom-center-text"
+  ],
+  "feedback": [
+    "chat-bubble-left-ellipsis"
+  ],
+  "phan hoi": [
+    "chat-bubble-left-ellipsis"
+  ],
+  "mention": [
+    "at-symbol"
+  ],
+  "hashtag": [
+    "hashtag"
+  ],
+  "phone": [
+    "phone"
+  ],
+  "call": [
+    "phone"
+  ],
+  "goi": [
+    "phone"
+  ],
+  "goi dien": [
+    "phone"
+  ],
+  "dien thoai": [
+    "phone",
+    "device-phone-mobile"
+  ],
+  "smartphone": [
+    "device-phone-mobile"
+  ],
+  "mobile": [
+    "device-phone-mobile"
+  ],
+  "tablet": [
+    "device-tablet"
+  ],
+  "laptop": [
+    "computer-desktop"
+  ],
+  "may tinh": [
+    "computer-desktop"
+  ],
+  "computer": [
+    "computer-desktop"
+  ],
+  "desktop": [
+    "computer-desktop"
+  ],
+  "tv": [
+    "tv"
+  ],
+  "tivi": [
+    "tv"
+  ],
+  "print": [
+    "printer"
+  ],
+  "printer": [
+    "printer"
+  ],
+  "may in": [
+    "printer"
+  ],
+  "ket thuc cuoc goi": [
+    "phone-x-mark"
+  ],
+  "cup may": [
+    "phone-x-mark"
+  ],
+  "hang up": [
+    "phone-x-mark"
+  ],
+  "end call": [
+    "phone-x-mark"
+  ],
+  "user": [
+    "user",
+    "user-circle"
+  ],
+  "person": [
+    "user",
+    "user-circle"
+  ],
+  "profile": [
+    "user-circle"
+  ],
+  "account": [
+    "user-circle"
+  ],
+  "avatar": [
+    "user-circle"
+  ],
+  "member": [
+    "user"
+  ],
+  "ho so": [
+    "user-circle"
+  ],
+  "tai khoan": [
+    "user-circle",
+    "user"
+  ],
+  "nguoi dung": [
+    "user",
+    "user-circle"
+  ],
+  "thanh vien": [
+    "user"
+  ],
+  "ca nhan": [
+    "user"
+  ],
+  "users": [
+    "users",
+    "user-group"
+  ],
+  "people": [
+    "users",
+    "user-group"
+  ],
+  "group": [
+    "user-group"
+  ],
+  "team": [
+    "users",
+    "user-group"
+  ],
+  "friends": [
+    "users",
+    "user-group"
+  ],
+  "community": [
+    "user-group"
+  ],
+  "nhom": [
+    "users",
+    "user-group"
+  ],
+  "ban be": [
+    "users",
+    "user-group"
+  ],
+  "cong dong": [
+    "user-group"
+  ],
+  "nguoi": [
+    "user"
+  ],
+  "doi nhom": [
+    "users",
+    "user-group"
+  ],
+  "login": [
+    "arrow-left-end-on-rectangle",
+    "arrow-right-end-on-rectangle"
+  ],
+  "log in": [
+    "arrow-left-end-on-rectangle",
+    "arrow-right-end-on-rectangle"
+  ],
+  "sign in": [
+    "arrow-left-end-on-rectangle",
+    "arrow-right-end-on-rectangle"
+  ],
+  "signin": [
+    "arrow-left-end-on-rectangle",
+    "arrow-right-end-on-rectangle"
+  ],
+  "dang nhap": [
+    "arrow-left-end-on-rectangle",
+    "arrow-right-end-on-rectangle"
+  ],
+  "logout": [
+    "arrow-right-start-on-rectangle",
+    "arrow-left-start-on-rectangle"
+  ],
+  "log out": [
+    "arrow-right-start-on-rectangle",
+    "arrow-left-start-on-rectangle"
+  ],
+  "sign out": [
+    "arrow-right-start-on-rectangle",
+    "arrow-left-start-on-rectangle"
+  ],
+  "signout": [
+    "arrow-right-start-on-rectangle",
+    "arrow-left-start-on-rectangle"
+  ],
+  "dang xuat": [
+    "arrow-right-start-on-rectangle",
+    "arrow-left-start-on-rectangle"
+  ],
+  "thoat": [
+    "arrow-right-start-on-rectangle"
+  ],
+  "exit": [
+    "arrow-right-start-on-rectangle"
+  ],
+  "register": [
+    "user-plus",
+    "arrow-left-end-on-rectangle"
+  ],
+  "sign up": [
+    "user-plus",
+    "arrow-left-end-on-rectangle"
+  ],
+  "signup": [
+    "user-plus",
+    "arrow-left-end-on-rectangle"
+  ],
+  "dang ky": [
+    "user-plus",
+    "arrow-left-end-on-rectangle"
+  ],
+  "lock": [
+    "lock-closed"
+  ],
+  "locked": [
+    "lock-closed"
+  ],
+  "khoa": [
+    "lock-closed"
+  ],
+  "unlock": [
+    "lock-open"
+  ],
+  "mo khoa": [
+    "lock-open"
+  ],
+  "password": [
+    "lock-closed",
+    "key"
+  ],
+  "passcode": [
+    "lock-closed",
+    "key"
+  ],
+  "pin code": [
+    "lock-closed",
+    "key"
+  ],
+  "mat khau": [
+    "lock-closed",
+    "key"
+  ],
+  "ma pin": [
+    "lock-closed",
+    "key"
+  ],
+  "security": [
+    "shield-check",
+    "lock-closed"
+  ],
+  "secure": [
+    "shield-check"
+  ],
+  "privacy": [
+    "lock-closed",
+    "shield-check"
+  ],
+  "bao mat": [
+    "shield-check",
+    "lock-closed"
+  ],
+  "bao ve": [
+    "shield-check"
+  ],
+  "quyen rieng tu": [
+    "lock-closed",
+    "shield-check"
+  ],
+  "an danh": [],
+  "shield": [
+    "shield-check"
+  ],
+  "khien": [
+    "shield-check"
+  ],
+  "key": [
+    "key"
+  ],
+  "chia khoa": [
+    "key"
+  ],
+  "fingerprint": [
+    "finger-print"
+  ],
+  "biometric": [
+    "finger-print"
+  ],
+  "van tay": [
+    "finger-print"
+  ],
+  "face id": [],
+  "khuon mat": [],
+  "eye": [
+    "eye"
+  ],
+  "xem": [
+    "eye"
+  ],
+  "hien": [
+    "eye"
+  ],
+  "hien mat khau": [
+    "eye"
+  ],
+  "show password": [
+    "eye"
+  ],
+  "hide": [
+    "eye-slash"
+  ],
+  "hidden": [
+    "eye-slash"
+  ],
+  "invisible": [
+    "eye-slash"
+  ],
+  "visible": [
+    "eye"
+  ],
+  "visibility": [
+    "eye",
+    "eye-slash"
+  ],
+  "hide password": [
+    "eye-slash"
+  ],
+  "an mat khau": [
+    "eye-slash"
+  ],
+  "an di": [
+    "eye-slash"
+  ],
+  "verified": [
+    "check-badge"
+  ],
+  "verify": [
+    "check-badge"
+  ],
+  "xac minh": [
+    "check-badge"
+  ],
+  "xac thuc": [
+    "check-badge"
+  ],
+  "da xac thuc": [
+    "check-badge"
+  ],
+  "qr": [
+    "qr-code"
+  ],
+  "qr code": [
+    "qr-code"
+  ],
+  "ma qr": [
+    "qr-code"
+  ],
+  "barcode": [],
+  "ma vach": [],
+  "scan": [
+    "viewfinder-circle"
+  ],
+  "quet": [
+    "viewfinder-circle",
+    "qr-code"
+  ],
+  "quet ma": [
+    "qr-code"
+  ],
+  "cart": [
+    "shopping-cart"
+  ],
+  "shopping cart": [
+    "shopping-cart"
+  ],
+  "basket": [
+    "shopping-cart",
+    "shopping-bag"
+  ],
+  "checkout": [
+    "shopping-cart"
+  ],
+  "gio hang": [
+    "shopping-cart"
+  ],
+  "mua sam": [
+    "shopping-cart",
+    "shopping-bag"
+  ],
+  "mua hang": [
+    "shopping-cart",
+    "shopping-bag"
+  ],
+  "them vao gio": [
+    "shopping-cart"
+  ],
+  "add to cart": [
+    "shopping-cart"
+  ],
+  "bag": [
+    "shopping-bag"
+  ],
+  "tui": [
+    "shopping-bag"
+  ],
+  "tui mua sam": [
+    "shopping-bag"
+  ],
+  "shop": [
+    "building-storefront"
+  ],
+  "store": [
+    "building-storefront"
+  ],
+  "cua hang": [
+    "building-storefront"
+  ],
+  "pay": [
+    "credit-card",
+    "wallet"
+  ],
+  "payment": [
+    "credit-card",
+    "wallet"
+  ],
+  "thanh toan": [
+    "credit-card",
+    "wallet"
+  ],
+  "credit card": [
+    "credit-card"
+  ],
+  "the tin dung": [
+    "credit-card"
+  ],
+  "the ngan hang": [
+    "credit-card"
+  ],
+  "wallet": [
+    "wallet"
+  ],
+  "vi": [
+    "wallet"
+  ],
+  "vi tien": [
+    "wallet"
+  ],
+  "money": [
+    "banknotes"
+  ],
+  "cash": [
+    "banknotes"
+  ],
+  "tien": [
+    "banknotes"
+  ],
+  "tien mat": [
+    "banknotes"
+  ],
+  "price": [
+    "tag"
+  ],
+  "gia": [
+    "tag"
+  ],
+  "gia ca": [
+    "tag"
+  ],
+  "tag": [
+    "tag"
+  ],
+  "label": [
+    "tag"
+  ],
+  "the tag": [
+    "tag"
+  ],
+  "discount": [
+    "percent-badge"
+  ],
+  "sale": [
+    "percent-badge"
+  ],
+  "coupon": [
+    "ticket"
+  ],
+  "voucher": [
+    "ticket"
+  ],
+  "promotion": [
+    "percent-badge"
+  ],
+  "giam gia": [
+    "percent-badge"
+  ],
+  "khuyen mai": [
+    "percent-badge"
+  ],
+  "ma giam gia": [
+    "ticket"
+  ],
+  "phan tram": [
+    "percent-badge"
+  ],
+  "gift": [
+    "gift"
+  ],
+  "qua": [
+    "gift"
+  ],
+  "qua tang": [
+    "gift"
+  ],
+  "order": [
+    "clipboard-document-list"
+  ],
+  "orders": [
+    "clipboard-document-list"
+  ],
+  "don hang": [
+    "clipboard-document-list"
+  ],
+  "receipt": [
+    "receipt-percent",
+    "document-text"
+  ],
+  "invoice": [
+    "document-currency-dollar",
+    "document-text"
+  ],
+  "hoa don": [
+    "document-currency-dollar",
+    "document-text"
+  ],
+  "delivery": [
+    "truck"
+  ],
+  "shipping": [
+    "truck"
+  ],
+  "giao hang": [
+    "truck"
+  ],
+  "van chuyen": [
+    "truck"
+  ],
+  "bank": [
+    "building-library"
+  ],
+  "ngan hang": [
+    "building-library"
+  ],
+  "chuyen khoan": [
+    "arrows-right-left",
+    "credit-card"
+  ],
+  "transaction": [
+    "receipt-percent",
+    "document-text"
+  ],
+  "transactions": [
+    "receipt-percent",
+    "document-text"
+  ],
+  "giao dich": [
+    "receipt-percent",
+    "document-text"
+  ],
+  "transfer": [
+    "arrows-right-left",
+    "credit-card"
+  ],
+  "dollar": [
+    "currency-dollar"
+  ],
+  "do la": [
+    "currency-dollar"
+  ],
+  "crown": [],
+  "premium": [],
+  "vip": [],
+  "pro": [],
+  "vuong mien": [],
+  "nang cap": [
+    "rocket-launch"
+  ],
+  "upgrade": [
+    "rocket-launch"
+  ],
+  "trophy": [
+    "trophy"
+  ],
+  "award": [
+    "trophy"
+  ],
+  "medal": [],
+  "achievement": [
+    "trophy"
+  ],
+  "reward": [
+    "gift"
+  ],
+  "giai thuong": [
+    "trophy"
+  ],
+  "huy chuong": [],
+  "thanh tich": [
+    "trophy"
+  ],
+  "phan thuong": [
+    "gift"
+  ],
+  "location": [
+    "map-pin"
+  ],
+  "place": [
+    "map-pin"
+  ],
+  "address": [
+    "map-pin"
+  ],
+  "map": [
+    "map"
+  ],
+  "gps": [
+    "map-pin"
+  ],
+  "vi tri": [
+    "map-pin"
+  ],
+  "dia chi": [
+    "map-pin"
+  ],
+  "dia diem": [
+    "map-pin"
+  ],
+  "dinh vi": [
+    "map-pin"
+  ],
+  "ban do": [
+    "map"
+  ],
+  "navigation": [],
+  "directions": [],
+  "route": [],
+  "dan duong": [],
+  "chi duong": [],
+  "duong di": [],
+  "compass": [],
+  "la ban": [],
+  "explore": [],
+  "discover": [],
+  "kham pha": [],
+  "nearby": [
+    "map-pin"
+  ],
+  "gan toi": [
+    "map-pin"
+  ],
+  "globe": [
+    "globe-americas",
+    "globe-alt"
+  ],
+  "world": [
+    "globe-alt"
+  ],
+  "earth": [
+    "globe-alt"
+  ],
+  "website": [
+    "globe-alt"
+  ],
+  "internet": [
+    "globe-alt",
+    "wifi"
+  ],
+  "the gioi": [
+    "globe-alt"
+  ],
+  "trang web": [
+    "globe-alt"
+  ],
+  "language": [
+    "language"
+  ],
+  "ngon ngu": [
+    "language"
+  ],
+  "translate": [
+    "language"
+  ],
+  "dich": [
+    "language"
+  ],
+  "wifi": [
+    "wifi"
+  ],
+  "wireless": [
+    "wifi"
+  ],
+  "mang": [
+    "wifi",
+    "globe-alt"
+  ],
+  "mang khong day": [
+    "wifi"
+  ],
+  "ket noi mang": [
+    "wifi",
+    "globe-alt"
+  ],
+  "ket noi internet": [
+    "globe-alt",
+    "wifi"
+  ],
+  "internet connection": [
+    "globe-alt",
+    "wifi"
+  ],
+  "network connection": [
+    "wifi",
+    "globe-alt"
+  ],
+  "mat internet": [
+    "signal-slash"
+  ],
+  "mat mang": [
+    "signal-slash"
+  ],
+  "khong co internet": [
+    "signal-slash"
+  ],
+  "no internet": [
+    "signal-slash"
+  ],
+  "no network": [
+    "signal-slash"
+  ],
+  "no connection": [
+    "signal-slash"
+  ],
+  "no wifi": [
+    "signal-slash"
+  ],
+  "signal": [
+    "signal"
+  ],
+  "song di dong": [],
+  "bluetooth": [],
+  "battery": [
+    "battery-100"
+  ],
+  "charge": [
+    "bolt"
+  ],
+  "charging": [
+    "bolt"
+  ],
+  "pin dien": [
+    "battery-100"
+  ],
+  "sac": [
+    "bolt"
+  ],
+  "offline": [
+    "signal-slash"
+  ],
+  "mat ket noi": [
+    "signal-slash"
+  ],
+  "khong co mang": [
+    "signal-slash"
+  ],
+  "file": [
+    "document"
+  ],
+  "tep": [
+    "document"
+  ],
+  "tap tin": [
+    "document"
+  ],
+  "document": [
+    "document",
+    "document-text"
+  ],
+  "documents": [
+    "document-text"
+  ],
+  "doc": [
+    "document-text"
+  ],
+  "pdf": [
+    "document-text"
+  ],
+  "tai lieu": [
+    "document-text",
+    "document"
+  ],
+  "van ban": [
+    "document-text",
+    "document"
+  ],
+  "note": [
+    "document-text"
+  ],
+  "notes": [
+    "document-text"
+  ],
+  "ghi chu": [
+    "document-text"
+  ],
+  "notebook": [
+    "document-text"
+  ],
+  "so tay": [
+    "document-text"
+  ],
+  "folder": [
+    "folder"
+  ],
+  "directory": [
+    "folder"
+  ],
+  "thu muc": [
+    "folder"
+  ],
+  "archive": [
+    "archive-box"
+  ],
+  "luu tru": [
+    "archive-box"
+  ],
+  "zip": [
+    "archive-box"
+  ],
+  "nen": [
+    "archive-box"
+  ],
+  "list": [
+    "list-bullet"
+  ],
+  "danh sach": [
+    "list-bullet"
+  ],
+  "todo": [
+    "clipboard-document-check",
+    "list-bullet"
+  ],
+  "to do": [
+    "clipboard-document-check",
+    "list-bullet"
+  ],
+  "checklist": [
+    "clipboard-document-check",
+    "list-bullet"
+  ],
+  "viec can lam": [
+    "clipboard-document-check",
+    "list-bullet"
+  ],
+  "grid": [
+    "squares-2x2"
+  ],
+  "luoi": [
+    "squares-2x2"
+  ],
+  "table": [
+    "table-cells"
+  ],
+  "bang": [
+    "table-cells"
+  ],
+  "dashboard": [
+    "rectangle-group",
+    "squares-2x2"
+  ],
+  "bang dieu khien": [
+    "rectangle-group",
+    "squares-2x2"
+  ],
+  "widget": [
+    "squares-2x2"
+  ],
+  "chart": [
+    "chart-bar",
+    "chart-pie"
+  ],
+  "graph": [
+    "chart-bar"
+  ],
+  "analytics": [
+    "chart-bar",
+    "chart-pie"
+  ],
+  "statistics": [
+    "chart-bar",
+    "chart-pie"
+  ],
+  "stats": [
+    "chart-bar",
+    "chart-pie"
+  ],
+  "report": [
+    "document-chart-bar"
+  ],
+  "bieu do": [
+    "chart-bar",
+    "chart-pie"
+  ],
+  "thong ke": [
+    "chart-bar",
+    "chart-pie"
+  ],
+  "phan tich": [
+    "chart-bar"
+  ],
+  "pie chart": [
+    "chart-pie"
+  ],
+  "bieu do tron": [
+    "chart-pie"
+  ],
+  "trending": [
+    "arrow-trending-up"
+  ],
+  "growth": [
+    "arrow-trending-up"
+  ],
+  "increase": [
+    "arrow-trending-up"
+  ],
+  "tang truong": [
+    "arrow-trending-up"
+  ],
+  "xu huong": [
+    "arrow-trending-up"
+  ],
+  "giam": [
+    "arrow-trending-down"
+  ],
+  "decrease": [
+    "arrow-trending-down"
+  ],
+  "code": [
+    "code-bracket"
+  ],
+  "developer": [
+    "code-bracket"
+  ],
+  "lap trinh": [
+    "code-bracket"
+  ],
+  "bug": [
+    "bug-ant"
+  ],
+  "loi phan mem": [
+    "bug-ant"
+  ],
+  "terminal": [
+    "command-line"
+  ],
+  "database": [
+    "circle-stack"
+  ],
+  "co so du lieu": [
+    "circle-stack"
+  ],
+  "du lieu": [
+    "circle-stack"
+  ],
+  "server": [
+    "server"
+  ],
+  "may chu": [
+    "server"
+  ],
+  "cloud": [
+    "cloud"
+  ],
+  "dam may": [
+    "cloud"
+  ],
+  "luu tru dam may": [
+    "cloud"
+  ],
+  "api": [
+    "code-bracket-square"
+  ],
+  "theme": [
+    "swatch"
+  ],
+  "dark mode": [
+    "moon"
+  ],
+  "dark": [
+    "moon"
+  ],
+  "night": [
+    "moon"
+  ],
+  "che do toi": [
+    "moon"
+  ],
+  "giao dien toi": [
+    "moon"
+  ],
+  "ban dem": [
+    "moon"
+  ],
+  "light mode": [
+    "sun"
+  ],
+  "light": [
+    "sun"
+  ],
+  "che do sang": [
+    "sun"
+  ],
+  "ban ngay": [
+    "sun"
+  ],
+  "mat troi": [
+    "sun"
+  ],
+  "nang": [
+    "sun"
+  ],
+  "palette": [
+    "swatch"
+  ],
+  "color": [
+    "swatch"
+  ],
+  "colour": [
+    "swatch"
+  ],
+  "mau": [
+    "swatch"
+  ],
+  "mau sac": [
+    "swatch"
+  ],
+  "weather": [
+    "sun"
+  ],
+  "thoi tiet": [
+    "sun"
+  ],
+  "rain": [
+    "cloud"
+  ],
+  "snow": [],
+  "tuyet": [],
+  "wind": [],
+  "temperature": [],
+  "nhiet do": [],
+  "fire": [
+    "fire"
+  ],
+  "hot": [
+    "fire"
+  ],
+  "lua": [
+    "fire"
+  ],
+  "nong": [
+    "fire"
+  ],
+  "idea": [
+    "light-bulb"
+  ],
+  "tip": [
+    "light-bulb"
+  ],
+  "hint": [
+    "light-bulb"
+  ],
+  "y tuong": [
+    "light-bulb"
+  ],
+  "goi y": [
+    "light-bulb"
+  ],
+  "flashlight": [],
+  "den pin": [],
+  "ai": [
+    "sparkles"
+  ],
+  "magic": [
+    "sparkles"
+  ],
+  "sparkle": [
+    "sparkles"
+  ],
+  "phep thuat": [
+    "sparkles"
+  ],
+  "bolt": [
+    "bolt"
+  ],
+  "lightning": [
+    "bolt"
+  ],
+  "flash": [
+    "bolt"
+  ],
+  "tia set": [
+    "bolt"
+  ],
+  "nhanh": [
+    "bolt"
+  ],
+  "rocket": [
+    "rocket-launch"
+  ],
+  "ten lua": [
+    "rocket-launch"
+  ],
+  "khoi dong": [
+    "rocket-launch"
+  ],
+  "target": [],
+  "muc tieu": [],
+  "emoji": [
+    "face-smile"
+  ],
+  "smile": [
+    "face-smile"
+  ],
+  "happy": [
+    "face-smile"
+  ],
+  "sad": [
+    "face-frown"
+  ],
+  "buon": [
+    "face-frown"
+  ],
+  "vui": [
+    "face-smile"
+  ],
+  "cam xuc": [
+    "face-smile"
+  ],
+  "mat cuoi": [
+    "face-smile"
+  ],
+  "sticker": [],
+  "face": [
+    "face-smile"
+  ],
+  "book": [
+    "book-open"
+  ],
+  "sach": [
+    "book-open"
+  ],
+  "read": [
+    "book-open"
+  ],
+  "doc sach": [
+    "book-open"
+  ],
+  "education": [
+    "academic-cap"
+  ],
+  "school": [
+    "academic-cap"
+  ],
+  "learn": [
+    "academic-cap"
+  ],
+  "course": [
+    "academic-cap"
+  ],
+  "giao duc": [
+    "academic-cap"
+  ],
+  "hoc tap": [
+    "academic-cap"
+  ],
+  "khoa hoc": [
+    "academic-cap"
+  ],
+  "hoc": [
+    "academic-cap"
+  ],
+  "calculator": [
+    "calculator"
+  ],
+  "may tinh bo tui": [
+    "calculator"
+  ],
+  "briefcase": [
+    "briefcase"
+  ],
+  "work": [
+    "briefcase"
+  ],
+  "job": [
+    "briefcase"
+  ],
+  "cong viec": [
+    "briefcase"
+  ],
+  "kinh doanh": [
+    "briefcase"
+  ],
+  "luggage": [],
+  "travel": [],
+  "du lich": [],
+  "flight": [],
+  "plane": [],
+  "chuyen bay": [],
+  "may bay": [],
+  "car": [],
+  "o to": [],
+  "xe hoi": [],
+  "xe": [],
+  "bike": [],
+  "bicycle": [],
+  "xe dap": [],
+  "bus": [],
+  "xe buyt": [],
+  "train": [],
+  "tau hoa": [],
+  "ship": [],
+  "tau thuy": [],
+  "truck": [
+    "truck"
+  ],
+  "xe tai": [
+    "truck"
+  ],
+  "fuel": [],
+  "xang": [],
+  "hospital": [],
+  "benh vien": [],
+  "health": [],
+  "healthcare": [],
+  "medical": [],
+  "doctor": [],
+  "suc khoe": [],
+  "y te": [],
+  "bac si": [],
+  "thuoc": [],
+  "medicine": [],
+  "pill": [],
+  "fitness": [],
+  "gym": [],
+  "workout": [],
+  "the hinh": [],
+  "tap luyen": [],
+  "run": [],
+  "running": [],
+  "chay bo": [],
+  "walk": [],
+  "di bo": [],
+  "step": [],
+  "steps": [],
+  "buoc chan": [],
+  "yoga": [],
+  "meditation": [],
+  "food": [],
+  "restaurant": [],
+  "meal": [],
+  "an uong": [],
+  "do an": [],
+  "nha hang": [],
+  "coffee": [],
+  "ca phe": [],
+  "tea": [],
+  "tra": [],
+  "cake": [
+    "cake"
+  ],
+  "sinh nhat": [
+    "cake",
+    "gift"
+  ],
+  "birthday": [
+    "cake",
+    "gift"
+  ],
+  "banh": [
+    "cake"
+  ],
+  "pet": [],
+  "dog": [],
+  "cat": [],
+  "thu cung": [],
+  "tree": [],
+  "cay": [],
+  "leaf": [],
+  "flower": [],
+  "hoa": [],
+  "water": [],
+  "nuoc": [],
+  "job search": [
+    "briefcase",
+    "magnifying-glass"
+  ],
+  "building": [
+    "building-office"
+  ],
+  "company": [
+    "building-office-2",
+    "building-office"
+  ],
+  "office": [
+    "building-office-2",
+    "building-office"
+  ],
+  "cong ty": [
+    "building-office-2",
+    "building-office"
+  ],
+  "toa nha": [
+    "building-office-2",
+    "building-office"
+  ],
+  "van phong": [
+    "building-office-2",
+    "building-office"
+  ],
+  "support": [
+    "lifebuoy"
+  ],
+  "contact": [
+    "identification",
+    "phone"
+  ],
+  "customer service": [
+    "lifebuoy"
+  ],
+  "ho tro": [
+    "lifebuoy"
+  ],
+  "lien he": [
+    "identification",
+    "phone"
+  ],
+  "cham soc khach hang": [
+    "lifebuoy"
+  ],
+  "id": [
+    "identification"
+  ],
+  "id card": [
+    "identification"
+  ],
+  "the can cuoc": [
+    "identification"
+  ],
+  "can cuoc": [
+    "identification"
+  ],
+  "cmnd": [
+    "identification"
+  ],
+  "passport": [],
+  "ho chieu": [],
+  "pin": [],
+  "ghim": [],
+  "pinned": [],
+  "slash": [
+    "slash"
+  ],
+  "minimize": [
+    "arrows-pointing-in"
+  ],
+  "maximize": [
+    "arrows-pointing-out"
+  ],
+  "move": [],
+  "di chuyen": [],
+  "crop": [],
+  "cat anh": [],
+  "scissors": [
+    "scissors"
+  ],
+  "keo": [
+    "scissors"
+  ],
+  "layers": [
+    "square-3-stack-3d"
+  ],
+  "lop": [
+    "square-3-stack-3d"
+  ],
+  "brush": [
+    "paint-brush"
+  ],
+  "draw": [
+    "paint-brush"
+  ],
+  "bold": [
+    "bold"
+  ],
+  "italic": [
+    "italic"
+  ],
+  "underline": [
+    "underline"
+  ],
+  "in dam": [
+    "bold"
+  ],
+  "in nghieng": [
+    "italic"
+  ],
+  "gach chan": [
+    "underline"
+  ],
+  "text": [],
+  "van ban chu": [],
+  "quote": [],
+  "trich dan": [],
+  "paragraph": [],
+  "align": [],
+  "can le": [],
+  "type": [],
+  "keyboard": [],
+  "ban phim": [],
+  "mouse": [],
+  "chuot": [],
+  "cursor": [
+    "cursor-arrow-rays"
+  ],
+  "con tro": [
+    "cursor-arrow-rays"
+  ],
+  "click": [
+    "cursor-arrow-ripple"
+  ],
+  "hand": [
+    "hand-raised"
+  ],
+  "ban tay": [
+    "hand-raised"
+  ],
+  "handshake": [],
+  "bat tay": [],
+  "deal": [],
+  "thumbs up": [
+    "hand-thumb-up"
+  ],
+  "thumb": [
+    "hand-thumb-up"
+  ],
+  "like button": [
+    "hand-thumb-up"
+  ],
+  "bo phieu": [
+    "hand-thumb-up"
+  ],
+  "vote": [
+    "hand-thumb-up"
+  ],
+  "poll": [
+    "chart-bar"
+  ],
+  "feed": [
+    "newspaper"
+  ],
+  "bang tin": [
+    "newspaper"
+  ],
+  "news": [
+    "newspaper"
+  ],
+  "tin tuc": [
+    "newspaper"
+  ],
+  "post": [
+    "pencil-square"
+  ],
+  "bai viet": [
+    "newspaper"
+  ],
+  "podcast": [
+    "microphone"
+  ],
+  "live": [
+    "signal",
+    "video-camera"
+  ],
+  "stream": [
+    "signal",
+    "video-camera"
+  ],
+  "truc tiep": [
+    "signal",
+    "video-camera"
+  ],
+  "cast": [],
+  "chieu man hinh": [],
+  "rss": [
+    "rss"
+  ],
+  "radio": [
+    "radio"
+  ],
+  "robot": [],
+  "chatbot": [],
+  "bot chat": [],
+  "virus": [],
+  "safe": [
+    "shield-check"
+  ],
+  "an toan": [
+    "shield-check"
+  ],
+  "ket sat": [],
+  "puzzle": [
+    "puzzle-piece"
+  ],
+  "plugin": [
+    "puzzle-piece"
+  ],
+  "extension": [
+    "puzzle-piece"
+  ],
+  "tien ich": [
+    "puzzle-piece"
+  ],
+  "wrench": [
+    "wrench"
+  ],
+  "tool": [
+    "wrench",
+    "wrench-screwdriver"
+  ],
+  "tools": [
+    "wrench",
+    "wrench-screwdriver"
+  ],
+  "cong cu": [
+    "wrench",
+    "wrench-screwdriver"
+  ],
+  "sua chua": [
+    "wrench"
+  ],
+  "bao tri": [
+    "wrench"
+  ],
+  "maintenance": [
+    "wrench"
+  ],
+  "loading": [
+    "arrow-path"
+  ],
+  "spinner": [
+    "arrow-path"
+  ],
+  "dang tai trang": [
+    "arrow-path"
+  ],
+  "empty": [
+    "inbox",
+    "archive-box"
+  ],
+  "trong": [
+    "inbox",
+    "archive-box"
+  ],
+  "package": [
+    "archive-box"
+  ],
+  "goi hang": [
+    "archive-box"
+  ],
+  "layout": [
+    "squares-2x2"
+  ],
+  "sidebar": [
+    "view-columns"
+  ],
+  "thanh ben": [
+    "view-columns"
+  ],
+  "fullscreen exit": [
+    "arrows-pointing-in"
+  ],
+  "thoat toan man hinh": [
+    "arrows-pointing-in"
+  ],
+  "bo cuc": [
+    "squares-2x2"
+  ],
+  "dau cach": [],
+  "tieu de": [
+    "h1"
+  ],
+  "heading": [
+    "h1"
+  ],
+  "mua roi": [
+    "cloud"
+  ],
+  "troi mua": [
+    "cloud"
+  ],
+  "light bulb": [
+    "light-bulb"
+  ],
+  "bong den": [
+    "light-bulb"
+  ],
+  "banh rang": [
+    "cog-6-tooth",
+    "cog-8-tooth",
+    "cog",
+    "adjustments-horizontal"
+  ],
+  "cap sach": [],
+  "balo": [],
+  "con mat": [
+    "eye"
+  ],
+  "mat": [
+    "eye"
+  ],
+  "xe may": [],
+  "anh dai dien": [
+    "user-circle"
+  ],
+  "dai dien": [
+    "user-circle"
+  ],
+  "da doc": [
+    "check"
+  ],
+  "dat hang": [
+    "shopping-cart"
+  ],
+  "kiem tra": [
+    "check"
+  ],
+  "torch": [],
+  "khoa cua": [
+    "lock-closed"
+  ],
+  "tien toi": [
+    "arrow-right",
+    "chevron-right"
+  ],
+  "tiến tới": [
+    "arrow-right",
+    "chevron-right"
+  ],
+  "di tiep": [
+    "arrow-right",
+    "chevron-right"
+  ],
+  "len dau trang": [
+    "arrow-up",
+    "chevron-up"
+  ],
+  "len tren": [
+    "arrow-up",
+    "chevron-up"
+  ],
+  "cuon xuong": [
+    "arrow-down",
+    "chevron-down"
+  ],
+  "cuon len": [
+    "arrow-up",
+    "chevron-up"
+  ],
+  "trang truoc": [
+    "chevron-left",
+    "arrow-left"
+  ],
+  "trang sau": [
+    "chevron-right",
+    "arrow-right"
+  ],
+  "trang tiep theo": [
+    "chevron-right",
+    "arrow-right"
+  ],
+  "bai truoc": [
+    "backward"
+  ],
+  "bai tiep theo": [
+    "forward"
+  ],
+  "bai ke tiep": [
+    "forward"
+  ],
+  "next track": [
+    "forward"
+  ],
+  "previous track": [
+    "backward"
+  ],
+  "next page": [
+    "chevron-right",
+    "arrow-right"
+  ],
+  "previous page": [
+    "chevron-left",
+    "arrow-left"
+  ],
+  "tu choi": [
+    "x-circle"
+  ],
+  "reject": [
+    "x-circle"
+  ],
+  "decline": [
+    "x-circle"
+  ],
+  "deny": [
+    "x-circle"
+  ],
+  "chap nhan": [
+    "check-circle",
+    "check"
+  ],
+  "accept": [
+    "check-circle",
+    "check"
+  ],
+  "approve": [
+    "check-circle",
+    "check-badge"
+  ],
+  "agree": [
+    "check-circle",
+    "check"
+  ],
+  "in tai lieu": [
+    "printer"
+  ],
+  "in an": [
+    "printer"
+  ],
+  "xuat tep": [
+    "arrow-up-tray",
+    "document-arrow-up"
+  ],
+  "xuat file": [
+    "arrow-up-tray",
+    "document-arrow-up"
+  ],
+  "export file": [
+    "arrow-up-tray",
+    "document-arrow-up"
+  ],
+  "sao luu": [
+    "cloud-arrow-up"
+  ],
+  "backup": [
+    "cloud-arrow-up"
+  ],
+  "khoi phuc": [
+    "arrow-uturn-left"
+  ],
+  "phuc hoi": [
+    "arrow-uturn-left"
+  ],
+  "restore": [
+    "arrow-uturn-left"
+  ],
+  "recover": [
+    "arrow-uturn-left"
+  ],
+  "bo ghim": [],
+  "unpin": [],
+  "chon tat ca": [],
+  "select all": [],
+  "cắt": [
+    "scissors"
+  ],
+  "cắt ảnh": [],
+  "that bai": [
+    "x-circle"
+  ],
+  "failed": [
+    "x-circle"
+  ],
+  "failure": [
+    "x-circle"
+  ],
+  "dang tai len": [
+    "arrow-up-tray"
+  ],
+  "dang tai xuong": [
+    "arrow-down-tray"
+  ],
+  "cho xu ly": [
+    "clock"
+  ],
+  "dang xu ly": [
+    "arrow-path"
+  ],
+  "pending": [
+    "clock"
+  ],
+  "processing": [
+    "arrow-path"
+  ],
+  "chua doc": [],
+  "unread": [],
+  "tua nhanh": [
+    "forward"
+  ],
+  "fast forward": [
+    "forward"
+  ],
+  "tua lai": [
+    "backward"
+  ],
+  "rewind": [
+    "backward"
+  ],
+  "tat am": [
+    "speaker-x-mark"
+  ],
+  "bat am": [
+    "speaker-wave"
+  ],
+  "phat ngau nhien": [],
+  "danh sach phat": [
+    "queue-list",
+    "musical-note"
+  ],
+  "phu de": [],
+  "subtitles": [],
+  "caption": [],
+  "san pham": [
+    "shopping-bag",
+    "tag"
+  ],
+  "product": [
+    "shopping-bag",
+    "tag"
+  ],
+  "danh ba": [
+    "identification"
+  ],
+  "contacts": [
+    "identification"
+  ],
+  "tra loi": [
+    "arrow-uturn-left"
+  ],
+  "reply": [
+    "arrow-uturn-left"
+  ],
+  "chuyen tiep": [
+    "arrow-uturn-right",
+    "arrow-right"
+  ],
+  "loa ngoai": [
+    "speaker-wave"
+  ],
+  "loudspeaker": [
+    "speaker-wave"
+  ],
+  "nen tep": [
+    "archive-box"
+  ],
+  "giao dien": [
+    "swatch"
+  ],
+  "appearance": [
+    "swatch"
+  ],
+  "quen mat khau": [
+    "key",
+    "question-mark-circle"
+  ],
+  "forgot password": [
+    "key",
+    "question-mark-circle"
+  ],
+  "xac thuc hai lop": [
+    "shield-check"
+  ],
+  "two factor": [
+    "shield-check"
+  ],
+  "2fa": [
+    "shield-check"
+  ],
+  "ma otp": [
+    "key",
+    "shield-check"
+  ],
+  "otp": [
+    "key",
+    "shield-check"
+  ],
+  "verification code": [
+    "key",
+    "shield-check"
+  ],
+  "theo doi": [
+    "user-plus"
+  ],
+  "follow": [
+    "user-plus"
+  ],
+  "bo theo doi": [
+    "user-minus"
+  ],
+  "unfollow": [
+    "user-minus"
+  ],
+  "dang bai": [
+    "pencil-square"
+  ],
+  "publish": [
+    "pencil-square",
+    "arrow-up-tray"
+  ],
+  "su kien": [
+    "calendar"
+  ],
+  "event": [
+    "calendar"
+  ],
+  "hen gio": [
+    "clock"
+  ],
+  "tiet kiem": [
+    "banknotes"
+  ],
+  "savings": [
+    "banknotes"
+  ],
+  "piggy bank": [],
+  "dau tu": [
+    "arrow-trending-up",
+    "chart-bar"
+  ],
+  "invest": [
+    "arrow-trending-up",
+    "chart-bar"
+  ],
+  "investment": [
+    "arrow-trending-up",
+    "chart-bar"
+  ],
+  "chung khoan": [
+    "chart-bar",
+    "arrow-trending-up"
+  ],
+  "stock": [
+    "arrow-trending-up",
+    "chart-bar"
+  ],
+  "trading": [
+    "arrow-trending-up",
+    "chart-bar"
+  ],
+  "thu nhap": [
+    "banknotes",
+    "arrow-trending-up"
+  ],
+  "income": [
+    "banknotes",
+    "arrow-trending-up"
+  ],
+  "revenue": [
+    "banknotes",
+    "arrow-trending-up"
+  ],
+  "doanh thu": [
+    "banknotes",
+    "arrow-trending-up"
+  ],
+  "chi tieu": [
+    "credit-card",
+    "wallet"
+  ],
+  "expense": [
+    "credit-card",
+    "wallet"
+  ],
+  "thue": [
+    "receipt-percent",
+    "document-text"
+  ],
+  "tax": [
+    "receipt-percent",
+    "document-text"
+  ],
+  "nhip tim": [],
+  "heart rate": [],
+  "pulse": [],
+  "tiem": [],
+  "tiệm": [
+    "building-storefront"
+  ],
+  "tiem chung": [],
+  "vaccine": [],
+  "injection": [],
+  "giac ngu": [
+    "moon"
+  ],
+  "sleep": [
+    "moon"
+  ],
+  "can nang": [
+    "scale"
+  ],
+  "weight": [
+    "scale"
+  ],
+  "thien": [],
+  "meditate": [],
+  "thu vien": [
+    "building-library"
+  ],
+  "library": [
+    "building-library"
+  ],
+  "kinh hien vi": [],
+  "microscope": [],
+  "thi nghiem": [
+    "beaker"
+  ],
+  "experiment": [
+    "beaker"
+  ],
+  "laboratory": [
+    "beaker"
+  ],
+  "lab": [
+    "beaker"
+  ],
+  "hoa hoc": [
+    "beaker"
+  ],
+  "chemistry": [
+    "beaker"
+  ],
+  "con cho": [],
+  "puppy": [],
+  "con meo": [],
+  "kitten": [],
+  "cá": [],
+  "fish": [],
+  "chim": [],
+  "bird": [],
+  "rabbit": [],
+  "ghost": [],
+  "cay xanh": [],
+  "gió": [],
+  "giờ": [
+    "clock"
+  ],
+  "mưa": [
+    "cloud"
+  ],
+  "cháy": [
+    "fire"
+  ],
+  "hoa hoan": [
+    "fire"
+  ],
+  "chạy": [
+    "play"
+  ],
+  "do uong": [],
+  "drink": [],
+  "beverage": [],
+  "cặp": [
+    "briefcase"
+  ],
+  "chiec cap": [
+    "briefcase"
+  ],
+  "vali": [],
+  "suitcase": [],
+  "vali du lich": [],
+  "may tinh bang": [
+    "device-tablet"
+  ],
+  "man hinh may tinh": [
+    "computer-desktop"
+  ],
+  "man hinh": [
+    "computer-desktop"
+  ],
+  "monitor": [
+    "computer-desktop"
+  ],
+  "display": [
+    "computer-desktop"
+  ],
+  "pin yeu": [
+    "battery-0"
+  ],
+  "sap het pin": [
+    "battery-0"
+  ],
+  "het pin": [
+    "battery-0"
+  ],
+  "low battery": [
+    "battery-0"
+  ],
+  "dang sac": [
+    "bolt"
+  ],
+  "dang sac pin": [
+    "bolt"
+  ],
+  "sac pin": [
+    "bolt"
+  ],
+  "quet ma vach": [],
+  "barcode scan": [],
+  "chu ky": [
+    "pencil-square"
+  ],
+  "signature": [
+    "pencil-square"
+  ],
+  "cai o": [],
+  "umbrella": [],
+  "kim cuong": [],
+  "diamond": [],
+  "gem": [],
+  "cờ": [
+    "flag"
+  ],
+  "tri tue nhan tao": [
+    "sparkles"
+  ],
+  "artificial intelligence": [
+    "sparkles"
+  ],
+  "machine learning": [
+    "cpu-chip"
+  ],
+  "phep mau": [
+    "sparkles"
+  ],
+  "tat chuong": [
+    "bell-slash"
+  ],
+  "silent": [
+    "bell-slash",
+    "speaker-x-mark"
+  ],
+  "che do im lang": [
+    "bell-slash"
+  ],
+  "do not disturb": [
+    "bell-slash"
+  ],
+  "cau hoi thuong gap": [
+    "question-mark-circle"
+  ],
+  "gioi thieu": [
+    "information-circle"
+  ],
+  "about": [
+    "information-circle"
+  ],
+  "about us": [
+    "information-circle"
+  ],
+  "dieu khoan": [
+    "document-text"
+  ],
+  "dieu khoan su dung": [
+    "document-text"
+  ],
+  "terms": [
+    "document-text"
+  ],
+  "terms of service": [
+    "document-text"
+  ],
+  "chinh sach": [
+    "document-text",
+    "shield-check"
+  ],
+  "chinh sach bao mat": [
+    "shield-check"
+  ],
+  "privacy policy": [
+    "shield-check"
+  ],
+  "phien ban": [
+    "tag",
+    "information-circle"
+  ],
+  "version": [
+    "tag",
+    "information-circle"
+  ],
+  "cap nhat": [
+    "arrow-path",
+    "arrow-down-tray"
+  ],
+  "cap nhat ung dung": [
+    "arrow-down-tray"
+  ],
+  "update": [
+    "arrow-path",
+    "arrow-down-tray"
+  ],
+  "app update": [
+    "arrow-down-tray"
+  ],
+  "khoa man hinh": [
+    "lock-closed",
+    "device-phone-mobile"
+  ],
+  "lock screen": [
+    "lock-closed",
+    "device-phone-mobile"
+  ],
+  "hinh nen": [
+    "photo"
+  ],
+  "wallpaper": [
+    "photo"
+  ],
+  "phong chu": [],
+  "font": [],
+  "typography": [],
+  "can giua": [],
+  "align center": [],
+  "can trai": [
+    "bars-3-bottom-left"
+  ],
+  "align left": [
+    "bars-3-bottom-left"
+  ],
+  "can phai": [
+    "bars-3-bottom-right"
+  ],
+  "align right": [
+    "bars-3-bottom-right"
+  ],
+  "danh sach danh so": [
+    "numbered-list"
+  ],
+  "numbered list": [
+    "numbered-list"
+  ],
+  "ordered list": [
+    "numbered-list"
+  ],
+  "bullet list": [
+    "list-bullet"
+  ],
+  "danh sach dau dong": [
+    "list-bullet"
+  ],
+  "bieu do cot": [
+    "chart-bar"
+  ],
+  "bar chart": [
+    "chart-bar"
+  ],
+  "bieu do duong": [
+    "presentation-chart-line",
+    "arrow-trending-up"
+  ],
+  "line chart": [
+    "presentation-chart-line",
+    "arrow-trending-up"
+  ],
+  "so sanh": [
+    "arrows-right-left"
+  ],
+  "compare": [
+    "arrows-right-left"
+  ],
+  "moi nhat": [
+    "clock"
+  ],
+  "latest": [
+    "clock"
+  ],
+  "newest": [
+    "clock"
+  ],
+  "noi bat": [
+    "star"
+  ],
+  "featured": [
+    "star"
+  ],
+  "popular": [
+    "fire",
+    "star"
+  ],
+  "dam cuoi": [
+    "heart"
+  ],
+  "wedding": [
+    "heart"
+  ],
+  "khach san": [],
+  "hotel": [],
+  "ve may bay": [
+    "ticket"
+  ],
+  "flight ticket": [
+    "ticket"
+  ],
+  "boarding pass": [
+    "ticket"
+  ],
+  "cua so": [
+    "window"
+  ],
+  "window": [
+    "window"
+  ],
+  "cua ra vao": [],
+  "door": [],
+  "nha bep": [],
+  "kitchen": [],
+  "nau an": [],
+  "cooking": [],
+  "dieu hoa": [],
+  "air conditioner": [],
+  "may giat": [],
+  "washing machine": [],
+  "laundry": [],
+  "tram xang": [],
+  "gas station": [],
+  "bai do xe": [],
+  "parking": [],
+  "bang cap": [
+    "academic-cap"
+  ],
+  "degree": [
+    "academic-cap"
+  ],
+  "diploma": [
+    "academic-cap"
+  ],
+  "graduation": [
+    "academic-cap"
+  ],
+  "dau trang": [
+    "bookmark"
+  ],
+  "luu dau trang": [
+    "bookmark"
+  ],
+  "scroll to top": [
+    "arrow-up",
+    "chevron-up"
+  ],
+  "scroll up": [
+    "arrow-up",
+    "chevron-up"
+  ],
+  "scroll down": [
+    "arrow-down",
+    "chevron-down"
+  ],
+  "back to top": [
+    "arrow-up",
+    "chevron-up"
+  ],
+  "open in new window": [
+    "arrow-top-right-on-square"
+  ],
+  "open in new tab": [
+    "arrow-top-right-on-square"
+  ],
+  "new window": [
+    "arrow-top-right-on-square"
+  ],
+  "external link": [
+    "arrow-top-right-on-square"
+  ],
+  "resize": [
+    "arrows-pointing-out"
+  ],
+  "remove user": [
+    "user-minus"
+  ],
+  "delete user": [
+    "user-minus"
+  ],
+  "remove member": [
+    "user-minus"
+  ],
+  "remove friend": [
+    "user-minus"
+  ],
+  "add user": [
+    "user-plus"
+  ],
+  "add member": [
+    "user-plus"
+  ],
+  "add contact": [
+    "user-plus"
+  ],
+  "invite": [
+    "user-plus"
+  ],
+  "invite friends": [
+    "user-plus"
+  ],
+  "moi ban be": [
+    "user-plus"
+  ],
+  "report abuse": [
+    "flag"
+  ],
+  "report content": [
+    "flag"
+  ],
+  "report user": [
+    "flag"
+  ],
+  "report a problem": [
+    "flag"
+  ],
+  "voice message": [
+    "microphone"
+  ],
+  "voice note": [
+    "microphone"
+  ],
+  "audio message": [
+    "microphone"
+  ],
+  "video call": [
+    "video-camera"
+  ],
+  "video chat": [
+    "video-camera"
+  ],
+  "video meeting": [
+    "video-camera"
+  ],
+  "video conference": [
+    "video-camera"
+  ],
+  "speaker phone": [
+    "speaker-wave"
+  ],
+  "speakerphone": [
+    "speaker-wave"
+  ],
+  "unlock device": [
+    "lock-open"
+  ],
+  "unlock phone": [
+    "lock-open"
+  ],
+  "admin": [],
+  "administrator": [],
+  "moderator": [],
+  "quan tri vien": [],
+  "permissions": [
+    "key"
+  ],
+  "permission": [
+    "key"
+  ],
+  "phan quyen": [
+    "key"
+  ],
+  "quyen truy cap": [
+    "key"
+  ],
+  "developer mode": [
+    "code-bracket"
+  ],
+  "developer options": [
+    "code-bracket"
+  ],
+  "debug": [
+    "bug-ant"
+  ],
+  "screenshot": [
+    "camera"
+  ],
+  "screen capture": [
+    "camera"
+  ],
+  "chup man hinh": [
+    "camera"
+  ],
+  "episode": [
+    "play-circle"
+  ],
+  "album cover": [
+    "photo"
+  ],
+  "cover art": [
+    "photo"
+  ],
+  "lyrics": [
+    "document-text"
+  ],
+  "loi bai hat": [
+    "document-text"
+  ],
+  "subscription": [
+    "credit-card",
+    "ticket"
+  ],
+  "subscribe": [],
+  "membership": [
+    "credit-card",
+    "ticket"
+  ],
+  "goi dang ky": [
+    "credit-card",
+    "ticket"
+  ],
+  "dang ky goi": [
+    "credit-card",
+    "ticket"
+  ],
+  "free trial": [
+    "gift",
+    "ticket"
+  ],
+  "trial": [
+    "gift"
+  ],
+  "dung thu mien phi": [
+    "gift",
+    "ticket"
+  ],
+  "wishlist": [
+    "heart"
+  ],
+  "wish list": [
+    "heart"
+  ],
+  "add to wishlist": [
+    "heart"
+  ],
+  "add to favorites": [
+    "heart"
+  ],
+  "track order": [
+    "truck"
+  ],
+  "order tracking": [
+    "truck"
+  ],
+  "tracking": [
+    "truck"
+  ],
+  "parcel": [
+    "archive-box",
+    "truck"
+  ],
+  "theo doi don hang": [
+    "truck"
+  ],
+  "promo code": [
+    "percent-badge",
+    "ticket"
+  ],
+  "coupon code": [
+    "percent-badge",
+    "ticket"
+  ],
+  "discount code": [
+    "percent-badge",
+    "ticket"
+  ],
+  "voucher code": [
+    "percent-badge",
+    "ticket"
+  ],
+  "size guide": [],
+  "size chart": [],
+  "bang size": [],
+  "exchange rate": [
+    "arrows-right-left",
+    "currency-dollar"
+  ],
+  "currency exchange": [
+    "arrows-right-left",
+    "currency-dollar"
+  ],
+  "ty gia": [
+    "arrows-right-left",
+    "currency-dollar"
+  ],
+  "currency": [
+    "currency-dollar"
+  ],
+  "loan": [
+    "banknotes",
+    "building-library"
+  ],
+  "vay tien": [
+    "banknotes",
+    "building-library"
+  ],
+  "mortgage": [
+    "home"
+  ],
+  "insurance": [
+    "shield-check"
+  ],
+  "bao hiem": [
+    "shield-check"
+  ],
+  "prescription": [],
+  "don thuoc": [],
+  "blood pressure": [],
+  "huyet ap": [],
+  "calories": [
+    "fire"
+  ],
+  "calorie": [
+    "fire"
+  ],
+  "water intake": [],
+  "hydration": [],
+  "homework": [
+    "clipboard-document-check"
+  ],
+  "bai tap": [
+    "clipboard-document-check"
+  ],
+  "assignment": [
+    "clipboard-document-check"
+  ],
+  "exam": [
+    "clipboard-document-check"
+  ],
+  "ky thi": [
+    "clipboard-document-check"
+  ],
+  "bai thi": [
+    "clipboard-document-check"
+  ],
+  "quiz": [
+    "clipboard-document-check"
+  ],
+  "cau do": [
+    "puzzle-piece"
+  ],
+  "grades": [
+    "trophy"
+  ],
+  "grade": [
+    "trophy"
+  ],
+  "diem so": [
+    "trophy"
+  ],
+  "teacher": [
+    "academic-cap",
+    "user"
+  ],
+  "giao vien": [
+    "academic-cap",
+    "user"
+  ],
+  "tutor": [
+    "academic-cap",
+    "user"
+  ],
+  "student": [
+    "academic-cap",
+    "user"
+  ],
+  "hoc sinh": [
+    "academic-cap",
+    "user"
+  ],
+  "sinh vien": [
+    "academic-cap",
+    "user"
+  ],
+  "classroom": [
+    "academic-cap",
+    "building-office"
+  ],
+  "lop hoc": [
+    "academic-cap",
+    "users"
+  ],
+  "lecture": [
+    "academic-cap"
+  ],
+  "taxi": [],
+  "cab": [],
+  "ride": [],
+  "dat xe": [],
+  "goi xe": [],
+  "parking spot": [],
+  "earthquake": [
+    "exclamation-triangle"
+  ],
+  "emergency": [
+    "exclamation-triangle"
+  ],
+  "sos": [
+    "exclamation-triangle"
+  ],
+  "khan cap": [
+    "exclamation-triangle"
+  ],
+  "restaurant menu": [],
+  "food menu": [],
+  "thuc don": [],
+  "party": [
+    "cake"
+  ],
+  "celebration": [
+    "cake"
+  ],
+  "celebrate": [
+    "cake"
+  ],
+  "congratulations": [
+    "trophy"
+  ],
+  "chuc mung": [
+    "cake"
+  ],
+  "camping": [],
+  "hiking": [],
+  "outdoor": [],
+  "virtual reality": [],
+  "vr": [],
+  "augmented reality": ["cube-transparent"],
+  "wheelchair": [],
+  "disabled": ["no-symbol"],
+  "gif": [
+    "gif"
+  ],
+  "meme": [],
+  "three dots": [
+    "ellipsis-horizontal",
+    "ellipsis-vertical"
+  ],
+  "three dots vertical": [
+    "ellipsis-vertical"
+  ],
+  "three dots horizontal": [
+    "ellipsis-horizontal"
+  ],
+  "vertical dots": [
+    "ellipsis-vertical"
+  ],
+  "horizontal dots": [
+    "ellipsis-horizontal"
+  ],
+  "kebab menu": [
+    "ellipsis-vertical"
+  ],
+  "meatballs menu": [
+    "ellipsis-horizontal"
+  ],
+  "ba cham doc": [
+    "ellipsis-vertical"
+  ],
+  "ba cham ngang": [
+    "ellipsis-horizontal"
+  ],
+  "dau ba cham": [
+    "ellipsis-horizontal",
+    "ellipsis-vertical"
+  ],
+  "nhiet ke": [],
+  "thermometer": [],
+  "sot": [],
+  "fever": [],
+  "khau trang": [],
+  "face mask": [],
+  "xet nghiem": [
+    "beaker"
+  ],
+  "covid": [],
+  "tam ly": [],
+  "brain": [],
+  "vaccination": [],
+  "tap the duc": [],
+  "the duc": [],
+  "bat dau tap": [],
+  "exercise": [],
+  "boi loi": [],
+  "da bong": [],
+  "bong ro": [],
+  "leo nui": [],
+  "the thao": [],
+  "sports": [],
+  "diem danh": [
+    "calendar",
+    "clipboard-document-check"
+  ],
+  "attendance": [
+    "calendar",
+    "clipboard-document-check"
+  ],
+  "check in": [
+    "calendar",
+    "map-pin"
+  ],
+  "cham cong": [
+    "calendar",
+    "clock"
+  ],
+  "timesheet": [
+    "calendar",
+    "clock"
+  ],
+  "chuyen tien": [
+    "arrows-right-left",
+    "credit-card"
+  ],
+  "gui tien": [
+    "credit-card",
+    "wallet"
+  ],
+  "nhan tien": [
+    "credit-card",
+    "wallet"
+  ],
+  "nap tien": [
+    "wallet",
+    "plus-circle"
+  ],
+  "rut tien": [
+    "banknotes"
+  ],
+  "transfer money": [
+    "arrows-right-left",
+    "credit-card"
+  ],
+  "send money": [
+    "credit-card",
+    "wallet"
+  ],
+  "top up": [
+    "wallet",
+    "plus-circle"
+  ],
+  "withdraw": [
+    "banknotes"
+  ],
+  "deposit": [
+    "credit-card",
+    "wallet"
+  ],
+  "hien tai": [
+    "map-pin"
+  ],
+  "current location": [
+    "map-pin"
+  ],
+  "my location": [
+    "map-pin"
+  ],
+  "vi tri hien tai": [
+    "map-pin"
+  ],
+  "ghi chu nhanh": [
+    "pencil-square"
+  ],
+  "quick note": [
+    "pencil-square"
+  ],
+  "snowy": [],
+  "snowing": [],
+  "snowfall": [],
+  "troi tuyet": [],
+  "trai dat": [
+    "globe-alt"
+  ],
+  "phong tam": [],
+  "bathroom": [],
+  "bathtub": [],
+  "tắm": [],
+  "ma vach san pham": [],
+  "mang xa hoi": [
+    "users",
+    "share"
+  ],
+  "xa hoi": [
+    "users",
+    "share"
+  ],
+  "social network": [
+    "users",
+    "share"
+  ],
+  "social media": [
+    "users",
+    "share"
+  ],
+  "social networking": [
+    "users",
+    "share"
+  ],
+  "social": [
+    "users",
+    "share"
+  ],
+  "leaderboard": [
+    "trophy"
+  ],
+  "leader board": [
+    "trophy"
+  ],
+  "scoreboard": [
+    "trophy"
+  ],
+  "score board": [
+    "trophy"
+  ],
+  "ranking": [
+    "trophy"
+  ],
+  "rank": [
+    "trophy"
+  ],
+  "rankings": [
+    "trophy"
+  ],
+  "bang xep hang": [
+    "trophy"
+  ],
+  "xep hang": [
+    "trophy"
+  ],
+  "high score": [
+    "trophy"
+  ],
+  "podium": [
+    "trophy"
+  ],
+  "top players": [
+    "trophy"
+  ],
+  "light and dark mode": [
+    "moon",
+    "sun"
+  ],
+  "light dark mode": [
+    "moon",
+    "sun"
+  ],
+  "dark and light mode": [
+    "moon",
+    "sun"
+  ],
+  "dark or light mode": [
+    "moon",
+    "sun"
+  ],
+  "light or dark mode": [
+    "moon",
+    "sun"
+  ],
+  "light and dark": [
+    "moon",
+    "sun"
+  ],
+  "dark and light": [
+    "moon",
+    "sun"
+  ],
+  "che do sang toi": [
+    "moon",
+    "sun"
+  ],
+  "giao dien sang toi": [
+    "moon",
+    "sun"
+  ],
+  "dark theme": [
+    "moon",
+    "sun"
+  ],
+  "light theme": [
+    "moon",
+    "sun"
+  ],
+  "giao dien sang": [
+    "moon",
+    "sun"
+  ],
+  "night mode": [
+    "moon",
+    "sun"
+  ],
+  "che do ban dem": [
+    "moon",
+    "sun"
+  ],
+  "che do ban ngay": [
+    "moon",
+    "sun"
+  ],
+  "switch language": [
+    "language"
+  ],
+  "change language": [
+    "language"
+  ],
+  "language switch": [
+    "language"
+  ],
+  "language switcher": [
+    "language"
+  ],
+  "language selector": [
+    "language"
+  ],
+  "select language": [
+    "language"
+  ],
+  "choose language": [
+    "language"
+  ],
+  "doi ngon ngu": [
+    "language"
+  ],
+  "chuyen ngon ngu": [
+    "language"
+  ],
+  "chon ngon ngu": [
+    "language"
+  ],
+  "empty state": [
+    "inbox",
+    "archive-box"
+  ],
+  "no data": [
+    "inbox",
+    "archive-box"
+  ],
+  "khong co du lieu": [
+    "inbox",
+    "archive-box"
+  ],
+  "du lieu trong": [
+    "inbox",
+    "archive-box"
+  ],
+  "no results": [
+    "magnifying-glass"
+  ],
+  "no result": [
+    "magnifying-glass"
+  ],
+  "nothing found": [
+    "magnifying-glass"
+  ],
+  "khong co ket qua": [
+    "magnifying-glass"
+  ],
+  "khong tim thay": [
+    "magnifying-glass"
+  ],
+  "khong tim thay ket qua": [
+    "magnifying-glass"
+  ],
+  "upload failed": [
+    "exclamation-circle"
+  ],
+  "upload error": [
+    "exclamation-circle"
+  ],
+  "upload fail": [
+    "exclamation-circle"
+  ],
+  "tai len that bai": [
+    "exclamation-circle"
+  ],
+  "tai len loi": [
+    "exclamation-circle"
+  ],
+  "download failed": [
+    "exclamation-circle"
+  ],
+  "download error": [
+    "exclamation-circle"
+  ],
+  "download fail": [
+    "exclamation-circle"
+  ],
+  "tai xuong that bai": [
+    "exclamation-circle"
+  ],
+  "tai xuong loi": [
+    "exclamation-circle"
+  ],
+  "upload success": [
+    "check-circle"
+  ],
+  "upload successful": [
+    "check-circle"
+  ],
+  "upload complete": [
+    "check-circle"
+  ],
+  "uploaded": [
+    "check-circle"
+  ],
+  "tai len thanh cong": [
+    "check-circle"
+  ],
+  "tai len xong": [
+    "check-circle"
+  ],
+  "download success": [
+    "check-circle"
+  ],
+  "download successful": [
+    "check-circle"
+  ],
+  "download complete": [
+    "check-circle"
+  ],
+  "downloaded": [
+    "check-circle"
+  ],
+  "tai xuong thanh cong": [
+    "check-circle"
+  ],
+  "tai xuong xong": [
+    "check-circle"
+  ],
+  "payment failed": [
+    "exclamation-circle"
+  ],
+  "payment error": [
+    "exclamation-circle"
+  ],
+  "payment declined": [
+    "exclamation-circle"
+  ],
+  "payment fail": [
+    "exclamation-circle"
+  ],
+  "thanh toan that bai": [
+    "exclamation-circle"
+  ],
+  "thanh toan loi": [
+    "exclamation-circle"
+  ],
+  "thanh toan khong thanh cong": [
+    "exclamation-circle"
+  ],
+  "payment success": [
+    "check-circle",
+    "banknotes"
+  ],
+  "payment successful": [
+    "check-circle",
+    "banknotes"
+  ],
+  "payment complete": [
+    "check-circle",
+    "banknotes"
+  ],
+  "payment completed": [
+    "check-circle",
+    "banknotes"
+  ],
+  "payment done": [
+    "check-circle",
+    "banknotes"
+  ],
+  "paid": [
+    "check-circle",
+    "banknotes"
+  ],
+  "thanh toan thanh cong": [
+    "check-circle",
+    "banknotes"
+  ],
+  "thanh toan xong": [
+    "check-circle",
+    "banknotes"
+  ],
+  "da thanh toan": [
+    "check-circle",
+    "banknotes"
+  ],
+  "login failed": [
+    "exclamation-circle"
+  ],
+  "sign in failed": [
+    "exclamation-circle"
+  ],
+  "login error": [
+    "exclamation-circle"
+  ],
+  "dang nhap that bai": [
+    "exclamation-circle"
+  ],
+  "dang nhap loi": [
+    "exclamation-circle"
+  ],
+  "send failed": [
+    "exclamation-circle"
+  ],
+  "message failed": [
+    "exclamation-circle"
+  ],
+  "sending failed": [
+    "exclamation-circle"
+  ],
+  "gui that bai": [
+    "exclamation-circle"
+  ],
+  "gui tin that bai": [
+    "exclamation-circle"
+  ],
+  "gui tin nhan that bai": [
+    "exclamation-circle"
+  ],
+  "connection failed": [
+    "exclamation-circle",
+    "x-circle"
+  ],
+  "connection error": [
+    "exclamation-circle",
+    "x-circle"
+  ],
+  "connection lost": [
+    "signal-slash",
+    "exclamation-circle"
+  ],
+  "ket noi that bai": [
+    "exclamation-circle",
+    "x-circle"
+  ],
+  "loi ket noi": [
+    "exclamation-circle",
+    "x-circle"
+  ],
+  "tat may": [
+    "power"
+  ],
+  "tat nguon": [
+    "power"
+  ],
+  "tai anh len": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "tai hinh len": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "tai len anh": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "tai len hinh": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "dang anh": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "upload photo": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "upload image": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "upload picture": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "upload avatar": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "upload photos": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "upload pictures": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "change avatar": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "doi anh dai dien": [
+    "arrow-up-tray",
+    "camera"
+  ],
+  "tin nhan thoai": [
+    "microphone"
+  ],
+  "tin nhan giong noi": [
+    "microphone"
+  ],
+  "gui tin nhan thoai": [
+    "microphone"
+  ],
+  "voice chat": [
+    "microphone"
+  ],
+  "voice memo": [
+    "microphone"
+  ],
+  "tang giam": [
+    "plus",
+    "minus"
+  ],
+  "increase decrease": [
+    "plus",
+    "minus"
+  ],
+  "plus minus": [
+    "plus",
+    "minus"
+  ],
+  "so luong": [
+    "plus",
+    "minus"
+  ],
+  "quantity": [
+    "plus",
+    "minus"
+  ],
+  "faceid": [],
+  "enter key": [
+    "arrow-turn-down-left"
+  ],
+  "return key": [
+    "arrow-turn-down-left"
+  ],
+  "phim enter": [
+    "arrow-turn-down-left"
+  ],
+  "volume off": [
+    "speaker-x-mark"
+  ],
+  "user remove": [
+    "user-minus"
+  ],
+  "save as": [
+    "arrow-down-on-square-stack",
+    "arrow-down-on-square"
+  ],
+  "submarine": [],
+  "tau ngam": [],
+  "tau dien ngam": [],
+  "checkmark": ["check"],
+  "check mark": ["check"],
+  "chặn": ["no-symbol"],
+  "ẩn": ["eye-slash"],
+  "in": ["printer"],
+  "successful": ["check-circle", "check"],
+  "successfully": ["check-circle", "check"],
+  "succeeded": ["check-circle", "check"],
+  "hoan tat": ["check-circle", "check"],
+  "fail": ["x-circle"],
+  "fails": ["x-circle"],
+  "failing": ["x-circle"],
+  "errors": ["x-circle", "exclamation-circle"],
+  "bi loi": ["x-circle", "exclamation-circle"],
+  "warnings": ["exclamation-triangle"],
+  "caution": ["exclamation-triangle"],
+  "alerts": ["exclamation-triangle"],
+  "location off": [],
+  "location disabled": [],
+  "tat dinh vi": [],
+  "tat vi tri": [],
+  "wifi off": ["signal-slash"],
+  "wifi disconnected": ["signal-slash"],
+  "wifi disabled": ["signal-slash"],
+  "tat wifi": ["signal-slash"],
+  "mat ket noi wifi": ["signal-slash"],
+  "microphone off": [],
+  "mic off": [],
+  "microphone muted": [],
+  "mute microphone": [],
+  "tat micro": [],
+  "tat mic": [],
+  "camera off": ["video-camera-slash"],
+  "camera disabled": ["video-camera-slash"],
+  "tat camera": ["video-camera-slash"],
+  "bluetooth off": [],
+  "bluetooth disconnected": [],
+  "tat bluetooth": [],
+  "video off": ["video-camera-slash"],
+  "video disabled": ["video-camera-slash"],
+  "tat video": ["video-camera-slash"],
+  "report document": ["document-chart-bar"],
+  "block user": ["no-symbol"],
+  "building block": ["cube"],
+  "pin message": [],
+  "map pin": ["map-pin"],
+  "record audio": [],
+  "vinyl record": [],
+  "text note": ["document-text"],
+  "music note": ["musical-note"],
+  "mã": ["code-bracket"],
+  "mời": ["user-plus"],
+  "duyệt": ["check-circle", "check-badge"],
+  "dừng": ["stop"],
+  "chấm điểm": ["star"],
+  "gắn thẻ": ["tag"],
+  "tạo tài khoản": ["user-plus", "arrow-left-end-on-rectangle"],
+  "disconnected": ["signal-slash"],
+  "paused": ["pause"],
+  "tạo": ["plus"],
+  "create account": ["user-plus", "arrow-left-end-on-rectangle"],
+  "đăng ký nhận tin": [],
+  "bien lai": ["receipt-percent", "document-text"],
+  "ngoai tuyen": ["signal-slash"],
+  "repost": ["arrow-path-rounded-square"],
+  "retweet": ["arrow-path-rounded-square"],
+  "reshare": ["arrow-path-rounded-square"],
+  "dang lai": ["arrow-path-rounded-square"],
+  "chia se lai": ["arrow-path-rounded-square"],
+  "correct": ["check-circle", "check"],
+  "right answer": ["check-circle", "check"],
+  "correct answer": ["check-circle", "check"],
+  "đúng": ["check-circle", "check"],
+  "cau tra loi dung": ["check-circle", "check"],
+  "wrong answer": ["x-circle", "x-mark"],
+  "incorrect answer": ["x-circle", "x-mark"],
+  "sai": ["x-circle", "x-mark"],
+  "cau tra loi sai": ["x-circle", "x-mark"],
+  "notification off": ["bell-slash"],
+  "notifications off": ["bell-slash"],
+  "notification disabled": ["bell-slash"],
+  "notifications disabled": ["bell-slash"],
+  "no notification": ["bell-slash"],
+  "no notifications": ["bell-slash"],
+  "sync failed": ["exclamation-circle", "x-circle"],
+  "sync error": ["exclamation-circle", "x-circle"],
+  "backup failed": ["exclamation-circle", "x-circle"],
+  "backup error": ["exclamation-circle", "x-circle"],
+  "cloud error": ["exclamation-circle", "x-circle"],
+  "cloud failed": ["exclamation-circle", "x-circle"],
+  "dong bo that bai": ["exclamation-circle", "x-circle"],
+  "sao luu that bai": ["exclamation-circle", "x-circle"],
+  "sync success": ["check-circle", "check"],
+  "backup success": ["check-circle", "check"],
+  "cloud success": ["check-circle", "check"],
+  "dong bo thanh cong": ["check-circle", "check"],
+  "sao luu thanh cong": ["check-circle", "check"],
+  "tìm": ["magnifying-glass"],
+  "tắt máy": ["power"],
+  "like heart": ["heart"],
+  "rác": ["trash"],
+  "sửa": ["pencil", "pencil-square"],
+  "trống": ["inbox", "archive-box"],
+  "battery low": ["battery-0"],
+  "import file": ["arrow-down-tray"],
+  "nhap file": ["arrow-down-tray"],
+  "sync fail": ["exclamation-circle", "x-circle"],
+  "dong bo loi": ["exclamation-circle", "x-circle"],
+  "loi dong bo": ["exclamation-circle", "x-circle"],
+  "dong bo khong thanh cong": ["exclamation-circle", "x-circle"],
+  "completed": ["check-circle","check"],
+  "finished": ["check-circle","check"],
+  "approved": ["check-circle","check"],
+  "da hoan thanh": ["check-circle","check"],
+  "da duyet": ["check-circle","check"],
+  "duoc duyet": ["check-circle","check"],
+  "da xac minh": ["check-badge"],
+  "xong": ["check"],
+  "da xong": ["check"],
+  "declined": ["x-circle"],
+  "rejected": ["x-circle"],
+  "denied": ["x-circle"],
+  "refused": ["x-circle"],
+  "bi tu choi": ["x-circle"],
+  "da tu choi": ["x-circle"],
+  "cellular": [],
+  "cellular signal": [],
+  "signal bars": [],
+  "cell signal": [],
+  "mobile signal": [],
+  "cuong do song": [],
+  "cancelled": ["x-circle","x-mark"],
+  "canceled": ["x-circle","x-mark"],
+  "bi huy": ["x-circle","x-mark"],
+  "da huy": ["x-circle","x-mark"],
+  "da bi huy": ["x-circle","x-mark"],
+  "expired": ["clock","exclamation-circle"],
+  "het han": ["clock","exclamation-circle"],
+  "da het han": ["clock","exclamation-circle"],
+  "expiry": ["clock","exclamation-circle"],
+  "expiration": ["clock","exclamation-circle"],
+  "expire": ["exclamation-triangle","clock"],
+  "expires": ["exclamation-triangle","clock"],
+  "expiring": ["exclamation-triangle","clock"],
+  "expiring soon": ["exclamation-triangle","clock"],
+  "sap het han": ["exclamation-triangle","clock"],
+  "countdown": ["clock"],
+  "dem nguoc": ["clock"],
+  "fee": ["receipt-percent","banknotes"],
+  "phí": ["receipt-percent","banknotes"],
+  "candidate": ["user", "users"],
+  "ung vien": ["user", "users"],
+  "recruit": ["user-plus","briefcase"],
+  "recruiting": ["user-plus","briefcase"],
+  "recruitment": ["user-plus","briefcase"],
+  "hiring": ["user-plus","briefcase"],
+  "tuyen dung": ["user-plus","briefcase"],
+  "cho duyet": ["clock"],
+  "rename": ["pencil","pencil-square"],
+  "doi ten": ["pencil","pencil-square"],
+  "reset": ["arrow-path","arrow-uturn-left"],
+  "dat lai": ["arrow-path","arrow-uturn-left"],
+  "unmute": ["speaker-wave"],
+  "bat tieng": ["speaker-wave"],
+  "preview": ["eye"],
+  "xem truoc": ["eye"],
+  "connect": ["link"],
+  "ket noi": ["link"],
+  "disconnect": ["signal-slash"],
+  "ngat ket noi": ["signal-slash"],
+  "install": ["arrow-down-tray"],
+  "uninstall": ["trash"],
+  "go cai dat": ["trash"],
+  "merge": [],
+  "assign": ["user-plus"],
+  "giao viec": ["user-plus"],
+  "phan cong": ["user-plus"],
+  "draft": ["document-text","pencil-square"],
+  "ban nhap": ["document-text","pencil-square"],
+  "required": [],
+  "bat buoc": [],
+  "abuse": ["flag"],
+  "confirmation": ["check"],
+  "verification": ["check-badge"],
+  "passed": ["check-circle","check"],
+  "shipment": ["truck"],
+  "balance": ["wallet"],
+  "so du": ["wallet"],
+  "trip": [],
+  "chuyen di": [],
+  "continue": ["chevron-right","arrow-right"],
+  "tiep tuc": ["chevron-right","arrow-right"],
+  "buffering": ["arrow-path"],
+  "timeline": ["clock"],
+  "airplane": [],
+  "horizontal rule": ["minus"],
+  "divider": ["minus"],
+  "horizontal line": ["minus"],
+  "separator": ["minus"],
+  "line": ["minus"],
+  "human resources": ["identification","users"],
+  "nhan su": ["identification","users"],
+  "hr": ["minus","identification"],
+  "submit": ["paper-airplane"],
+  "online": ["signal", "wifi"],
+  "explain": ["information-circle","question-mark-circle"],
+  "explanation": ["information-circle","question-mark-circle"],
+  "giai thich": ["information-circle","question-mark-circle"],
+  "luu y": ["information-circle","exclamation-circle"],
+  "luu tam": ["information-circle"],
+  "luu luong": ["chart-bar","chart-pie"],
+  "luu thong": ["arrow-path"],
+  "luu niem": ["gift"],
+  "lưu trú": ["building-office", "home", "archive-box"],
+  "luu dong": ["device-phone-mobile"],
+  "gui xe": [],
+  "gui hang": ["truck"],
+  "gui tiet kiem": ["banknotes"],
+  "tim hieu": ["information-circle"],
+  "dong gop": ["gift"],
+  "dong goi": ["archive-box"],
+  "dong bang": [],
+  "dong cua": [],
+  "dong tien": ["credit-card","wallet"],
+  "dong phi": ["credit-card","wallet"],
+  "tai trong": ["scale"],
+  "mo nhac": ["play"],
+  "sua xe": ["wrench"],
+  "chia tay": [],
+  "booking": ["ticket","calendar"],
+  "reservation": ["ticket","calendar"],
+  "dat cho": ["ticket","calendar"],
+  "sent": ["paper-airplane"],
+  "da gui": ["paper-airplane"],
+  "shipped": ["truck"],
+  "da gui hang": ["truck"],
+  "delivered": ["truck"],
+  "da giao": ["truck"],
+  "da giao hang": ["truck"],
+  "paper plane": ["paper-airplane"],
+  "paper airplane": ["paper-airplane"],
+  "may bay giay": ["paper-airplane"],
+  "paint bucket": ["paint-brush","swatch"],
+  "to mau": ["paint-brush","swatch"],
+  "mark as done": ["check"],
+  "mark done": ["check"],
+  "mark as complete": ["check"],
+  "danh dau hoan thanh": ["check"],
+  "thẻ": ["credit-card","tag"],
+  "candidates": ["users","user"],
+  "circled": [],
+  "booked": ["ticket","calendar"],
+  "training": ["academic-cap"],
+  "watched": ["eye"],
+  "watching": ["eye"],
+  "delivering": ["truck"],
+  "out for delivery": ["truck"],
+  "returned": ["arrow-uturn-left"],
+  "da tra hang": ["arrow-uturn-left"],
+  "refunded": ["receipt-refund"],
+  "hoan tien": ["receipt-refund"],
+  "da hoan tien": ["receipt-refund"],
+  "o khoa": ["lock-closed"],
+  "o vuong": [],
+  "o cam": [],
+  "o du": [],
+  "o nhap": [],
+  "o nhap lieu": [],
+  "luu hanh": ["share", "arrow-up-on-square"],
+  "luu hoc": ["academic-cap"],
+  "enabled": [],
+  "medium size": [],
+  "size medium": [],
+  "unpaid": ["clock"],
+  "not paid": ["clock"],
+  "chua thanh toan": ["clock"],
+  "not yet": ["clock"],
+  "face time": ["video-camera"],
+  "facetime": ["video-camera"],
+  "message read": ["check"],
+  "tai khoan bi khoa": ["lock-closed","user"],
+  "paperplane": ["paper-airplane"],
+  "starred": ["star"],
+  "activated": [],
+  "checkbox": [],
+  "o dia": ["server"],
+  "strength training": [],
+  "weight training": [],
+  "fitness training": [],
+  "bật": ["power"],
+  "đã bật": [],
+  "da bat": [],
+  "kich hoat": [],
+  "da kich hoat": [],
+  "chua ket noi": ["link-slash"],
+  "not connected": ["link-slash"],
+  "lua chon": [],
+  "o lua chon": [],
+  "check box": [],
+  "o danh dau": [],
+  "in stock": [],
+  "stocked": [],
+  "con hang": [],
+  "tra hang": ["arrow-uturn-left","receipt-refund"],
+  "doi tra": ["arrow-uturn-left"],
+  "hang hoan tra": ["arrow-uturn-left"],
+  "snowflake": [],
+  "username": ["user","user-circle"],
+  "user name": ["user","user-circle"],
+  "online user": ["user","user-circle"],
+  "user online": ["user","user-circle"],
+  "o khoa cua": ["lock-closed"],
+  "switch on": ["power"],
+  "not delivered": ["clock"],
+  "undelivered": ["clock"],
+  "chua giao": ["clock"],
+  "chua giao hang": ["clock"],
+  "connected": ["link"],
+  "toggle on": ["power"],
+  "sun": ["sun"],
+  "brightness": ["sun"],
+  "do sang": ["sun"],
+  "la cay": [],
+  "take photo": ["camera"],
+  "report bug": ["bug-ant"],
+  "buy": ["shopping-cart"],
+  "mua": ["shopping-cart"],
+  "cau hoi": ["question-mark-circle"],
+  "pho bien": ["fire","star"],
+  "truc tuyen": ["signal","wifi"],
+  "bi khoa": ["lock-closed"],
+  "bi vo hieu": ["no-symbol"],
+  "truoc": ["arrow-left","chevron-left"],
+  "nop": ["paper-airplane"],
+  "tia chop": ["bolt"],
+  "hien thi": ["eye"],
+  "heartbeat": [],
+  "animal": [],
+  "dong vat": [],
+  "game": [],
+  "tro choi": [],
+  "ruler": [],
+  "thuoc ke": [],
+  "hammer": [],
+  "bua": [],
+  "paint": ["paint-brush"],
+  "son": ["paint-brush"],
+  "list view": ["list-bullet"],
+  "dang danh sach": ["list-bullet"],
+  "pin pad": ["lock-closed","key"],
+  "enter pin": ["lock-closed","key"],
+  "domain name": ["globe-alt"],
+  "ten mien": ["globe-alt"],
+  "touch": ["cursor-arrow-ripple"],
+  "chạm": ["cursor-arrow-ripple"],
+  "tài xế": [],
+  "tai xe": [],
+  "download completed": ["check-circle"],
+  "download finished": ["check-circle"],
+  "tai xong": ["check-circle"],
+  "da tai xuong": ["check-circle"],
+  "da tai ve": ["check-circle"],
+  "tai xuong hoan tat": ["check-circle"],
+  "upload completed": ["check-circle"],
+  "da tai len": ["check-circle"],
+  "tai len hoan tat": ["check-circle"],
+  "video camera off": ["video-camera-slash"],
+  "security camera off": ["video-camera-slash"],
+  "no photography": [],
+  "cam chup anh": [],
+  "khong duoc chup anh": [],
+  "overdue": ["exclamation-circle","clock"],
+  "qua han": ["exclamation-circle","clock"],
+  "deadline": ["calendar","clock"],
+  "due date": ["calendar","clock"],
+  "han chot": ["calendar","clock"],
+  "han nop": ["calendar","clock"],
+  "da xem": ["check"],
+  "read receipt": ["check"],
+  "read receipts": ["check"],
+  "message seen": ["check"],
+  "viec lam": ["briefcase"],
+  "add bookmark": ["bookmark"],
+  "bookmark add": ["bookmark"],
+  "them dau trang": ["bookmark"],
+  "lowest volume": ["speaker-wave"],
+  "minimum volume": ["speaker-wave"],
+  "min volume": ["speaker-wave"],
+  "am luong toi thieu": ["speaker-wave"],
+  "am luong nho nhat": ["speaker-wave"],
+  "return assignment": ["clipboard-document-check"],
+  "send back assignment": ["clipboard-document-check"],
+  "return for revision": ["clipboard-document-check"],
+  "send back for revision": ["clipboard-document-check"],
+  "tra bai lam lai": ["clipboard-document-check"],
+  "gui tra bai tap": ["clipboard-document-check"],
+  "tra lai bai tap": ["clipboard-document-check"],
+  "tra lai bai": ["clipboard-document-check"],
+  "returned assignment": ["clipboard-document-check"],
+  "bai tap da tra": ["clipboard-document-check"],
+  "bai da tra": ["clipboard-document-check"],
+  "da tra bai": ["clipboard-document-check"],
+  "bai tap duoc tra lai": ["clipboard-document-check"],
+  "hail storm": [],
+  "hail taxi": ["hand-raised"],
+  "photo album": ["photo"],
+  "dong bo xong": ["check-circle", "check"],
+  "da dong bo": ["check-circle", "check"],
+  "dong bo hoan tat": ["check-circle", "check"],
+  "sync complete": ["check-circle", "check"],
+  "sync completed": ["check-circle", "check"],
+  "sync done": ["check-circle", "check"],
+  "dong cua so": ["x-mark"],
+  "hoc truc tuyen": ["academic-cap"],
+  "deactivated": ["no-symbol"],
+  "vo hieu": ["no-symbol"],
+  "vo hieu hoa": ["no-symbol"],
+  "disabled person": [],
+  "nguoi khuyet tat": [],
+  "accessibility": [],
+  "window blind": [],
+  "blind person": [],
+  "no photos": [],
+  "no photo": [],
+  "no pictures": [],
+  "no camera": ["video-camera-slash"],
+  "khong chup anh": [],
+  "khoa học": ["beaker"],
+  "dialog": ["window"],
+  "hop thoai": ["window"],
+  "ba lo": [],
+  "va li": [],
+  "ti vi": ["tv"],
+  "cafe": [],
+  "course schedule": ["calendar"],
+  "timetable": ["calendar"],
+  "thoi khoa bieu": ["calendar"],
+  "seen": ["check"],
+  "tra lai": ["arrow-uturn-left","receipt-refund"],
+  "bai tap tra lai": ["clipboard-document-check"],
+  "tat may anh": ["video-camera-slash"],
+  "no smoking": [],
+  "unlink": ["link-slash"],
+  "not yet paid": ["clock"],
+  "lich hen": ["calendar"],
+  "mat trang": ["moon"],
+  "disabled people": [],
+  "khuyet tat": [],
+  "fished": [],
+  "fishing": [],
+  "tai khoan bi vo hieu": ["user-minus"],
+  "vo hieu hoa tai khoan": ["user-minus"],
+  "disabled account": ["user-minus"],
+  "deactivated account": ["user-minus"]
+}

@@ -1,0 +1,48 @@
+name: Bug report
+description: Something in the generator, the Swift package, the Android modules, the web packages or the skill does not work.
+labels: [bug]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Swift package (apple/)
+        - Android modules (android/)
+        - Web packages (web/)
+        - Skill (skills/icon-kit)
+        - Generator (tools/)
+        - Documentation or CI
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: IconKit version or commit
+      placeholder: "0.1.0 or a commit SHA"
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Icon pack and style, if relevant
+      placeholder: "lucide / solar linear / material outlined"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Exact commands or a minimal project. Paste error output as text.
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Node, Xcode/Swift, Android Gradle Plugin, bundler, OS (whichever apply).

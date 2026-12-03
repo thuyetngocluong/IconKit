@@ -1,0 +1,122 @@
+{
+ "generatedBy": "node tools/packs/refresh-phosphor-metadata.mjs",
+ "upstream": {
+  "catalogVersion": "2.1.1",
+  "renames": {
+   "source": "GitHub release notes of https://github.com/phosphor-icons/homepage: rename lines of v1.3.1, v2.0.0, v2.1.0, recorded verbatim",
+   "releases": [
+    {
+     "tag": "v1.3.1",
+     "url": "https://github.com/phosphor-icons/homepage/releases/tag/v1.3.1",
+     "published": "2021-07-08T06:01:24Z",
+     "lines": [
+      "Name change: `pedestrian` → `person`"
+     ]
+    },
+    {
+     "tag": "v2.0.0",
+     "url": "https://github.com/phosphor-icons/homepage/releases/tag/v2.0.0",
+     "published": "2023-03-08T09:00:31Z",
+     "lines": [
+      "Renamed `activity` to `pulse`",
+      "Renamed `circle-wavy` to `seal`",
+      "Renamed `circle-wavy-check` to `seal-check`",
+      "Renamed `circle-wavy-question` to `seal-question`",
+      "Renamed `circle-wavy-warning` to `seal-warning`",
+      "Renamed `file-dotted` to `file-dashed`",
+      "Renamed `file-search` to `file-magnifying-glass`",
+      "Renamed `folder-dotted` to `folder-dashed`",
+      "Renamed `folder-simple-dotted` to `folder-simple-dashed`",
+      "Renamed `text-bolder` to `text-b`"
+     ]
+    },
+    {
+     "tag": "v2.1.0",
+     "url": "https://github.com/phosphor-icons/homepage/releases/tag/v2.1.0",
+     "published": "2024-03-31T04:22:40Z",
+     "lines": [
+      "Renamed `archive-box` to `box-arrow-down`",
+      "Renamed `archive-tray` to `tray-arrow-down`"
+     ],
+     "deprecatedLines": [
+      "Deprecated `folder-notch-*` icons, which now alias to their `folder-*` counterparts"
+     ]
+    }
+   ],
+   "rows": [
+    {
+     "from": "pedestrian",
+     "to": "person",
+     "tag": "v1.3.1"
+    },
+    {
+     "from": "activity",
+     "to": "pulse",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "circle-wavy",
+     "to": "seal",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "circle-wavy-check",
+     "to": "seal-check",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "circle-wavy-question",
+     "to": "seal-question",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "circle-wavy-warning",
+     "to": "seal-warning",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "file-dotted",
+     "to": "file-dashed",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "file-search",
+     "to": "file-magnifying-glass",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "folder-dotted",
+     "to": "folder-dashed",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "folder-simple-dotted",
+     "to": "folder-simple-dashed",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "text-bolder",
+     "to": "text-b",
+     "tag": "v2.0.0"
+    },
+    {
+     "from": "archive-box",
+     "to": "box-arrow-down",
+     "tag": "v2.1.0"
+    },
+    {
+     "from": "archive-tray",
+     "to": "tray-arrow-down",
+     "tag": "v2.1.0"
+    }
+   ],
+   "deprecatedFamilies": [
+    {
+     "from": "folder-notch",
+     "to": "folder",
+     "tag": "v2.1.0"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "icons-solar-sample-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "e2e": "node e2e/check.mjs"
+  },
+  "dependencies": {
+    "@iconkit/icons-bootstrap": "workspace:*",
+    "@iconkit/icons-heroicons": "workspace:*",
+    "@iconkit/icons-lucide": "workspace:*",
+    "@iconkit/icons-material": "workspace:*",
+    "@iconkit/icons-phosphor": "workspace:*",
+    "@iconkit/icons-solar": "workspace:*",
+    "@iconkit/icons-tabler": "workspace:*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "playwright-core": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

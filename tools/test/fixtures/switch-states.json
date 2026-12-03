@@ -1,0 +1,41 @@
+{
+  "_comment": "The switch / toggle icons of every pack and the state their DRAWING shows, decided by rendering each icon and looking at it (not by its name): 'on' = the knob sits on the right of a filled or outlined track (the switch is turned on), 'off' = the knob on the left; 'both' = two switches, one of each; an electrical circuit switch is 'off' open (lever raised) and 'on' closed. Solar, Lucide, Phosphor and Tabler name the icons by the side the knob is on: toggle-left is the OFF switch, toggle-right the ON switch. Heroicons has no switch icon. The search tests read the keys that mean on / off against this file. 'none' = the name says toggle but the drawing is not a switch (a clock, a letter case, a frame with a dashed side: rendered and looked at).",
+  "solar": {
+    "toggle-left": "off",
+    "toggle-right": "on"
+  },
+  "lucide": {
+    "toggle-left": "off",
+    "toggle-right": "on"
+  },
+  "heroicons": {},
+  "phosphor": {
+    "toggle-left": "off",
+    "toggle-right": "on"
+  },
+  "tabler": {
+    "toggle-left": "off",
+    "toggle-right": "on",
+    "circuit-switch-open": "off",
+    "circuit-switch-closed": "on",
+    "history-toggle": "none",
+    "letter-case-toggle": "none",
+    "square-toggle": "none",
+    "square-toggle-horizontal": "none"
+  },
+  "bootstrap": {
+    "toggle-on": "on",
+    "toggle-off": "off",
+    "toggle2-on": "on",
+    "toggle2-off": "off",
+    "toggles": "both",
+    "toggles2": "both"
+  },
+  "material": {
+    "toggle-on": "on",
+    "toggle-off": "off",
+    "shield-toggle": "both",
+    "history-toggle-off": "none",
+    "legend-toggle": "none"
+  }
+}

@@ -1,0 +1,43 @@
+# Normalise line endings: LF in the repository and in checkouts.
+* text=auto eol=lf
+
+# Windows batch scripts (android/gradlew.bat): cmd.exe can mis-parse batch labels in
+# an LF file, so this one keeps CRLF, as Gradle's own init template does.
+*.bat text eol=crlf
+
+# Generated output: collapsed in pull-request diffs and excluded from language statistics.
+# Never edit these by hand; change tools/ and run `node tools/cli.mjs gen`.
+apple/Sources/** linguist-generated=true
+Package.swift linguist-generated=true
+NOTICE linguist-generated=true
+skills/icon-kit/** linguist-generated=true
+web/*/dist/** linguist-generated=true
+web/*/package.json linguist-generated=true
+web/*/README.md linguist-generated=true
+web/*/LICENSE linguist-generated=true
+web/*/NOTICE linguist-generated=true
+android/*-drawable*/** linguist-generated=true
+android/*-compose*/** linguist-generated=true
+android/sample/src/gallery/kotlin/**/generated/** linguist-generated=true
+android/sample/src/gallery/assets/** linguist-generated=true
+samples/apple/IconGallery/SearchCatalog/** linguist-generated=true
+pnpm-lock.yaml linguist-generated=true
+
+# Vendored upstream data (refreshed by tools/packs/refresh-*.mjs, reviewed as a diff).
+packs/*/metadata.json linguist-vendored=true
+
+# Binary files.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.jar binary
+*.aar binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.pdf binary
+*.zip binary
+*.tgz binary

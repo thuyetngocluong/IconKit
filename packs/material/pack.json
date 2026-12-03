@@ -1,0 +1,65 @@
+{
+  "id": "material",
+  "displayName": "Material Symbols",
+  "source": {
+    "type": "npm",
+    "package": "@material-symbols/svg-400",
+    "version": "0.49.0",
+    "tarball": "https://registry.npmjs.org/@material-symbols/svg-400/-/svg-400-0.49.0.tgz",
+    "integrity": "sha512-zXwn52xxfAqmmHdhiNmuP3qqHqr/xRp7XchR38Rfujk8kdx2jg4xmv9uLobU2nYHPMnaXew8eU3KadrdZqF2sA=="
+  },
+  "metadataSource": {
+    "url": "https://fonts.google.com/metadata/icons?key=material_symbols&incomplete=true"
+  },
+  "identifiers": {
+    "collection": "MaterialSymbols",
+    "icon": "MaterialSymbol",
+    "label": "materialSymbol"
+  },
+  "viewBox": 960,
+  "viewBoxOrigin": { "x": 0, "y": -960 },
+  "size": 24,
+  "docExample": "3d-rotation",
+  "formerNamesNote": "the npm package has no rename history and Google's metadata endpoint has no renamed or removed field, so no former name can be verified against published versions",
+  "defaultStrokeWidth": 1,
+  "styles": [
+    { "id": "outlined", "kind": "fill", "duotone": false },
+    { "id": "outlined-fill", "kind": "fill", "duotone": false },
+    { "id": "rounded", "kind": "fill", "duotone": false },
+    { "id": "rounded-fill", "kind": "fill", "duotone": false },
+    { "id": "sharp", "kind": "fill", "duotone": false },
+    { "id": "sharp-fill", "kind": "fill", "duotone": false }
+  ],
+  "looks": {
+    "filled": {
+      "family": { "outlined": "outlined-fill", "rounded": "rounded-fill", "sharp": "sharp-fill" },
+      "default": "outlined-fill"
+    },
+    "outline": {
+      "family": { "outlined": "outlined", "outlined-fill": "outlined", "rounded": "rounded", "rounded-fill": "rounded", "sharp": "sharp", "sharp-fill": "sharp" },
+      "default": "outlined"
+    }
+  },
+  "license": {
+    "attribution": "none",
+    "artwork": "Apache-2.0",
+    "artworkAuthor": "Google",
+    "artworkUrl": "https://fonts.google.com/icons",
+    "upstream": "https://github.com/marella/material-symbols",
+    "textFile": "LICENSE",
+    "packagedBy": {
+      "author": "marella",
+      "url": "https://github.com/marella/material-symbols",
+      "license": "Apache-2.0"
+    },
+    "changes": [
+      "Material Symbols is Google's icon set (https://github.com/google/material-design-icons, Apache-2.0); the SVG",
+      "files used here are the weight 400 files that marella publishes as @material-symbols/svg-400. Weight 400, and",
+      "the optical size and grade of those files, are fixed: this is the icon set drawn as static vectors, not the variable font.",
+      "Changes made: the SVG sources were converted mechanically to platform formats. The viewBox keeps its origin",
+      "(0 -960); Android drawables wrap the path in a group translated by 960 so that the viewport starts at 0 0.",
+      "The files have no fill attribute (SVG's default black fill); the converted icons are filled with the tint colour.",
+      "No icon was redrawn or removed."
+    ]
+  }
+}

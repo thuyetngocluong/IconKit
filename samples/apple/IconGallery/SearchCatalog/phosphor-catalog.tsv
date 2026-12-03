@@ -1,0 +1,1512 @@
+acorn	finances	finances,nature,savings,nut,vegetable,veggies,food,groceries,market
+address-book	communications	communications,contacts,directory,roledex
+address-book-tabs	communications	communications,contacts,directory,roledex
+air-traffic-control	maps-and-travel	maps-and-travel,airport,travel,transportation,buildings
+airplane	maps-and-travel	maps-and-travel,objects,vehicles,airports,flights,flying,planes,transit,transportation,traveling
+airplane-in-flight	maps-and-travel	maps-and-travel,objects,vehicles,airports,flights,flying,planes,transit,transportation,traveling,arrival
+airplane-landing	maps-and-travel	maps-and-travel,objects,vehicles,airports,flights,flying,planes,transit,transportation,traveling,arrival
+airplane-takeoff	maps-and-travel	maps-and-travel,objects,vehicles,airports,flights,flying,planes,transit,transportation,traveling,departure
+airplane-taxiing	maps-and-travel	maps-and-travel,objects,vehicles,airports,flights,flying,planes,transit,transportation,traveling,arrival
+airplane-tilt	maps-and-travel	maps-and-travel,objects,vehicles,airports,flights,flying,planes,transit,transportation,traveling,departure
+airplay	media	media,system,apple,screencasting,television,tv
+alarm	system	system,times,timer,clock,schedule,events,watch
+alien	games	games,ufo,space,flying saucer,extra terrestrial,sci-fi
+align-bottom	design	design,editor,alignment,arrangement,layout,flush bottom
+align-bottom-simple	design	design,editor,alignment,arrangement,layout,flush bottom
+align-center-horizontal	design	design,editor,alignment,arrangement,layout,centered,middle
+align-center-horizontal-simple	design	design,editor,alignment,arrangement,layout,centered,middle
+align-center-vertical	design	design,editor,alignment,arrangement,layout,centered,middle
+align-center-vertical-simple	design	design,editor,alignment,arrangement,layout,centered,middle
+align-left	design	design,editor,alignment,arrangement,layout,flush left
+align-left-simple	design	design,editor,alignment,arrangement,layout,flush left
+align-right	design	design,editor,alignment,arrangement,layout,flush right
+align-right-simple	design	design,editor,alignment,arrangement,layout,flush right
+align-top	design	design,editor,alignment,arrangement,layout,flush top
+align-top-simple	design	design,editor,alignment,arrangement,layout,flush top
+amazon-logo	brands	brands,ecommerce,shopping,logos
+ambulance	health-and-wellness	health-and-wellness,maps-and-travel,objects,first-aid,emt,medical,medicine,injury,safety,emergency,doctor,vehicles,maps and travel
+anchor	communications	communications,maps-and-travel,objects,nautical,boats,ships,hope,safety,insurance,maps and travel
+anchor-simple	communications	communications,maps-and-travel,objects,nautical,boats,ships,hope,safety,insurance,maps and travel
+android-logo	brands	brands,technology-and-development,system,logos,google,mobile,phone,cellular,cellphone,technology and development
+angle	design	design,objects,geometry,trigonometry,degrees,radians,measurement,protractor,compass,arc
+angular-logo	brands	brands,technology-and-development,framework,javascript,google,web,technology and development
+aperture	design	design,media,photography,cameras,pictures,lens
+app-store-logo	brands	brands,macintosh,imac,iphone,ipad,macos,ios
+app-window	communications	communications,system,windows,software,programs,applications
+apple-logo	brands	brands,macintosh,imac,iphone,ipad,macos,ios
+apple-podcasts-logo	brands	brands,media,macintosh,imac,iphone,ipad,macos,ios
+approximate-equals	finances	finances,technology-and-development,≈,is approximately equal to,congruent,equality,equivalent,equivalence,comparison,mathematics,arithmetic,calculator,technology and development
+archive	office	office,system,saved,saving,archived,archiving,archival,downloaded,downloading
+armchair	objects	objects,commerce,seat,furniture
+arrow-arc-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-arc-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-double-up-left	arrows	arrows,directional,pointer,pointing,arrowhead,reply-all
+arrow-bend-double-up-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-down-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-down-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-left-down	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-left-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-right-down	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-right-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-bend-up-left	arrows	arrows,directional,pointer,pointing,arrowhead,reply,re
+arrow-bend-up-right	arrows	arrows,directional,pointer,pointing,arrowhead,forward,fwd
+arrow-circle-down	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-circle-down-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-circle-down-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-circle-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-circle-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-circle-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-circle-up-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-circle-up-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-clockwise	arrows	arrows,directional,pointer,pointing,arrowhead,redo,refreshing,rotate,spin,flip
+arrow-counter-clockwise	arrows	arrows,directional,pointer,pointing,arrowhead,undo,refreshing,rotate,spin,flip
+arrow-down	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-down-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-down-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-down-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-down-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-left-down	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-left-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-right-down	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-right-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-up-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-elbow-up-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-fat-down	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-left	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-line-down	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-line-left	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-line-right	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-line-up	arrows	arrows,directional,pointer,pointing,arrowhead,caps lock,outlined
+arrow-fat-lines-down	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-lines-left	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-lines-right	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-lines-up	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-right	arrows	arrows,directional,pointer,pointing,arrowhead,outlined
+arrow-fat-up	arrows	arrows,directional,pointer,pointing,arrowhead,shift,outlined
+arrow-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-line-down	arrows	arrows,directional,pointer,pointing,arrowhead,bottom
+arrow-line-down-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-line-down-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-line-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-line-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-line-up	arrows	arrows,directional,pointer,pointing,arrowhead,top
+arrow-line-up-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-line-up-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-down	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-down-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-down-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-in	arrows	arrows,import,directional,pointer,pointing,arrowhead
+arrow-square-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-out	arrows	arrows,export,external,directional,pointer,pointing,arrowhead
+arrow-square-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-up-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-square-up-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-u-down-left	arrows	arrows,directional,pointer,pointing,arrowhead,undo,return,u-turns
+arrow-u-down-right	arrows	arrows,directional,pointer,pointing,arrowhead,redo,u-turns
+arrow-u-left-down	arrows	arrows,directional,pointer,pointing,arrowhead,undo,return,u-turns
+arrow-u-left-up	arrows	arrows,directional,pointer,pointing,arrowhead,redo,u-turns
+arrow-u-right-down	arrows	arrows,directional,pointer,pointing,arrowhead,undo,return,u-turns
+arrow-u-right-up	arrows	arrows,directional,pointer,pointing,arrowhead,redo,u-turns
+arrow-u-up-left	arrows	arrows,directional,pointer,pointing,arrowhead,undo,return,u-turns
+arrow-u-up-right	arrows	arrows,directional,pointer,pointing,arrowhead,redo,u-turns
+arrow-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-up-left	arrows	arrows,directional,pointer,pointing,arrowhead
+arrow-up-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrows-clockwise	arrows	arrows,directional,pointer,pointing,arrowhead,redo,refreshing,sync,synchronize,rotate,spin,flip
+arrows-counter-clockwise	arrows	arrows,directional,pointer,pointing,arrowhead,undo,refreshing,rotate,spin,flip
+arrows-down-up	arrows	arrows,directional,pointer,pointing,arrowhead
+arrows-horizontal	arrows	arrows,directional,pointer,cursor,resize,expand,left,right
+arrows-in	arrows	arrows,directional,pointer,pointing,arrowhead,collapse,minimize,resize,shrink
+arrows-in-cardinal	arrows	arrows,directional,pointer,pointing,arrowhead,collapse,minimize,resize,shrink
+arrows-in-line-horizontal	arrows	arrows,design,editor,directional,pointer,pointing,arrowhead,close,center,align
+arrows-in-line-vertical	arrows	arrows,design,editor,directional,pointer,pointing,arrowhead,close,center,align
+arrows-in-simple	arrows	arrows,directional,pointer,pointing,arrowhead,collapse,minimize,resize
+arrows-left-right	arrows	arrows,directional,pointer,pointing,arrowhead
+arrows-merge	arrows	arrows,arrowheads,join,combine
+arrows-out	arrows	arrows,directional,pointer,pointing,arrowhead,expand,fullscreen,resize,grow
+arrows-out-cardinal	arrows	arrows,directional,pointer,pointing,arrowhead,expand,fullscreen,resize,pan,move,grow
+arrows-out-line-horizontal	arrows	arrows,design,editor,directional,pointer,pointing,arrowhead,open,split
+arrows-out-line-vertical	arrows	arrows,design,editor,directional,pointer,pointing,arrowhead,open,split
+arrows-out-simple	arrows	arrows,directional,pointer,pointing,arrowhead,expand,fullscreen,resize
+arrows-split	arrows	arrows,arrowheads,fork
+arrows-vertical	arrows	arrows,directional,pointer,cursor,resize,expand,up,down
+article	media	media,objects,reading,writing,journals,periodicals,text,newspaper
+article-medium	media	media,objects,reading,writing,journals,periodicals,text,newspaper
+article-ny-times	media	media,objects,reading,writing,journals,periodicals,text,news,newspaper,nyt,new york times
+asclepius	health-and-wellness	health-and-wellness,caduceus,staff,mythology,rx,medicine,drugs,pharmacy,pharmacist,pharmaceuticals,doctor,hospital,snake,mercury,hermes
+asterisk	communications	communications,star,wildcard,bullet point,6,emergency
+asterisk-simple	communications	communications,star,wildcard,bullet point,5,emergency
+at	communications	communications,@,address,email,at symbol,commercial at,arobase
+atom	technology-and-development	technology-and-development,nature,atomic,nucleus,nuclear,reactor,science,physics,electron,automation,react
+avocado	commerce	commerce,nature,food,vegetable,veggie,fruit,groceries,market
+axe	commerce	commerce,objects,tools,carpentry,forestry,construction
+baby	people	people,health-and-wellness,infant,child,children,toddler,health and wellness
+baby-carriage	commerce	commerce,people,pram,stroller,infant,child,children,toddler
+backpack	commerce	commerce,objects,knapsack,camping,school,bag
+backspace	system	system,keyboard,remove,delete
+bag	commerce	commerce,objects,suitcase,valise,baggage,folders,portfolio
+bag-simple	commerce	commerce,objects,suitcase,valise,baggage,folders,portfolio
+balloon	commerce	commerce,objects,helium,birthday,party
+bandaids	health-and-wellness	health-and-wellness,bandages,medical,medicine,first aid,injury
+bank	finances	finances,maps-and-travel,banking,checking,money,savings,deposit,withdraw,places,locations,maps and travel
+barbell	health-and-wellness	health-and-wellness,gym,weights,dumbbells,strength training,workout,exercises,fitness
+barcode	commerce	commerce,system,upc,qr,products,shopping,scanner
+barn	commerce	commerce,maps-and-travel,animals,livestock,buildings,farming,agriculture,maps and travel
+barricade	maps-and-travel	maps-and-travel,objects,construction,safety,gate
+baseball	games	games,health-and-wellness,objects,sports,mlb,health and wellness
+baseball-cap	commerce	commerce,objects,clothes,clothing,sports,hat
+baseball-helmet	games	games,health-and-wellness,objects,sports,mlb,health and wellness
+basket	commerce	commerce,objects,ecommerce,market,cart,buying,shopping,groceries,checkout,places,locations
+basketball	games	games,health-and-wellness,objects,sports,nba,health and wellness
+bathtub	objects	objects,bath,shower,bathroom,faucet
+battery-charging	system	system,charged,charger,charging,power
+battery-charging-vertical	system	system,charged,charger,charging,power
+battery-empty	system	system,charged,charger,charging,power,dead
+battery-full	system	system,charged,charger,charging,power,filled
+battery-high	system	system,charged,charger,charging,power
+battery-low	system	system,charged,charger,charging,power
+battery-medium	system	system,charged,charger,charging,power
+battery-plus	system	system,charged,charger,charging,power
+battery-plus-vertical	system	system,charged,charger,charging,power
+battery-vertical-empty	system	system,charged,charger,charging,power,dead
+battery-vertical-full	system	system,charged,charger,charging,power
+battery-vertical-high	system	system,charged,charger,charging,power
+battery-vertical-low	system	system,charged,charger,charging,power
+battery-vertical-medium	system	system,charged,charger,charging,power
+battery-warning	system	system,charged,charger,charging,power,empty,critical
+battery-warning-vertical	system	system,charged,charger,charging,power,empty,critical
+beach-ball	games	games,health-and-wellness,objects,sports,ocean,party,health and wellness
+beanie	commerce	commerce,objects,clothes,clothing,sports,hat,winter
+bed	health-and-wellness	health-and-wellness,maps-and-travel,objects,hotels,accommodations,sleeping,places,locations,medical,hospital,maps and travel
+beer-bottle	commerce	commerce,maps-and-travel,objects,drinks,beverages,places,locations,bars,restaurants,food,dining,maps and travel
+beer-stein	commerce	commerce,maps-and-travel,objects,drinks,beverages,places,locations,bars,restaurants,food,dining,maps and travel
+behance-logo	brands	brands,design,logos,illustration,ui,interface
+bell	system	system,objects,alarm,notifications,times,timer,clock,schedule,events,ringer,calls
+bell-ringing	system	system,alarm,notifications,times,timer,clock,schedule,events,ringer,calls
+bell-simple	system	system,objects,alarm,notifications,times,timer,clock,schedule,events,ringer,calls
+bell-simple-ringing	system	system,alarm,notifications,times,timer,clock,schedule,events,ringer,calls
+bell-simple-slash	system	system,alarm,notifications,times,timer,clock,schedule,events,ringer,silent,silenced,disabled
+bell-simple-z	system	system,alarm,notifications,times,timer,clock,schedule,events,ringer,snooze
+bell-slash	system	system,alarm,notifications,times,timer,clock,schedule,events,silent,silenced,ringer,calls,disabled
+bell-z	system	system,alarm,notifications,times,timer,clock,schedule,events,ringer,snooze
+belt	commerce	commerce,objects,clothes,clothing
+bezier-curve	design	design,shapes,drawing,path,pen,vector
+bicycle	health-and-wellness	health-and-wellness,maps-and-travel,objects,bikers,bicycling,cyclists,transit,transportation,commuter,exercises,fitness,maps and travel
+binary	technology-and-development	technology-and-development,system,digital,0,1,programming,coding,executable
+binoculars	nature	nature,objects,maps-and-travel,telescope,glasses,search,find,explore,maps and travel
+biohazard	health-and-wellness	health-and-wellness,contamination,quarantine,toxic,poison,danger,caution
+bird	nature	nature,animals,pets
+blueprint	commerce	commerce,design,architecture,layout,floorplan,building,construction
+bluetooth	system	system,wireless,connection,connected,connectivity
+bluetooth-connected	system	system,wireless,connection,connected,connectivity
+bluetooth-slash	system	system,wireless,connection,connectivity,disconnected,disabled
+bluetooth-x	system	system,wireless,connection,connectivity,disconnected,errors
+boat	maps-and-travel	maps-and-travel,objects,ferry,ship,cruise,vehicles,public transit,transportation,commuter,traveling,sailing,places,locations
+bomb	games	games,objects,gaming,grenade,explosive,war,weapon,fuse
+bone	nature	nature,health-and-wellness,dogbone,health and wellness
+book	office	office,media,objects,reading,reader,novel,story,library
+book-bookmark	office	office,media,objects,reading,reader,novel,story,library,favorites,favorited
+book-open	office	office,media,objects,reading,reader,novel,story,library
+book-open-text	office	office,media,objects,maps-and-travel,reading,reader,novel,story,library,maps and travel
+book-open-user	office	office,media,objects,reading,reader,easy read,library,places,locations
+bookmark	office	office,media,objects,reading,reader,novel,story,placeholder,favorites,favorited,library
+bookmark-simple	office	office,media,objects,reading,reader,novel,story,placeholder,favorites,favorited,library
+bookmarks	office	office,objects,reading,reader,novel,story,placeholder,favorites,favorited,library
+bookmarks-simple	office	office,objects,reading,reader,novel,story,placeholder,favorites,favorited,library
+books	office	office,maps-and-travel,media,objects,reading,reader,bookshelf,library,places,locations,maps and travel
+boot	commerce	commerce,objects,health-and-wellness,hiking,shoes,sports,exercise,health and wellness
+boules	games	games,health-and-wellness,objects,balls,sports,pétanque,raffa,bocce,boule lyonnaise,lawn bowls,health and wellness
+bounding-box	design	design,polygon,shapes,outline,corners,rectangle
+bowl-food	commerce	commerce,maps-and-travel,objects,ramen,food,meal,eating,restaurants,dining,locations,maps and travel
+bowl-steam	commerce	commerce,objects,maps-and-travel,food,meal,eating,restaurants,dining,locations,maps and travel
+bowling-ball	games	games,health-and-wellness,objects,sports,alley,health and wellness
+box-arrow-down	office	office,system,saved,saving,archived,archiving,archival,downloaded,downloading,archive-box
+box-arrow-up	office	office,system,unarchive,archival,upload
+boxing-glove	games	games,health-and-wellness,objects,sports,combat,martial arts,fight,gym,health and wellness
+brackets-angle	technology-and-development	technology-and-development,editor,code,angle brackets,angle braces
+brackets-curly	technology-and-development	technology-and-development,editor,code,curly brackets,curly braces
+brackets-round	technology-and-development	technology-and-development,editor,code,parentheses,round brackets,round braces
+brackets-square	technology-and-development	technology-and-development,editor,code,square brackets,square braces,array
+brain	health-and-wellness	health-and-wellness,nature,mind,mental
+brandy	commerce	commerce,maps-and-travel,objects,drinks,beverages,whiskey,cocktail,places,locations,bars,restaurants,food,dining,maps and travel
+bread	commerce	commerce,maps-and-travel,food,meal,bakery,sandwich,gluten,loaf,toast,slice,maps and travel
+bridge	maps-and-travel	maps-and-travel,objects,travel,transportation,infrastucture
+briefcase	office	office,objects,suitcase,valise,baggage,folders,portfolio
+briefcase-metal	office	office,objects,suitcase,valise,baggage,folders,portfolio
+broadcast	communications	communications,media,system,radio,hotspot,wifi,emit
+broom	objects	objects,sweeping,cleaning
+browser	communications	communications,system,web browsers,windows,internet,website,webpage,chrome,edge,firefox
+browsers	communications	communications,system,web browsers,windows,internet,website,webpage,chrome,edge,firefox
+bug	technology-and-development	technology-and-development,nature,debug,errors,insect,ladybug
+bug-beetle	technology-and-development	technology-and-development,nature,debug,errors,insect,ladybug
+bug-droid	technology-and-development	technology-and-development,nature,debug,errors,insect,android,google
+building	commerce	commerce,maps-and-travel,places,locations,company,business,buildings,maps and travel
+building-apartment	commerce	commerce,maps-and-travel,places,locations,buildings,maps and travel
+building-office	commerce	commerce,maps-and-travel,places,locations,company,business,buildings,maps and travel
+buildings	commerce	commerce,maps-and-travel,places,locations,company,business,maps and travel
+bulldozer	commerce	commerce,objects,vehicles,construction,earth mover,dig,digger
+bus	maps-and-travel	maps-and-travel,objects,vehicles,automobile,public transit,transportation,commuter,traveling,places,locations
+butterfly	nature	nature,animals,insects,moth
+cable-car	maps-and-travel	maps-and-travel,objects,vehicles,gondola,skiing,mountains,public transit,transportation,commuter,traveling,places,locations
+cactus	nature	nature,plants,cacti,desert,western
+cake	objects	objects,dessert,birthday,celebration,event
+calculator	technology-and-development	technology-and-development,finances,office,objects,addition,sum,subtraction,difference,multiply,multiplication,product,divide,division,divisor,dividend,quotient,equals,equality,mathematics,arithmetic,+,-,±,×,÷,=
+calendar	office	office,system,dates,times,events,schedule,12
+calendar-blank	office	office,system,dates,times,events,schedule,none
+calendar-check	office	office,system,dates,times,events,schedule,todo,checklist
+calendar-dot	office	office,system,dates,times,events,schedule,today
+calendar-dots	office	office,system,dates,times,events,schedule
+calendar-heart	office	office,system,dates,times,events,schedule,favorite,star
+calendar-minus	office	office,system,dates,times,events,schedule,remove,delete
+calendar-plus	office	office,system,dates,times,events,schedule,add
+calendar-slash	office	office,system,dates,times,events,schedule,remove,delete,cancel. unavailable
+calendar-star	office	office,system,dates,times,events,schedule,favorite,star
+calendar-x	office	office,system,dates,times,events,schedule,closed,cancelled
+call-bell	maps-and-travel	maps-and-travel,objects,service bell,reception,attendant,concierge bell
+camera	media	media,system,objects,photography,pictures,lens
+camera-plus	media	media,system,photography,pictures,album,add
+camera-rotate	media	media,system,photography,pictures,orientation,portrait,landscape,selfie,flip
+camera-slash	media	media,system,photography,pictures,lens,disabled
+campfire	nature	nature,camping,flame,bonfire,outdoors
+car	maps-and-travel	maps-and-travel,objects,cars,vehicles,automobile,transit,transportation,traveling
+car-battery	commerce	commerce,objects,charged,charger,charging,power,voltage,electricity
+car-profile	maps-and-travel	maps-and-travel,objects,cars,vehicles,automobile,transit,transportation,traveling
+car-simple	maps-and-travel	maps-and-travel,objects,cars,vehicles,automobile,transit,transportation,traveling
+cardholder	commerce	commerce,finances,objects,wallet,money,payment,paying,purchase
+cards	design	design,system,card,slides,slideshow,windows,website,webpage,layers
+cards-three	design	design,system,card,slides,slideshow,windows,website,webpage,layers,stack
+caret-circle-double-down	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-double-left	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-double-right	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-double-up	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-down	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-left	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-right	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-up	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-circle-up-down	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-double-down	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-double-left	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-double-right	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-double-up	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-down	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-left	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-line-down	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-line-left	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-line-right	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-line-up	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-right	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-up	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+caret-up-down	arrows	arrows,chevron,directional,pointer,pointing,arrowhead,triangle
+carrot	commerce	commerce,nature,food,vegetable,veggie,groceries,market
+cash-register	commerce	commerce,objects,retail,point-of-sale,pos,transaction,sales,till
+cassette-tape	media	media,objects,recording,audio,album,music
+castle-turret	maps-and-travel	maps-and-travel,objects,games,chess,rook
+cat	nature	nature,pets,animals,kitty,kitten
+cell-signal-full	system	system,wireless,cellular,phone,mobile,network,connection,connectivity,reception,service
+cell-signal-high	system	system,wireless,cellular,phone,mobile,network,connection,connectivity,reception,service
+cell-signal-low	system	system,wireless,cellular,phone,mobile,network,connection,connectivity,reception,service
+cell-signal-medium	system	system,wireless,cellular,phone,mobile,network,connection,connectivity,reception,service
+cell-signal-none	system	system,wireless,cellular,phone,mobile,network,connection,connectivity,reception,service
+cell-signal-slash	system	system,wireless,cellular,phone,mobile,network,connection,connectivity,disconnected,disabled,reception,service
+cell-signal-x	system	system,wireless,cellular,phone,mobile,network,connection,connectivity,reception,disconnected,errors,service
+cell-tower	system	system,wireless,cellular,broadcast,phone,mobile,network,connection,connectivity
+certificate	objects	objects,awards,certification,degree,diploma
+chair	objects	objects,commerce,seat,furniture
+chalkboard	maps-and-travel	maps-and-travel,objects,blackboard,whiteboard,classroom,teacher,education,school,college,university
+chalkboard-simple	maps-and-travel	maps-and-travel,objects,blackboard,whiteboard,classroom,teacher,education,school,college,university
+chalkboard-teacher	maps-and-travel	maps-and-travel,objects,people,blackboard,whiteboard,classroom,education,school,college,university
+champagne	maps-and-travel	maps-and-travel,commerce,objects,glass,drinks,beverages,wine,places,locations,bars,restaurants,food,dining
+charging-station	maps-and-travel	maps-and-travel,objects,ev,charge,fuel,pump
+chart-bar	finances	finances,office,graphs,graphing,charts,statistics,histogram,analyze,analysis
+chart-bar-horizontal	finances	finances,office,graphs,graphing,charts,statistics,histogram,analyze,analysis
+chart-donut	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis,circle
+chart-line	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis,stocks
+chart-line-down	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis,stocks
+chart-line-up	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis,stocks
+chart-pie	finances	finances,office,graphs,graphing,charts,statistics,circle,analyze,analysis
+chart-pie-slice	finances	finances,office,graphs,graphing,charts,statistics,circle,analyze,analysis
+chart-polar	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis,circle
+chart-scatter	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis
+chat	communications	communications,send,sent,messages,messaging,sms,texting,comment,square,bubble
+chat-centered	communications	communications,send,sent,messages,messaging,sms,texting,comment,square,bubble
+chat-centered-dots	communications	communications,send,sent,messages,messaging,sms,texting,comment,square,bubble
+chat-centered-slash	communications	communications,messages,messaging,sms,texting,comment,square,bubble
+chat-centered-text	communications	communications,send,sent,messages,messaging,sms,texting,comment,square,bubble
+chat-circle	communications	communications,send,sent,messages,messaging,sms,texting,comment,round,bubble
+chat-circle-dots	communications	communications,send,sent,messages,messaging,sms,texting,comment,round,bubble
+chat-circle-slash	communications	communications,messages,messaging,sms,texting,comment,round,bubble
+chat-circle-text	communications	communications,send,sent,messages,messaging,sms,texting,comment,round,bubble
+chat-dots	communications	communications,send,sent,messages,messaging,sms,texting,comment,square,bubble
+chat-slash	communications	communications,messages,messaging,sms,texting,comment,square,bubble
+chat-teardrop	communications	communications,send,sent,messages,messaging,sms,texting,comment,bubble
+chat-teardrop-dots	communications	communications,send,sent,messages,messaging,sms,texting,comment,bubble
+chat-teardrop-slash	communications	communications,messages,messaging,sms,texting,comment,bubble
+chat-teardrop-text	communications	communications,send,sent,messages,messaging,sms,texting,comment,bubble
+chat-text	communications	communications,send,sent,messages,messaging,sms,texting,comment,square,bubble
+chats	communications	communications,send,sent,messages,messaging,sms,texting,comment,square,bubble
+chats-circle	communications	communications,send,sent,messages,messaging,sms,texting,comment,round,bubble
+chats-teardrop	communications	communications,send,sent,messages,messaging,sms,texting,comment,bubble
+check	system	system,todo,to-do,task,list,checkbox,ok,done
+check-circle	system	system,todo,to-do,task,list,checkbox,round,ok,done
+check-fat	system	system,todo,to-do,task,list,checkbox,ok,done
+check-square	system	system,todo,to-do,task,list,checkbox,rectangle,ok,done
+check-square-offset	system	system,todo,to-do,task,list,checkbox,rectangle,ok,done
+checkerboard	games	games,crossword
+checks	system	system,todo,task,to-do,list,checkbox,ok,done
+cheers	commerce	commerce,maps-and-travel,glass,drinks,beverages,champagne,toast,places,locations,bars,restaurants,food,dining,maps and travel
+cheese	commerce	commerce,dairy,wedge,food,dining
+chef-hat	commerce	commerce,objects,cooking,cuisine,kitchen,clothes,clothing
+cherries	nature	nature,commerce,food,fruit,cherry,groceries,market
+church	maps-and-travel	maps-and-travel,christ,christianity,cathedral,religion,worship
+cigarette	commerce	commerce,health-and-wellness,smoking,tobacco,health and wellness
+cigarette-slash	commerce	commerce,health-and-wellness,non-smoking,tobacco,health and wellness
+circle	design	design,round,shapes,polygons
+circle-dashed	design	design,missing,round,shapes,polygons
+circle-half	design	design,editor,round,shapes,contrast,brightness
+circle-half-tilt	design	design,editor,round,shapes,contrast,brightness
+circle-notch	system	system,round,shapes,loading,loader,spinner,waiting,progress
+circles-four	design	design,round,shapes,polygons,4
+circles-three	design	design,round,shapes,polygons,3,asana
+circles-three-plus	design	design,round,shapes,polygons,3,+
+circuitry	technology-and-development	technology-and-development,processor,microchip,computer,circuit,electronics,motherboard
+city	maps-and-travel	maps-and-travel,commerce,skyline,skyscrapers,places,locations,buildings
+clipboard	office	office,editor,system,copy,copied,checklist
+clipboard-text	office	office,editor,system,copy,copied,checklist
+clock	system	system,objects,times,timer,alarm,schedule,events,watch
+clock-afternoon	system	system,times,timer,alarm,schedule,events,watch
+clock-clockwise	system	system,times,timer,alarm,schedule,events,restore,fast forward,update
+clock-countdown	system	system,times,timer,alarm,schedule,events,watch
+clock-counter-clockwise	system	system,times,timer,alarm,schedule,events,backup,rewind,history
+clock-user	system	system,times,timer,shift,schedule,events,watch
+closed-captioning	media	media,subtitles,television,tv,transcribed,transcription,accessibility,a11y
+cloud	system	system,weather,serverless,backup,storage,meteorology,cloudy,overcast
+cloud-arrow-down	system	system,serverless,backup,storage,download
+cloud-arrow-up	system	system,serverless,backup,storage,upload
+cloud-check	system	system,serverless,backup,storage,sync,synchronized
+cloud-fog	weather	weather,meteorology,cloudy,overcast,foggy,mist,haze
+cloud-lightning	weather	weather,meteorology,cloudy,overcast,stormy,thunderstorm
+cloud-moon	weather	weather,meteorology,cloudy,partly cloudy,night,evening
+cloud-rain	weather	weather,meteorology,cloudy,rainy,raining,stormy,rainstorm
+cloud-slash	system	system,serverless,backup,storage,sync,disabled
+cloud-snow	weather	weather,meteorology,cloudy,snowy,snowing,stormy,snowstorm
+cloud-sun	weather	weather,meteorology,cloudy,partly cloudy,partly sunny
+cloud-warning	system	system,serverless,backup,storage,errors
+cloud-x	system	system,serverless,backup,storage,errors
+clover	nature	nature,four leaf clover,plants,luck,lucky,irish
+club	games	games,clubs,suits,cards,gambling,casino,gaming
+coat-hanger	commerce	commerce,objects,clothing,clothes,closet
+coda-logo	brands	brands,project management,productivity,documentation,wiki,logos
+code	technology-and-development	technology-and-development,editor,angle brackets,angle braces,snippets
+code-block	technology-and-development	technology-and-development,editor,angle brackets,angle braces,snippets
+code-simple	technology-and-development	technology-and-development,editor,angle brackets,angle braces,snippets
+codepen-logo	brands	brands,technology-and-development,ide,logos,technology and development
+codesandbox-logo	brands	brands,technology-and-development,ide,logos,technology and development
+coffee	commerce	commerce,objects,maps-and-travel,tea,java,beverages,drinks,cafe,cup,mug,espresso,cappuccino,latte,places,locations,bars,restaurants,food,dining,maps and travel
+coffee-bean	commerce	commerce,maps-and-travel,nature,tea,java,beverages,drinks,cafe,cup,mug,espresso,cappuccino,latte,places,locations,bars,restaurants,food,dining,maps and travel
+coin	commerce	commerce,finances,coins,cents,change,money,currency,payment,paying,purchase,price,sell
+coin-vertical	commerce	commerce,finances,cents,change,money,currency,payment,paying,purchase,price,sell
+coins	commerce	commerce,finances,cents,change,money,currency,payment,paying,purchase,price,sell
+columns	design	design,2,shapes,polygons,box,stack,list,table,cards
+columns-plus-left	design	design,2,shapes,polygons,box,stack,list,table,cards,prepend,insert
+columns-plus-right	design	design,2,shapes,polygons,box,stack,list,table,cards,append,insert
+command	editor	editor,system,apple,keyboard,shortcut,modifier,looped square,bowen knot,saint john's arms
+compass	maps-and-travel	maps-and-travel,objects,navigation,directions,maps,safari,apple
+compass-rose	maps-and-travel	maps-and-travel,objects,navigation,directions,maps,cardinal,cartography
+compass-tool	design	design,objects,drawing,geometry,trigonometry,degrees,radians,measurement,protractor,compass,arc
+computer-tower	technology-and-development	technology-and-development,objects,desktop,pc,imac
+confetti	communications	communications,tada,party,emoji
+contactless-payment	commerce	commerce,purchase,credit card,nfc
+control	system	system,ctrl,key,keyboard,shortcut,caret
+cookie	maps-and-travel	maps-and-travel,objects,technology-and-development,privacy,dessert,food,dining,technology and development
+cooking-pot	objects	objects,commerce,stew,kitchen,steaming,restaurants,food,dining
+copy	editor	editor,system,duplicated,copied,clipboard
+copy-simple	editor	editor,system,duplicated,copied,clipboard
+copyleft	commerce	commerce,media,🄯,intellectual property,copr.,symbol
+copyright	commerce	commerce,media,©,intellectual property,copr.,symbol
+corners-in	system	system,collapse,windowed,minimized
+corners-out	system	system,expand,fullscreen,maximized
+couch	objects	objects,commerce,furniture,seat
+court-basketball	games	games,health-and-wellness,maps-and-travel,sports,nba,health and wellness,maps and travel
+cow	commerce	commerce,nature,animals,livestock,beef,bull,milk,dairy
+cowboy-hat	commerce	commerce,objects,clothes,clothing,stetson
+cpu	technology-and-development	technology-and-development,processor,microchip,computer,circuit
+crane	commerce	commerce,technology-and-development,construction,industry,technology and development
+crane-tower	commerce	commerce,technology-and-development,construction,industry,technology and development
+credit-card	commerce	commerce,finances,debit,visa,mastercard,money,payment,paying,purchase,swipe
+cricket	games	games,health-and-wellness,sports,ball,bat,health and wellness
+crop	design	design,editor,photography,clip,screenshots
+cross	design	design,communications,dagger,crucifix,christ,christianity,religion,worship,symbol
+crosshair	maps-and-travel	maps-and-travel,system,geolocation,gps,aiming,targeting
+crosshair-simple	maps-and-travel	maps-and-travel,system,geolocation,gps,aiming,targeting
+crown	games	games,objects,king,queen,royalty,monarch,ruler,leader,chess
+crown-cross	games	games,objects,king,queen,royalty,monarch,ruler,leader,chess
+crown-simple	games	games,objects,king,queen,royalty,monarch,ruler,leader,chess
+cube	design	design,games,objects,square,box,3d,volume,blocks
+cube-focus	games	games,objects,augmented reality,ar,virual reality,vr,3d,scan
+cube-transparent	design	design,games,objects,square,box,3d,volume,blocks,necker
+currency-btc	commerce	commerce,finances,money,btc,bitcoin,crypto,cryptocurrency,payment,paying,purchase
+currency-circle-dollar	commerce	commerce,finances,money,usd,payment,paying,purchase
+currency-cny	commerce	commerce,finances,money,yuan,payment,paying,purchase
+currency-dollar	commerce	commerce,finances,money,usd,payment,paying,purchase
+currency-dollar-simple	commerce	commerce,finances,money,usd,payment,paying,purchase
+currency-eth	commerce	commerce,finances,money,ethereum,crypto,cryptocurrency,payment,paying,purchase
+currency-eur	commerce	commerce,finances,money,euros,payment,paying,purchase
+currency-gbp	commerce	commerce,finances,money,pounds sterling,payment,paying,purchase
+currency-inr	commerce	commerce,finances,money,rupees,payment,paying,purchase
+currency-jpy	commerce	commerce,finances,money,yen,payment,paying,purchase
+currency-krw	commerce	commerce,finances,money,won,payment,paying,purchase
+currency-kzt	commerce	commerce,finances,money,kazakhstan,tenge,payment,paying,purchase
+currency-ngn	commerce	commerce,finances,money,nigeria,naira,payment,paying,purchase
+currency-rub	commerce	commerce,finances,money,rubles,payment,paying,purchase
+cursor	design	design,system,pointer,arrowhead,mouse,click
+cursor-click	design	design,system,pointer,arrowhead,mouse
+cursor-text	editor	editor,system,i-beam,input,select
+cylinder	design	design,shapes,tube
+database	technology-and-development	technology-and-development,system,saved,saving,archived,archiving,archival,hard disk,storage,hdd,servers,databases
+desk	commerce	commerce,objects,office,furniture,workspace,table
+desktop	technology-and-development	technology-and-development,objects,computer,pc,imac,tower
+desktop-tower	technology-and-development	technology-and-development,objects,computer,pc,imac
+detective	people	people,system,incognito,police,law enforcement,spy,secret
+dev-to-logo	brands	brands,technology-and-development,reading,writing,social media,logos,technology and development
+device-mobile	objects	objects,cellphone,cellular
+device-mobile-camera	objects	objects,cellphone,cellular
+device-mobile-slash	objects	objects,system,cellphone,cellular
+device-mobile-speaker	objects	objects,cellphone,cellular
+device-rotate	objects	objects,system,orientation,landscape,portrait,spin,flip
+device-tablet	objects	objects,cellphone,cellular,ipad,phablet
+device-tablet-camera	objects	objects,cellphone,cellular,ipad,phablet
+device-tablet-speaker	objects	objects,cellphone,cellular,ipad,phablet
+devices	objects	objects,responsive,cellphone,cellular,tablet,destop
+diamond	design	design,games,rectangle,shapes,polygons,diamonds,suits,cards,gambling,casino,gaming
+diamonds-four	design	design,shapes,grid,component
+dice-five	games	games,objects,die,rolling,gamble,gambling,casino,gaming,5
+dice-four	games	games,objects,die,rolling,gamble,gambling,casino,gaming,4
+dice-one	games	games,objects,die,rolling,gamble,gambling,casino,gaming,1
+dice-six	games	games,objects,die,rolling,gamble,gambling,casino,gaming,6
+dice-three	games	games,objects,die,rolling,gamble,gambling,casino,gaming,3
+dice-two	games	games,objects,die,rolling,gamble,gambling,casino,gaming,2
+disc	technology-and-development	technology-and-development,media,objects,cd-rom,compact disk,album,record
+disco-ball	games	games,maps-and-travel,objects,danging,club,70s,maps and travel
+discord-logo	brands	brands,communications,logos,messages,messaging,chat
+divide	technology-and-development	technology-and-development,finances,division,divisor,dividend,quotient,mathematics,arithmetic,calculator
+dna	health-and-wellness	health-and-wellness,nature,double helix,gene,genetics
+dog	nature	nature,pets,animals,puppy
+door	objects	objects,entrance,exit
+door-open	objects	objects,entrance,exit
+dot	system	system,dots,circles,shapes,polygons
+dot-outline	system	system,dots,circles,shapes,polygons
+dots-nine	design	design,grid,circles,shapes,polygons,9
+dots-six	system	system,drag handle,knurling,circles,shapes,polygons,6
+dots-six-vertical	system	system,drag handle,knurling,circles,shapes,polygons,6
+dots-three	system	system,menu,overflow,circles,shapes,polygons,3,ellipsis,ellipses,more
+dots-three-circle	system	system,menu,overflow,circles,shapes,polygons,3,ellipsis,ellipses,more
+dots-three-circle-vertical	system	system,menu,overflow,circles,shapes,polygons,3,ellipsis,ellipses,more
+dots-three-outline	system	system,menu,overflow,circles,shapes,polygons,3,ellipsis,ellipses,more
+dots-three-outline-vertical	system	system,menu,overflow,circles,shapes,polygons,3,ellipsis,ellipses,more
+dots-three-vertical	system	system,menu,overflow,circles,shapes,polygons,3,ellipsis,ellipses,more
+download	system	system,saved,saving,archived,archiving,archival,downloaded,downloading,hard drive,disk
+download-simple	system	system,saved,saving,archived,archiving,archival,downloaded,downloading,hard drive,disk,import
+dress	commerce	commerce,objects,clothes,clothing
+dresser	commerce	commerce,objects,furniture,bedroom,storage,drawers,wardrobe
+dribbble-logo	brands	brands,design,logos,round,basketball,sports
+drone	games	games,objects,technology-and-development,aerial,uav,photography,remote,technology and development
+drop	nature	nature,weather,droplet,teardrop,raindrop,raining,meteorology,water,blur
+drop-half	design	design,editor,nature,weather,droplet,teardrop,raindrop,humidity,water,contrast,brightness
+drop-half-bottom	design	design,editor,nature,weather,droplet,teardrop,raindrop,humidity,water,contrast,brightness
+drop-simple	design	design,editor,nature,weather,droplet,teardrop,raindrop,raining,humidity,meteorology,water,blur
+drop-slash	design	design,editor,nature,weather,droplet,teardrop,raindrop,raining,humidity,meteorology,water,blur,disabled
+dropbox-logo	brands	brands,cloud,storage,backup,logos
+ear	media	media,system,hearing,audio,sound
+ear-slash	media	media,system,hearing,audio,sound,mute,accessible
+egg	commerce	commerce,nature,chicken,food,meal,baby,hatch
+egg-crack	commerce	commerce,nature,chicken,food,meal,baby,hatch,break
+eject	media	media,disconnect
+eject-simple	media	media,disconnect
+elevator	objects	objects,maps-and-travel,lift,maps and travel
+empty	finances	finances,technology-and-development,∅,empty set,member,mathematics,arithmetic,calculator,null,technology and development
+engine	maps-and-travel	maps-and-travel,objects,motor,repair,vehicles,automobile
+envelope	communications	communications,mail,email,send,sent,message,post,letter
+envelope-open	communications	communications,mail,email,send,sent,message,read,post,letter
+envelope-simple	communications	communications,mail,email,send,sent,message,post,letter
+envelope-simple-open	communications	communications,mail,email,send,sent,message,read,post,letter
+equalizer	media	media,system,music,audio,meter,volume,spectrum,eq,deezer
+equals	technology-and-development	technology-and-development,finances,=,equality,equivalent,equivalence,mathematics,arithmetic,calculator
+eraser	design	design,editor,write,writing,editing,undo,deleted
+escalator-down	maps-and-travel	maps-and-travel,objects,stairs
+escalator-up	maps-and-travel	maps-and-travel,objects,stairs
+exam	objects	objects,text,examination,paper,school,grade
+exclamation-mark	system	system,!,alert,warning,caution,interjection,punctuation,symbol
+exclude	design	design,editor,venn-diagram,difference,intersection
+exclude-square	design	design,editor,venn-diagram,difference,intersection
+export	communications	communications,system,share,send to,arrows
+eye	design	design,editor,visible,hidden,show,hide,visibility,view
+eye-closed	design	design,editor,visible,hidden,show,hide,visibility,view,invisible,private
+eye-slash	design	design,editor,visible,hidden,show,hide,visibility,view,invisible,eyelashes,disabled,private
+eyedropper	design	design,editor,objects,colors,color picker,sample,arts
+eyedropper-sample	design	design,editor,objects,colors,color picker,arts
+eyeglasses	health-and-wellness	health-and-wellness,objects,vision,spectacles
+eyes	people	people,look,glance
+face-mask	health-and-wellness	health-and-wellness,ppe,facemask,covid-19,coronavirus,flu,cold
+facebook-logo	brands	brands,communications,logos,social media
+factory	commerce	commerce,maps-and-travel,industry,manufacture,buildings,places,locations,maps and travel
+faders	media	media,system,music,audio,sliders,filters,equalizer,volume,settings,preferences
+faders-horizontal	media	media,system,music,audio,sliders,filters,equalizer,volume,settings,preferences
+fallout-shelter	health-and-wellness	health-and-wellness,radiation,radioactive,nuclear,bunker,contamination,quarantine,toxic,danger,caution
+fan	commerce	commerce,objects,desk fan,air conditioning
+farm	commerce	commerce,nature,maps-and-travel,farmer,field,farming,agriculture,maps and travel
+fast-forward	media	media,system,audio,music,seek,scrub,scan,ahead,skip
+fast-forward-circle	media	media,system,audio,music,seek,scrub,scan,ahead,skip
+feather	nature	nature,objects,bird
+fediverse-logo	brands	brands,communications,social media,decentralized
+figma-logo	brands	brands,design,logos,drawing,art,illustration,ui,interface,prototype,prototyping
+file	office	office,editor,documents,files,save,write,page
+file-archive	system	system,office,editor,documents,zip,compression
+file-arrow-down	office	office,editor,documents,files,save,write,download,directional,pointer,pointing,arrowhead
+file-arrow-up	office	office,editor,documents,files,save,write,upload,directional,pointer,pointing,arrowhead
+file-audio	office	office,editor,media,documents,music,sound
+file-c	office	office,editor,technology-and-development,documents,code,technology and development
+file-c-sharp	office	office,editor,technology-and-development,documents,code,c#,technology and development
+file-cloud	office	office,editor,system,documents,sync
+file-code	office	office,editor,technology-and-development,documents,technology and development
+file-cpp	office	office,editor,technology-and-development,documents,code,c++,technology and development
+file-css	office	office,editor,technology-and-development,documents,code,technology and development
+file-csv	office	office,editor,documents,data
+file-dashed	office	office,editor,documents,files,browse,draft,open,dotted,file-dotted
+file-doc	office	office,editor,documents,word,microsoft
+file-html	office	office,editor,technology-and-development,documents,code,technology and development
+file-image	office	office,editor,media,documents,pictures,photograph
+file-ini	office	office,editor,technology-and-development,documents,technology and development
+file-jpg	office	office,editor,media,documents,pictures,photograph,jpeg
+file-js	office	office,editor,technology-and-development,documents,code,javascript,technology and development
+file-jsx	office	office,editor,technology-and-development,documents,code,javascript,technology and development
+file-lock	office	office,editor,system,documents,secure,locked,private
+file-magnifying-glass	office	office,editor,documents,files,search,find,locate,browse,missing,file-search
+file-md	office	office,editor,technology-and-development,documents,notes,markdown,technology and development
+file-minus	office	office,editor,documents,files,delete,write,remove,-
+file-pdf	office	office,editor,documents,files,acrobat
+file-plus	office	office,editor,documents,files,save,write,add,new,create,+
+file-png	office	office,editor,media,documents,pictures,photograph
+file-ppt	office	office,editor,documents,powerpoint,microsoft
+file-py	office	office,editor,technology-and-development,documents,code,python,technology and development
+file-rs	office	office,editor,technology-and-development,documents,code,rust,technology and development
+file-sql	system	system,technology-and-development,documents,database,technology and development
+file-svg	system	system,media,documents,images,vector
+file-text	office	office,editor,documents,files,save,write
+file-ts	office	office,editor,technology-and-development,documents,code,typescript,technology and development
+file-tsx	office	office,editor,technology-and-development,documents,code,typescript,technology and development
+file-txt	office	office,editor,technology-and-development,documents,technology and development
+file-video	office	office,editor,media,documents,movie
+file-vue	office	office,editor,technology-and-development,documents,code,technology and development
+file-x	office	office,editor,documents,files,cancelled,deleted,removed,errors
+file-xls	office	office,editor,documents,excel,microsoft
+file-zip	office	office,editor,system,documents,archive,compression
+files	office	office,editor,documents,open,library
+film-reel	media	media,objects,videography,films,movies,recording
+film-script	office	office,media,screenplay,movie
+film-slate	media	media,objects,clapper,movie
+film-strip	media	media,camera,photography,darkroom,movie,analog
+fingerprint	system	system,security,secured,authentication,authenticated,login,locked,biometrics,encrypted,encryption
+fingerprint-simple	system	system,security,secured,authentication,authenticated,login,locked,biometrics,encrypted,encryption
+finn-the-human	games	games,adventure time,cartoons,television,tv,character
+fire	nature	nature,weather,flame,burning,match,lighter
+fire-extinguisher	objects	objects,safety,prevention,emergency,hazard,danger,caution
+fire-simple	nature	nature,weather,flame,burning,match,lighter
+fire-truck	health-and-wellness	health-and-wellness,first-aid,emt,medical,medicine,injury,safety,emergency,firefighter
+first-aid	health-and-wellness	health-and-wellness,hospital,cross,medical,medicine,injury,safety,emergency,doctor
+first-aid-kit	health-and-wellness	health-and-wellness,bandages,medical,medicine,injury,safety,emergency,doctor
+fish	nature	nature,commerce,animals,pets,food,seafood,restaurants,dining
+fish-simple	nature	nature,commerce,animals,pets,food,seafood,restaurants,dining
+flag	objects	objects,maps-and-travel,system,country,countries,finished,completed,flags,maps and travel
+flag-banner	objects	objects,maps-and-travel,system,ribbon,country,countries,finished,completed,flags,swallowtail,maps and travel
+flag-banner-fold	objects	objects,maps-and-travel,system,ribbon,country,countries,finished,completed,flags,swallowtail,maps and travel
+flag-checkered	maps-and-travel	maps-and-travel,objects,games,flags,race,racing,finish line
+flag-pennant	objects	objects,maps-and-travel,system,games,flags,race,sports,team,maps and travel
+flame	nature	nature,weather,fire,burning,match,lighter
+flashlight	system	system,objects,torch,find,search,locate
+flask	technology-and-development	technology-and-development,nature,objects,beaker,science,chemistry,experiment,erlenmeyer
+flip-horizontal	design	design,editor,mirror,rotate,invert
+flip-vertical	design	design,editor,mirror,rotate,invert
+floppy-disk	office	office,editor,system,diskette,directory,directories,folders,documents,files,save,write
+floppy-disk-back	office	office,editor,system,diskette,directory,directories,folders,documents,files,save,write
+flow-arrow	arrows	arrows,design,office,flowchart,arrowhead
+flower	nature	nature,plants,green,environmental
+flower-lotus	nature	nature,plants,green,environmental,spirituality
+flower-tulip	nature	nature,plants,green,environmental
+flying-saucer	games	games,objects,ufo,space,aliens,extra terrestrial,sci-fi
+folder	office	office,editor,system,directory,directories,files,folders,folder-notch
+folder-dashed	office	office,editor,system,directory,directories,files,folders,missing,temporary,dotted,folder-dotted
+folder-lock	office	office,editor,system,directory,directories,files,folders,private,secure
+folder-minus	office	office,editor,system,directory,directories,files,delete,write,remove,-,folder-notch-minus
+folder-open	office	office,editor,system,directory,directories,files,folders,load,folder-notch-open
+folder-plus	office	office,editor,system,directory,directories,files,save,write,add,new,create,+,folder-notch-plus
+folder-simple	office	office,editor,system,directory,directories,files,folders
+folder-simple-dashed	office	office,editor,system,directory,directories,files,folders,missing,temporary,dotted,folder-simple-dotted
+folder-simple-lock	office	office,editor,system,directory,directories,files,folders,private,secure
+folder-simple-minus	office	office,editor,system,directory,directories,files,delete,write,remove,-
+folder-simple-plus	office	office,editor,system,directory,directories,files,save,write,add,new,create,+
+folder-simple-star	office	office,editor,system,directory,directories,files,folders,favorite,starred
+folder-simple-user	office	office,editor,system,directory,directories,files,folders,personal
+folder-star	office	office,editor,system,directory,directories,files,folders,favorite,starred
+folder-user	office	office,editor,system,directory,directories,files,folders,personal
+folders	office	office,editor,system,directory,directories,files,folders,copy,copied,duplicated
+football	games	games,health-and-wellness,objects,sports,american football,nfl,health and wellness
+football-helmet	games	games,health-and-wellness,objects,sports,american football,nfl,health and wellness
+footprints	health-and-wellness	health-and-wellness,maps-and-travel,path,trail,walk,route,hike,hiking,maps and travel
+fork-knife	commerce	commerce,maps-and-travel,objects,food,meal,eating,restaurants,dining,utensils,maps and travel
+four-k	media	media,uhd,resolution,video
+frame-corners	system	system,expand,fullscreen,maximized,resize,windowed,capture
+framer-logo	brands	brands,design,logos,interface,ui,motion,prototype,prototyping
+function	technology-and-development	technology-and-development,mathematics,arithmetic,f-stop
+funnel	editor	editor,objects,filters,refine,sorting
+funnel-simple	editor	editor,objects,filters,refine,sorting
+funnel-simple-x	editor	editor,objects,filters,refine,sorting
+funnel-x	editor	editor,objects,filters,refine,sorting
+game-controller	games	games,media,objects,gaming,video games,nintendo switch,sony playstation,microsoft xbox
+garage	commerce	commerce,maps-and-travel,vehicles,automobile,buildings,transportation,maps and travel
+gas-can	maps-and-travel	maps-and-travel,objects,jerrycan,petrol,fuel,gasoline
+gas-pump	maps-and-travel	maps-and-travel,objects,gas station,petrol,fuel,gasoline
+gauge	technology-and-development	technology-and-development,objects,system,dashboard,meter,speed,speedometer,odometer,performance
+gavel	commerce	commerce,objects,judge,justice,legal,law,court,hammer,government
+gear	system	system,8,settings,setup,preferences,cogs,gears,machinery,mechanical
+gear-fine	system	system,setup,preferences,cogs,gears,machinery,mechanical
+gear-six	system	system,6,settings,setup,preferences,cogs,gears,machinery,mechanical
+gender-female	people	people,woman,feminine,venus
+gender-intersex	people	people,transgender,non-binary
+gender-male	people	people,man,masculine,mars
+gender-neuter	people	people,agender,non-binary,asexual
+gender-nonbinary	people	people,intersex,non-binary
+gender-transgender	people	people,intersex,non-binary
+ghost	games	games,objects,pac-man,spirit,scary,halloween
+gif	media	media,gifs,.gif,giphy
+gift	commerce	commerce,objects,presents,holiday,birthday
+git-branch	technology-and-development	technology-and-development,github,vcs,source control,version control,versioning,branches
+git-commit	technology-and-development	technology-and-development,github,vcs,source control,version control,versioning,commits
+git-diff	technology-and-development	technology-and-development,github,vcs,source control,version control,versioning,difference,compare
+git-fork	technology-and-development	technology-and-development,github,vcs,source control,version control,versioning,split
+git-merge	technology-and-development	technology-and-development,github,vcs,source control,version control,versioning,split
+git-pull-request	technology-and-development	technology-and-development,github,vcs,source control,version control,versioning,merge request
+github-logo	technology-and-development	technology-and-development,brands,octocat,vcs,source control,version control,versioning,branches
+gitlab-logo	brands	brands,technology-and-development,vcs,source control,version control,versioning,branches,technology and development
+gitlab-logo-simple	brands	brands,technology-and-development,vcs,source control,version control,versioning,branches,technology and development
+globe	maps-and-travel	maps-and-travel,world,earth,global,planet,circle,round,internationalization,i18n,languages,country,countries,geography,internet
+globe-hemisphere-east	maps-and-travel	maps-and-travel,world,earth,global,planet,circle,round,internationalization,i18n,languages,country,countries,geography,europe,africa,asia,australia
+globe-hemisphere-west	maps-and-travel	maps-and-travel,world,earth,global,planet,circle,round,internationalization,i18n,languages,country,countries,geography,north america,south america
+globe-simple	maps-and-travel	maps-and-travel,world,earth,global,planet,circle,round,internationalization,i18n,languages,country,countries,geography
+globe-simple-x	maps-and-travel	maps-and-travel,world,earth,global,planet,circle,round,internationalization,i18n,languages,country,countries,geography,internet
+globe-stand	maps-and-travel	maps-and-travel,world,global,planet,circle,round,internationalization,i18n,languages,country,countries,geography
+globe-x	maps-and-travel	maps-and-travel,world,earth,global,planet,circle,round,internationalization,i18n,languages,country,countries,geography,internet
+goggles	health-and-wellness	health-and-wellness,objects,swim,swimming,sports,exercise,olympics,aquatics
+golf	games	games,health-and-wellness,objects,sports,pga,tee,ball,health and wellness
+goodreads-logo	brands	brands,reading,books,social media,logos
+google-cardboard-logo	brands	brands,virtual reality,vr,logos
+google-chrome-logo	brands	brands,web browsers,internet
+google-drive-logo	brands	brands,cloud,storage,backup,logos
+google-logo	brands	brands,logos,search engine,phone,mobile,android
+google-photos-logo	brands	brands,media,album,pictures,photography
+google-play-logo	brands	brands,system,media,logos,games,apps,applications,play store,app store,phone,mobile,android
+google-podcasts-logo	brands	brands,media,audio
+gps	maps-and-travel	maps-and-travel,system,geolocation,location,navigation
+gps-fix	maps-and-travel	maps-and-travel,system,geolocation,location,navigation
+gps-slash	maps-and-travel	maps-and-travel,system,geolocation,location,navigation,disabled
+gradient	design	design,fade,ombre,opacity
+graduation-cap	maps-and-travel	maps-and-travel,objects,classroom,teacher,education,school,college,university,degree,graduate,hat
+grains	commerce	commerce,nature,wheat,gluten,farm,farming,agriculture
+grains-slash	commerce	commerce,gluten-free,wheat,gluten,farm,farming,agriculture
+graph	office	office,technology-and-development,nodes,tree,technology and development
+graphics-card	technology-and-development	technology-and-development,graphics card,microchip,computer,circuit
+greater-than	finances	finances,technology-and-development,>,greater than,gt,comparison,mathematics,arithmetic,calculator,technology and development
+greater-than-or-equal	finances	finances,technology-and-development,≥,greater than or equal,gte,comparison,mathematics,arithmetic,calculator,technology and development
+grid-four	design	design,system,4,apps,applications,squares,tiles,cells,tables,tabular,spreadsheets,excel
+grid-nine	design	design,system,9,apps,applications,squares,tiles,cells,tables,tabular,spreadsheets,excel
+guitar	media	media,objects,music,instrument
+hair-dryer	commerce	commerce,objects,blow dryer,beauty,grooming,salon
+hamburger	commerce	commerce,maps-and-travel,fast food,party,places,locations,restaurants,food,dining,maps and travel
+hammer	objects	objects,system,commerce,tools,carpentry,construction
+hand	system	system,people,pointers,cursors,emoji,backhand
+hand-arrow-down	people	people,commerce,finances,take,receive,remove,withdraw,emoji
+hand-arrow-up	people	people,commerce,finances,give,insert,deposit,donation,emoji
+hand-coins	people	people,commerce,finances,donation,payment,money,paying,purchase
+hand-deposit	people	people,commerce,finances,give,insert,donation,atm,emoji
+hand-eye	people	people,emoji,hamsa,evil eye
+hand-fist	people	people,emoji,power,protest,blm
+hand-grabbing	system	system,people,pointers,cursors,emoji,drag,hold
+hand-heart	people	people,donation,care,emoji
+hand-palm	system	system,people,pointers,cursors,emoji,palm,stop,wait,hamsa,5
+hand-peace	people	people,communications,emoji,victory
+hand-pointing	system	system,people,pointers,cursors,emoji,fingers,clicks,mouse
+hand-soap	health-and-wellness	health-and-wellness,objects,dispenser,pump,sanitizer,disinfectant,lotion,bottle
+hand-swipe-left	people	people,system,pointers,cursors,gesture
+hand-swipe-right	people	people,system,pointers,cursors,gesture
+hand-tap	people	people,system,pointers,cursors,gesture
+hand-waving	system	system,people,emoji,palm,wave,hello,goodbye
+hand-withdraw	people	people,commerce,finances,take,remove,withdrawal,atm,emoji
+handbag	commerce	commerce,objects,suitcases,valises,baggage,purses
+handbag-simple	commerce	commerce,objects,suitcases,valises,baggage,purses
+hands-clapping	system	system,people,emoji,clap,applause
+hands-praying	people	people,emoji,religion,worship,prayer,thanks,thank you
+handshake	people	people,commerce,emoji,deal,agreement
+hard-drive	system	system,saved,saving,archived,archiving,archival,hard disk,storage,hdd,servers,databases
+hard-drives	system	system,saved,saving,archived,archiving,archival,hard disk,storage,hdd,servers,databases
+hard-hat	commerce	commerce,objects,technology-and-development,safety,construction,industry,helmet,ppe,technology and development
+hash	communications	communications,hashtag,octothorpe,pound sign,number sign,tic-tac-toe,symbol
+hash-straight	communications	communications,hashtag,octothorpe,pound sign,number sign,tic-tac-toe,symbol
+head-circuit	technology-and-development	technology-and-development,automaton,artificial intelligence,ai
+headlights	maps-and-travel	maps-and-travel,objects,brights,high beams
+headphones	media	media,objects,music,audio,listening
+headset	media	media,games,objects,music,audio,listening,gaming,voice chat,microphone,headphones,support,customer-service,call-center
+heart	communications	communications,games,health-and-wellness,wellness,love,healthy,like,favorites,favorited,suits,cards,gambling,casino,gaming,emoji,health and wellness
+heart-break	communications	communications,love,hate,crack,split,divorce,emoji
+heart-half	communications	communications,games,health-and-wellness,wellness,love,healthy,like,favorites,favorited,health and wellness
+heart-straight	communications	communications,games,health-and-wellness,wellness,love,healthy,like,favorites,favorited,suits,cards,gambling,casino,gaming,emoji,health and wellness
+heart-straight-break	communications	communications,love,hate,crack,split,divorce,emoji
+heartbeat	health-and-wellness	health-and-wellness,system,wellness,healthy,ecg,ekg,vitals,monitor
+hexagon	design	design,6,shapes,polygons
+high-definition	media	media,hd,resolution,video
+high-heel	commerce	commerce,objects,pumps,clothes,clothing,shoes
+highlighter	design	design,editor,office,marker,write,writing,editing
+highlighter-circle	design	design,editor,office,write,writing,editing,drawing
+hockey	games	games,health-and-wellness,objects,sports,nhl,stick,puck,health and wellness
+hoodie	commerce	commerce,objects,clothes,clothing,sweatshirt
+horse	games	games,health-and-wellness,nature,animals,equestrian,chess,knight,sports,health and wellness
+hospital	maps-and-travel	maps-and-travel,health-and-wellness,places,locations,medical,medicine,emergency,doctor,buildings,health and wellness
+hourglass	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+hourglass-high	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+hourglass-low	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+hourglass-medium	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+hourglass-simple	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+hourglass-simple-high	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+hourglass-simple-low	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+hourglass-simple-medium	system	system,objects,times,timer,alarms,clock,schedule,events,waiting,progress
+house	maps-and-travel	maps-and-travel,system,homes,buildings,places,locations
+house-line	maps-and-travel	maps-and-travel,system,homes,buildings,places,locations
+house-simple	maps-and-travel	maps-and-travel,system,homes,buildings,places,locations
+hurricane	weather	weather,meteorology,cyclone,storm,disaster,wind
+ice-cream	commerce	commerce,maps-and-travel,objects,food,dessert,cone,maps and travel
+identification-badge	people	people,license,credentials,nametag,user,verification
+identification-card	people	people,license,badge,credentials,nametag,user,verification
+image	media	media,system,pictures,photographs,photography,wallpapers,gallery,landscape
+image-broken	media	media,system,pictures,photographs,photography,wallpapers,gallery,landscape,missing,error,404
+image-square	media	media,system,pictures,photographs,photography,wallpapers,gallery,landscape
+images	media	media,system,pictures,photographs,photography,wallpapers,gallery,landscape,album
+images-square	media	media,system,pictures,photographs,photography,wallpapers,gallery,landscape,album
+infinity	technology-and-development	technology-and-development,finances,infinite,lemniscate,figure-eight,mathematics,arithmetic,calculator,∞
+info	system	system,information,help,support
+instagram-logo	brands	brands,communications,logos,social media,photography,camera
+intersect	design	design,editor,round,join,union,merge,combine,intersecting,intersection
+intersect-square	design	design,editor,venn-diagram,join,intersection
+intersect-three	people	people,design,editor,venn-diagram,join,intersection,gender,pronouns
+intersection	finances	finances,technology-and-development,∩,intersection,set,member,mathematics,arithmetic,calculator,technology and development
+invoice	commerce	commerce,finances,office,receipt,expense,bill
+island	maps-and-travel	maps-and-travel,nature,geography,beach,ocean,tropical,palm,vacation,trip,locations,places
+jar	commerce	commerce,objects,mason jar,kitchen,pantry,canning,preserves,food,condiments
+jar-label	commerce	commerce,objects,mason jar,kitchen,pantry,canning,preserves,food,condiments
+jeep	maps-and-travel	maps-and-travel,objects,vehicles,automobile,suv,cars,trucks,wrangler,off-road,transit,transportation,traveling
+joystick	games	games,media,objects,gaming,game controller,video games,arcade game,atari
+kanban	office	office,scheduling,tasks,project management,process,lean,agile
+key	objects	objects,system,padlock,security,secured,authentication,authenticated,login,locked,encrypted,encryption
+key-return	system	system,keyboard,enter
+keyboard	system	system,typing,type,keys,input
+keyhole	objects	objects,system,lock,security,secured,authentication,authenticated,login,locked,encrypted,encryption,privacy,private
+knife	commerce	commerce,objects,tools,food,meal,eating,restaurants,dining,utensils
+ladder	objects	objects,stairs,steps,climbing
+ladder-simple	objects	objects,stairs,steps,climbing
+lamp	objects	objects,commerce,light,furniture,appliances
+lamp-pendant	commerce	commerce,objects,light,furniture,appliances
+laptop	technology-and-development	technology-and-development,objects,computer,notebook,pc,macbook
+lasso	design	design,objects,select,selection,loop,rope,cowboy
+lastfm-logo	brands	brands,media,scrobble,music,social media
+layout	design	design,editor,wireframe,sidebar,ui,interface
+leaf	nature	nature,plants,trees,branches,leaves,nodes,green,environmental
+lectern	objects	objects,finances,office,lecture,podium,pulpit,stand,speech,presentation,keynote
+lego	games	games,toys,blocks,bricks
+lego-smiley	games	games,communications,people,face,emoji,toys,blocks,bricks
+less-than	finances	finances,technology-and-development,<,less than,lt,comparison,mathematics,arithmetic,calculator,technology and development
+less-than-or-equal	finances	finances,technology-and-development,≤,less than or equal,lte,comparison,mathematics,arithmetic,calculator,technology and development
+letter-circle-h	editor	editor,maps-and-travel,design,hospital,letter,glyph,character,maps and travel
+letter-circle-p	editor	editor,maps-and-travel,design,parking lot,valet,vehicles,letter,glyph,character,maps and travel
+letter-circle-v	editor	editor,design,commerce,vegan,letter,glyph,character
+lifebuoy	health-and-wellness	health-and-wellness,objects,system,lifebelt,lifesaver,safety,help,support,nautical,boats,ships
+lightbulb	system	system,objects,flashlight,bulbs,lighting,led,energy,idea
+lightbulb-filament	system	system,objects,flashlight,bulbs,lighting,led,energy,idea
+lighthouse	maps-and-travel	maps-and-travel,buildings,nautical,navigation,boats,ships,safety
+lightning	weather	weather,system,meteorology,stormy,thunderstorm,thunderbolt,charged,charger,charging,power,electricity,flash
+lightning-a	system	system,flash,auto
+lightning-slash	system	system,thunderbolt,charged,charger,charging,power,electricity,disabled,flash
+line-segment	design	design,shapes,drawing,path,pen,vector
+line-segments	design	design,shapes,drawing,path,pen,vector
+line-vertical	design	design,technology-and-development,bar,pipe,|,divider. symbol,technology and development
+link	communications	communications,objects,anchor,hyperlink,hypertext,chains,chained
+link-break	communications	communications,objects,anchor,hyperlink,hypertext,chains,chained,errors,broken
+link-simple	communications	communications,objects,anchor,hyperlink,hypertext,chains,chained
+link-simple-break	communications	communications,objects,anchor,hyperlink,hypertext,chains,chained,errors,broken
+link-simple-horizontal	communications	communications,objects,anchor,hyperlink,hypertext,chains,chained
+link-simple-horizontal-break	communications	communications,objects,anchor,hyperlink,hypertext,chains,chained,errors,broken
+linkedin-logo	brands	brands,communications,logos,jobs,employment,social media
+linktree-logo	brands	brands,communications,social media,links
+linux-logo	brands	brands,technology-and-development,penguin,computer,animals,technology and development
+list	system	system,editor,hamburger menu,overflow menu,sidebar,3,ul,ol,unordered list,ordered list,checklist,lines
+list-bullets	editor	editor,ul,unordered list,bulleted list,checklist
+list-checks	office	office,editor,checklist,todo
+list-dashes	editor	editor,ul,unordered list,dashed list,checklist
+list-heart	editor	editor,system,favorites,wishlist,liked
+list-magnifying-glass	editor	editor,system,search,find,locate,query,inspect
+list-numbers	editor	editor,ol,ordered list,numbered list,checklist
+list-plus	editor	editor,ul,ol,unordered list,ordered list,checklist,add,+
+list-star	editor	editor,system,favorites,wishlist,liked
+lock	objects	objects,system,padlock,security,secured,authentication,authenticated,login,locked,encrypted,encryption,privacy,private
+lock-key	objects	objects,system,padlock,security,secured,authentication,authenticated,login,locked,encrypted,encryption,privacy,private
+lock-key-open	objects	objects,system,padlock,security,unsecured,authentication,unauthenticated,login,unlocked,unencrypted,encryption,privacy
+lock-laminated	objects	objects,system,padlock,security,secured,authentication,authenticated,login,locked,encrypted,encryption,privacy,private
+lock-laminated-open	objects	objects,system,padlock,security,unsecured,authentication,unauthenticated,login,unlocked,unencrypted,encryption,privacy,private
+lock-open	objects	objects,system,padlock,security,unsecured,authentication,unauthenticated,login,unlocked,unencrypted,encryption,privacy
+lock-simple	objects	objects,system,padlock,security,secured,authentication,authenticated,login,locked,encrypted,encryption,privacy,private
+lock-simple-open	objects	objects,system,padlock,security,unsecured,authentication,unauthenticated,login,unlocked,unencrypted,encryption,privacy,private
+lockers	maps-and-travel	maps-and-travel,locker room,gym,storage
+log	nature	nature,tree,stump,stick,branch
+magic-wand	design	design,games,objects,selection,wizard
+magnet	technology-and-development	technology-and-development,objects,magnetism,science,physics
+magnet-straight	technology-and-development	technology-and-development,objects,magnetism,science,physics
+magnifying-glass	editor	editor,system,search,find,locate,query,inspect
+magnifying-glass-minus	editor	editor,system,search,find,locate,query,inspect,zoom out,-
+magnifying-glass-plus	editor	editor,system,search,find,locate,query,inspect,zoom in,+
+mailbox	communications	communications,objects,maps-and-travel,email,letters,messaging,post,maps and travel
+map-pin	maps-and-travel	maps-and-travel,maps,places,markers,pins,locations,poi,point of interest
+map-pin-area	maps-and-travel	maps-and-travel,maps,places,markers,pins,locations,poi,point of interest
+map-pin-line	maps-and-travel	maps-and-travel,maps,places,markers,pins,locations,poi,point of interest
+map-pin-plus	maps-and-travel	maps-and-travel,maps,places,markers,pins,locations,add,point of interest
+map-pin-simple	maps-and-travel	maps-and-travel,maps,places,markers,pins,locations,poi,point of interest
+map-pin-simple-area	maps-and-travel	maps-and-travel,maps,places,markers,pins,locations,poi,point of interest
+map-pin-simple-line	maps-and-travel	maps-and-travel,maps,places,markers,pins,locations,poi,point of interest
+map-trifold	maps-and-travel	maps-and-travel,maps,places,locations,cartography,geography
+markdown-logo	technology-and-development	technology-and-development,office,media,brands,markup,editor,.md
+marker-circle	design	design,editor,office,write,writing,editing,drawing
+martini	commerce	commerce,maps-and-travel,objects,glass,drinks,beverages,cocktails,places,locations,bars,restaurants,food,dining,maps and travel
+mask-happy	communications	communications,games,theater,costume,smile,smiling,thalia
+mask-sad	communications	communications,games,theater,costume,cry,crying,melpomene
+mastodon-logo	brands	brands,communications,fediverse,social media,decentralized
+math-operations	technology-and-development	technology-and-development,finances,addition,sum,subtraction,difference,multiply,multiplication,product,divide,division,divisor,dividend,quotient,equals,equality,mathematics,arithmetic,calculator,+,-,±,×,÷,=
+matrix-logo	brands	brands,communications,matrix protocol,logos
+medal	objects	objects,games,ribbons,winning,victory,awards,rosette
+medal-military	objects	objects,games,ribbons,winning,victory,awards,military
+medium-logo	brands	brands,logos,reading,writing,news,social media
+megaphone	communications	communications,objects,bullhorn,announcements,loudspeaker,broadcast
+megaphone-simple	communications	communications,objects,bullhorn,announcements,loudspeaker,broadcast
+member-of	finances	finances,technology-and-development,∈,is element of,set,member,mathematics,arithmetic,calculator,technology and development
+memory	technology-and-development	technology-and-development,ram,microchip,computer,circuit,electronics
+messenger-logo	brands	brands,communications,logos,facebook,social media
+meta-logo	brands	brands,facebook,logos,social media
+meteor	weather	weather,nature,astronomy,asteroid,fireball
+metronome	objects	objects,media,music,beat,tempo,bpm
+microphone	communications	communications,media,system,audio,recording,music,sound,podcast,studio
+microphone-slash	communications	communications,media,system,audio,recording,music,sound,podcast,studio,muted,disabled
+microphone-stage	communications	communications,media,system,audio,recording,music,sound,performance,concert
+microscope	nature	nature,technology-and-development,objects,health-and-wellness,science,biology,experiment,magnify,technology and development,health and wellness
+microsoft-excel-logo	brands	brands,office,tables,spreadsheets,tabular
+microsoft-outlook-logo	brands	brands,communications,office,email,logos
+microsoft-powerpoint-logo	brands	brands,office,slides,slideshow,presentation
+microsoft-teams-logo	brands	brands,communications,chat,video conference
+microsoft-word-logo	brands	brands,editor,office,documents,word processor,doc,docx
+minus	technology-and-development	technology-and-development,finances,system,-,subtraction,difference,mathematics,arithmetic,calculator,line,horizontal,divider
+minus-circle	technology-and-development	technology-and-development,finances,system,-,subtraction,difference,mathematics,arithmetic,calculator,round
+minus-square	finances	finances,system,-,subtraction,difference,mathematics,arithmetic,calculator
+money	commerce	commerce,finances,cash,dollars,paper bills,payment,paying,purchase
+money-wavy	finances	finances,commerce,cash,dollars,paper bills,payment,paying,purchase
+monitor	system	system,screen,television,tv,displays
+monitor-arrow-up	system	system,media,screen,screencast,screenshare,upload,video,movie
+monitor-play	system	system,media,screen,television,tv,displays,screencast,video,movie
+moon	nature	nature,system,weather,night,evening,clear,sleep,snooze,night mode,dark mode,astronomy,stargazing
+moon-stars	nature	nature,weather,night,evening,clear,sleep,snooze,night mode,dark mode,astronomy,stargazing,constellation
+moped	maps-and-travel	maps-and-travel,objects,scooter,vehicles,vespa,transportation,travel
+moped-front	maps-and-travel	maps-and-travel,objects,scooter,vehicles,vespa,transportation,travel
+mosque	maps-and-travel	maps-and-travel,islam,muslim,religion,worship
+motorcycle	maps-and-travel	maps-and-travel,objects,vehicles,motorbike,transportation,travel
+mountains	nature	nature,maps-and-travel,hills,outdoors,terrain,geology,adventure,maps and travel
+mouse	system	system,clicks,input
+mouse-left-click	system	system,clicks,input
+mouse-middle-click	system	system,clicks,input
+mouse-right-click	system	system,clicks,input
+mouse-scroll	system	system,clicks,input
+mouse-simple	system	system,clicks,input
+music-note	media	media,songs,audio,playlist,albums
+music-note-simple	media	media,songs,audio,playlist,albums
+music-notes	media	media,songs,audio,playlist,albums
+music-notes-minus	media	media,songs,audio,playlist,albums,remove,subtract
+music-notes-plus	media	media,songs,audio,playlist,albums,add
+music-notes-simple	media	media,songs,audio,playlist,albums
+navigation-arrow	maps-and-travel	maps-and-travel,location,directions,compass,gps
+needle	objects	objects,commerce,sewing,thread,awl,tailor
+network	system	system,internet,ethernet,lan
+network-slash	system	system,internet,ethernet,lan,error
+network-x	system	system,internet,ethernet,lan,disabled
+newspaper	media	media,objects,reading,writing,journals,periodicals
+newspaper-clipping	media	media,objects,reading,writing,journals,periodicals
+not-equals	finances	finances,technology-and-development,≠,equality,equivalent,equivalence,mathematics,arithmetic,calculator,technology and development
+not-member-of	finances	finances,technology-and-development,∉,is not element of,set,member,mathematics,arithmetic,calculator,technology and development
+not-subset-of	finances	finances,technology-and-development,⊄,not subset of,set,member,mathematics,arithmetic,calculator,technology and development
+not-superset-of	finances	finances,technology-and-development,⊉,not superset of,set,member,mathematics,arithmetic,calculator,technology and development
+notches	system	system,editor,textarea,resize,drag handle,knurling
+note	office	office,editor,notes,note-taking,memorandum,post-it,reminders
+note-blank	office	office,editor,notes,note-taking,memorandum,post-it,reminders
+note-pencil	office	office,editor,notes,note-taking,memorandum,post-it,reminders
+notebook	office	office,editor,notes,note-taking,memorandum,journal,diary,logs,logbook
+notepad	office	office,editor,logs,logbook,notes,note-taking,memorandum,journal,diary
+notification	system	system,badge,pip
+notion-logo	brands	brands,documentation,productivity,wiki,logos
+nuclear-plant	commerce	commerce,objects,renewable,energy,power,electricity
+number-circle-eight	finances	finances,8,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-five	finances	finances,5,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-four	finances	finances,4,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-nine	finances	finances,9,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-one	finances	finances,1,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-seven	finances	finances,7,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-six	finances	finances,6,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-three	finances	finances,3,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-two	finances	finances,2,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-circle-zero	finances	finances,0,round,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-eight	finances	finances,8,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-five	finances	finances,5,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-four	finances	finances,4,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-nine	finances	finances,9,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-one	finances	finances,1,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-seven	finances	finances,7,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-six	finances	finances,6,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-eight	finances	finances,8,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-five	finances	finances,5,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-four	finances	finances,4,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-nine	finances	finances,9,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-one	finances	finances,1,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-seven	finances	finances,7,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-six	finances	finances,6,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-three	finances	finances,3,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-two	finances	finances,2,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-square-zero	finances	finances,0,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-three	finances	finances,3,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-two	finances	finances,2,numbers,numerals,digits,mathematics,arithmetic,calculator
+number-zero	finances	finances,0,numbers,numerals,digits,mathematics,arithmetic,calculator
+numpad	communications	communications,system,dialer,dialpad,call-center,telephone,landline,password,passcode
+nut	objects	objects,system,bolts,screws,machinery,tools,hexagon
+ny-times-logo	brands	brands,nyt,new york times,logos,reading,writing,news,newspaper
+octagon	design	design,8,shapes,polygons
+office-chair	objects	objects,commerce,furniture,seat
+onigiri	commerce	commerce,maps-and-travel,rice ball,japanese,food,restaurant,maps and travel
+open-ai-logo	technology-and-development	technology-and-development,brands,artificial intelligence,ai,chatgpt,llm,logos
+option	system	system,editor,keyboard,shortcut,modifier
+orange	commerce	commerce,nature,food,fruit,juice,citrus,groceries,market
+orange-slice	maps-and-travel	maps-and-travel,commerce,nature,food,fruit,juice,citrus,groceries,market
+oven	commerce	commerce,objects,stove,stovetop,food,cooking,cuisine,kitchen
+package	technology-and-development	technology-and-development,objects,packages,boxes,delivery,mail,postal service,bundles,library,libraries,shipping
+paint-brush	design	design,editor,objects,colors,color picker,arts
+paint-brush-broad	design	design,editor,objects,fill,colors,color picker,arts
+paint-brush-household	design	design,editor,objects,colors,color picker,arts
+paint-bucket	design	design,editor,objects,paintbucket,colors,color picker,fill,arts
+paint-roller	design	design,editor,objects,colors,color picker,fill,arts,theme
+palette	design	design,editor,objects,paint,colors,color picker,arts
+panorama	media	media,image,picture,photography,landscape,360
+pants	commerce	commerce,objects,clothing,clothes,jeans
+paper-plane	communications	communications,maps-and-travel,objects,mail,email,send,sent,messages,messaging,toys,games,maps and travel
+paper-plane-right	communications	communications,maps-and-travel,objects,mail,email,send,sent,messages,messaging,toys,games,maps and travel
+paper-plane-tilt	communications	communications,maps-and-travel,objects,mail,email,send,sent,messages,messaging,toys,games,maps and travel
+paperclip	communications	communications,editor,office,objects,attachments,mail,email
+paperclip-horizontal	communications	communications,editor,office,objects,attachments,mail,email
+parachute	objects	objects,technology-and-development,skydiving,safety,technology and development
+paragraph	editor	editor,pilcrow
+parallelogram	brands	brands,media,design,shapes,bandcamp,logos
+park	maps-and-travel	maps-and-travel,nature,bench,outdoors
+password	system	system,security,secured,authentication,authenticated,login,locked,encrypted,encryption
+path	design	design,maps-and-travel,transit,travel,trail,gps,navigation,route,destination,vector,maps and travel
+patreon-logo	brands	brands,crowdfunding,logos
+pause	media	media,system,music,audio,resume,start,stop
+pause-circle	media	media,system,music,audio,resume,start,stop,round
+paw-print	nature	nature,commerce,health-and-wellness,pets,pet store,pet shop,animals,cat,dog,veterinarian,health and wellness
+paypal-logo	brands	brands,finances,commerce,payments,paying,purchase,logos
+peace	communications	communications,love,hippies,peace sign,symbols
+pen	design	design,editor,office,ink,write,writing,editing,sign,signature
+pen-nib	design	design,editor,office,ink,write,writing,editing,sign,signature,fountain pen,illustrator
+pen-nib-straight	design	design,editor,office,ink,write,writing,editing,sign,signature,fountain pen,illustrator
+pencil	design	design,editor,office,write,writing,editing,sign,signature
+pencil-circle	design	design,editor,office,write,writing,editing,sign,signature
+pencil-line	design	design,editor,office,write,writing,editing,sign,signature
+pencil-ruler	design	design,editor,office,drawing,drafting,construction,tools
+pencil-simple	design	design,editor,office,write,writing,editing,sign,signature
+pencil-simple-line	design	design,editor,office,write,writing,editing,sign,signature
+pencil-simple-slash	design	design,editor,office,read-only,write,writing,editing
+pencil-slash	design	design,editor,office,read-only,write,writing,editing
+pentagon	design	design,shapes,polygons,5
+pentagram	games	games,design,star,wicca,satan,satanism,religion,spirituality,evil,magic
+pepper	commerce	commerce,nature,food,spicy,chile,vegetable
+percent	technology-and-development	technology-and-development,finances,%,percentage,percentile,ratio,delta,mathematics,arithmetic,calculator
+person	maps-and-travel	maps-and-travel,people,walking,human,woman,man,body,transit,transportation,travel,commuter,user,pedestrian
+person-arms-spread	health-and-wellness	health-and-wellness,maps-and-travel,people,accessibility,vitruvian,stretch,sports,maps and travel
+person-simple	maps-and-travel	maps-and-travel,people,health-and-wellness,pedestrian,walking,human,woman,man,body,transit,transportation,travel,commuter,user,exercise,health and wellness
+person-simple-bike	maps-and-travel	maps-and-travel,people,health-and-wellness,pedestrian,biking,bicycle,human,woman,man,body,sports,exercise,health and wellness
+person-simple-circle	people	people,human,accessibility,a11y,vitruvius,vitruvian
+person-simple-hike	nature	nature,health-and-wellness,maps-and-travel,people,pedestrian,climbing,mountaineering,bouldering,health and wellness,maps and travel
+person-simple-run	maps-and-travel	maps-and-travel,people,health-and-wellness,pedestrian,running,human,woman,man,body,transit,transportation,travel,commuter,user,exercise,health and wellness
+person-simple-ski	games	games,health-and-wellness,sports,skiing,winter,mountain,health and wellness
+person-simple-snowboard	games	games,health-and-wellness,sports,snowboarding,winter,mountain,health and wellness
+person-simple-swim	maps-and-travel	maps-and-travel,people,health-and-wellness,pedestrian,swimming,human,woman,man,body,sports,exercise,health and wellness
+person-simple-tai-chi	health-and-wellness	health-and-wellness,maps-and-travel,people,mindfulness,martial arts,meditation,sports,exercise,yoga,maps and travel
+person-simple-throw	maps-and-travel	maps-and-travel,people,health-and-wellness,pedestrian,tennis,human,woman,man,body,sports,exercise,health and wellness
+person-simple-walk	maps-and-travel	maps-and-travel,people,health-and-wellness,pedestrian,walking,human,woman,man,body,transit,transportation,travel,commuter,user,exercise,health and wellness
+perspective	design	design,editor,3d,skew,warp,trapezoid
+phone	communications	communications,system,calls,telephone,landline,talk
+phone-call	communications	communications,system,calls,calling,ringing,telephone,landline,talk
+phone-disconnect	communications	communications,system,calls,hang up,disconnected,telephone,landline,talk
+phone-incoming	communications	communications,system,calls,calling,telephone,landline,talk
+phone-list	communications	communications,system,calls,call-center,telephone,landline,talk
+phone-outgoing	communications	communications,system,calls,calling,telephone,landline,talk
+phone-pause	communications	communications,system,calls,hold,call-center,telephone,landline,talk
+phone-plus	communications	communications,system,calls,telephone,landline,talk,conference,add
+phone-slash	communications	communications,system,calls,disabled,disconnected,telephone,landline,talk
+phone-transfer	communications	communications,system,calls,call-center,telephone,landline,talk
+phone-x	communications	communications,system,calls,missed,errors,telephone,landline,talk
+phosphor-logo	brands	brands,logos
+pi	finances	finances,technology-and-development,π,symbol,mathematics,circle,technology and development
+piano-keys	media	media,objects,music,instrument,keyboard
+picnic-table	maps-and-travel	maps-and-travel,nature,bench,park,outdoors
+picture-in-picture	media	media,system,pip,pop-out,minimize,maximize
+piggy-bank	finances	finances,objects,savings,deposit,money,coins
+pill	health-and-wellness	health-and-wellness,capsule,medicine,rx,pharmacy,pharmacist,pharmaceuticals,prescription,drugs
+ping-pong	games	games,health-and-wellness,objects,sports,paddle,health and wellness
+pint-glass	commerce	commerce,health-and-wellness,objects,water,beverage,drinks,beverages,food,dining,health and wellness
+pinterest-logo	brands	brands,communications,logos,vision board,mood board,social media
+pinwheel	games	games,objects,toys,whirligig
+pipe	commerce	commerce,objects,tube,plumber,plumbing,construction
+pipe-wrench	commerce	commerce,objects,plumber,plumbing,tools,construction
+pix-logo	commerce	commerce,finances,payments,paying,purchase,logos
+pizza	commerce	commerce,maps-and-travel,fast food,party,places,locations,restaurants,food,dining,maps and travel
+placeholder	design	design,editor,empty,notdef,tofu,rectangle slash,missing
+planet	nature	nature,saturn,world,globe,astronomy,space
+plant	commerce	commerce,nature,sprout,vegan,farm,farming,garden,gardening
+play	media	media,system,music,audio,resume,start
+play-circle	media	media,system,music,audio,resume,start,round
+play-pause	media	media,system,music,audio,resume,start,stop
+playlist	media	media,system,music,audio,queue
+plug	system	system,objects,outlet,socket,plugin,integration
+plug-charging	system	system,objects,outlet,socket,plugin,integration,charge,charging
+plugs	system	system,objects,outlet,socket,plugin,integration,disconnected
+plugs-connected	system	system,objects,outlet,socket,plugin,integration
+plus	technology-and-development	technology-and-development,finances,system,addition,sum,mathematics,arithmetic,calculator,+
+plus-circle	technology-and-development	technology-and-development,finances,system,addition,sum,mathematics,arithmetic,calculator,round,+
+plus-minus	technology-and-development	technology-and-development,finances,plus or minus,plus/minus,add/subtract,addition,sum,subtraction,difference,mathematics,arithmetic,calculator,+,-,±
+plus-square	finances	finances,technology-and-development,system,addition,sum,mathematics,arithmetic,calculator,+,technology and development
+poker-chip	games	games,chips,tokens,cards,gambling,casino
+police-car	maps-and-travel	maps-and-travel,objects,vehicles,cars,automobiles,law enforcement
+polygon	design	design,shapes,drawing
+popcorn	maps-and-travel	maps-and-travel,commerce,food,movies,theater
+popsicle	commerce	commerce,maps-and-travel,ice cream,dessert,summer,food,maps and travel
+potted-plant	commerce	commerce,nature,sprout,vegan,garden,gardening
+power	system	system,charged,charger,charging,on,off,on/off,switch,power switch
+prescription	health-and-wellness	health-and-wellness,rx,medicine,drugs,pharmacy,pharmacist,pharmaceuticals,doctor
+presentation	finances	finances,office,whiteboard,flipchart,charts,statistics,analyze,analysis,meeting
+presentation-chart	finances	finances,office,whiteboard,flipchart,graphs,graphing,charts,statistics,analyze,analysis,meeting
+printer	editor	editor,office,printing
+prohibit	maps-and-travel	maps-and-travel,system,forbidden,prohibited,cancelled,prevent,stop,do not enter
+prohibit-inset	maps-and-travel	maps-and-travel,system,forbidden,prohibited,cancelled,prevent,stop,do not enter
+projector-screen	finances	finances,media,office,projection,presentation,slideshow,movies,charts,statistics,analyze,analysis
+projector-screen-chart	finances	finances,office,projection,presentation,slideshow,graphs,graphing,charts,statistics,analyze,analysis
+pulse	health-and-wellness	health-and-wellness,activity,heartbeat,medical,ecg,ekg,vitals,monitor,medicine
+push-pin	office	office,maps-and-travel,objects,favorites,favorited,pushpin,maps and travel
+push-pin-simple	office	office,maps-and-travel,objects,favorites,favorited,pushpin,maps and travel
+push-pin-simple-slash	office	office,maps-and-travel,objects,favorites,favorited,pushpin,disabled,maps and travel
+push-pin-slash	office	office,maps-and-travel,objects,favorites,favorited,pushpin,disabled,maps and travel
+puzzle-piece	games	games,technology-and-development,board game,element,component,extension,plugin,technology and development
+qr-code	system	system,upc,barcode,products,shopping,scanner
+question	system	system,information,help,support,questions
+question-mark	system	system,?,information,help,support,questions,punctuation,symbol
+queue	media	media,system,music,audio,playlist
+quotes	communications	communications,editor,media,quoations,quotation marks,double-quotes,writing,books
+rabbit	nature	nature,hare,fast,animal
+racquet	games	games,health-and-wellness,objects,sports,tennis,squash,pickleball,health and wellness
+radical	technology-and-development	technology-and-development,finances,√,radix,radicand,square root,squareroot,mathematics,arithmetic,calculator
+radio	communications	communications,media,objects,broadcast,fm,am,xm,transmitter,receiver
+radio-button	system	system,input,checkbox,checked
+radioactive	nature	nature,health-and-wellness,radiation,danger,warning,nuclear,atomic,health and wellness
+rainbow	weather	weather,meteorology,rainstorm,arc,pride,lgbtq+,leprechaun
+rainbow-cloud	weather	weather,meteorology,rainstorm,cloudy,partly cloudy,partly sunny,pride,lgbtq+,leprechaun
+ranking	games	games,objects,medal,rank,leaderboard,winner,sports
+read-cv-logo	brands	brands,resume,jobs,logos
+receipt	commerce	commerce,finances,purchase,money,clipping,expense
+receipt-x	commerce	commerce,finances,purchase,money,clipping,expense,cancel
+record	media	media,system,music,audio,recording,recorder,voice memo
+rectangle	design	design,4,shapes,polygons,box
+rectangle-dashed	design	design,4,shapes,polygons,box,missing
+recycle	arrows	arrows,nature,recycling,trash,environmental,green
+reddit-logo	brands	brands,communications,logos,subreddit,snoo,social media
+repeat	media	media,system,music,audio,recycle
+repeat-once	media	media,system,music,audio,recycle
+replit-logo	brands	brands,technology-and-development,logos,ide,editor,coding,technology and development
+resize	design	design,editor,maximize,expand,grow
+rewind	media	media,system,music,audio,seek,scrub,scan,skip,back,backwards,reverse
+rewind-circle	media	media,system,music,audio,seek,scrub,scan,skip,back,backwards,reverse
+road-horizon	maps-and-travel	maps-and-travel,trip,drive,road,travel,transportation,highway
+robot	technology-and-development	technology-and-development,objects,automaton,artificial intelligence,ai
+rocket	technology-and-development	technology-and-development,maps-and-travel,objects,spaceship,launch,deployment,rocketship,maps and travel
+rocket-launch	technology-and-development	technology-and-development,maps-and-travel,objects,spaceship,flying,blastoff,deployment,rocketship,maps and travel
+rows	design	design,2,shapes,polygons,box,stack,list,table,cards
+rows-plus-bottom	design	design,2,shapes,polygons,box,stack,list,table,cards,prepend,insert
+rows-plus-top	design	design,2,shapes,polygons,box,stack,list,table,cards,prepend,insert
+rss	communications	communications,radio,broadcast,web feed,news,aggregator
+rss-simple	communications	communications,radio,broadcast,web feed,news,aggregator
+rug	objects	objects,tapestry,carpet
+ruler	design	design,editor,objects,measure,scale,distance
+sailboat	maps-and-travel	maps-and-travel,objects,sailing,ship,vehicles,transportation,sports,places,locations
+scales	commerce	commerce,maps-and-travel,objects,measure,balance,law,justice,government,maps and travel
+scan	system	system,upc,barcode,products,shopping,scanner
+scan-smiley	system	system,people,facial recognition,face unlock,scanner
+scissors	design	design,editor,office,system,cut,snip,clipboard
+scooter	maps-and-travel	maps-and-travel,health-and-wellness,vehicles,transportation,travel,transit,health and wellness
+screencast	media	media,system,apple,airplay,screencasting,screen share,television,tv
+screwdriver	commerce	commerce,objects,tools,construction,flathead,drill
+scribble	design	design,doodles,squiggle,drawing,sign,signature
+scribble-loop	design	design,doodles,drawing,sign,signature
+scroll	games	games,objects,parchment,paper,script,spell,fantasy
+seal	design	design,badge,verified,verification,shapes,polygons,circle-wavy
+seal-check	design	design,badge,verified,verification,shapes,polygons,circle-wavy,circle-wavy-check
+seal-percent	design	design,badge,discount,sale,shapes,polygons,circle-wavy
+seal-question	design	design,badge,unverified,verification,shapes,polygons,circle-wavy,circle-wavy-question
+seal-warning	design	design,badge,unverified,verification,errors,shapes,polygons,circle-wavy,circle-wavy-warning
+seat	maps-and-travel	maps-and-travel,objects,chair,car seat,airplane seat,transit,transportation,traveling
+seatbelt	commerce	commerce,objects,vehicles,safety
+security-camera	objects	objects,system,cctv,surveillance,video,monitor,motion detector,safety
+selection	design	design,editor,marquis,select,square dashed
+selection-all	design	design,editor,marquis,select all
+selection-background	design	design,editor,marquis
+selection-foreground	design	design,editor,marquis
+selection-inverse	design	design,editor,marquis,invert
+selection-plus	design	design,editor,marquis,add
+selection-slash	design	design,editor,marquis,unselect
+shapes	design	design,geometry,square,circle,triangle
+share	communications	communications,system,send to,export,arrows
+share-fat	arrows	arrows,system,communications,export,send to
+share-network	communications	communications,system,send to,export
+shield	system	system,objects,badge,security,secured,defense,defended,authentication,authenticated,guarded,locked,encrypted,encryption
+shield-check	system	system,objects,badge,security,defense,authentication,authenticated,guarded,locked,encrypted,encryption
+shield-checkered	system	system,objects,badge,security,defense,authentication,authenticated,guarded,locked,encrypted,encryption
+shield-chevron	system	system,objects,badge,security,defense,authentication,authenticated,guarded,locked,encrypted,encryption
+shield-plus	system	system,objects,badge,security,defense,authentication,authenticated,guarded,locked,encrypted,encryption
+shield-slash	system	system,objects,badge,security,unsecured,defense,undefended,authentication,unauthenticated,unguarded,unlocked,unencrypted,encryption,disabled
+shield-star	objects	objects,system,badge,security,defense,authentication,authenticated,guarded,locked,encrypted,encryption
+shield-warning	system	system,objects,badge,security,unsecured,defense,undefended,authentication,unauthenticated,unguarded,unlocked,unencrypted,encryption,errors
+shipping-container	maps-and-travel	maps-and-travel,objects,commerce,shipping,transportation,places,locations
+shirt-folded	commerce	commerce,objects,clothes,clothing
+shooting-star	nature	nature,wish,comet,meteor
+shopping-bag	commerce	commerce,maps-and-travel,objects,ecommerce,market,basket,cart,buying,checkout,places,locations,maps and travel
+shopping-bag-open	commerce	commerce,maps-and-travel,objects,ecommerce,market,basket,cart,buying,checkout,places,locations,maps and travel
+shopping-cart	commerce	commerce,maps-and-travel,objects,ecommerce,market,basket,buying,groceries,checkout,places,locations,maps and travel
+shopping-cart-simple	commerce	commerce,maps-and-travel,objects,ecommerce,market,basket,buying,groceries,checkout,places,locations,maps and travel
+shovel	commerce	commerce,objects,tools,digging,construction
+shower	objects	objects,bath,bathtub,bathroom,faucet
+shrimp	commerce	commerce,nature,food,seafood,prawn
+shuffle	media	media,arrows,system,music,audio,randomize,crossed
+shuffle-angular	media	media,arrows,system,music,audio,randomize,crossed
+shuffle-simple	media	media,arrows,system,music,audio,randomize,crossed
+sidebar	design	design,editor,left rail,wireframe,ui,interface
+sidebar-simple	design	design,editor,left rail,wireframe,ui,interface
+sigma	finances	finances,technology-and-development,σ,symbol,mathematics,sum,technology and development
+sign-in	system	system,signin,login,log in,enter
+sign-out	system	system,signout,logout,log out,exit
+signature	communications	communications,office,sign,autograph,verify
+signpost	maps-and-travel	maps-and-travel,direction,traffic,road sign,transit,transportation
+sim-card	communications	communications,system,cellular,cellphone,mobile
+siren	objects	objects,maps-and-travel,alarm,police,lights,warning,maps and travel
+sketch-logo	design	design,drawing,art,illustration,ui,interface,prototype,prototyping,gemstone,diamond
+skip-back	media	media,system,music,audio,seek,scrub,scan,back,backwards,reverse,previous
+skip-back-circle	media	media,system,music,audio,seek,scrub,scan,back,backwards,reverse,previous
+skip-forward	media	media,system,music,audio,seek,scrub,scan,ahead,next
+skip-forward-circle	media	media,system,music,audio,seek,scrub,scan,ahead,next
+skull	games	games,death,dead,kill
+skype-logo	brands	brands,communications,chat,video conference
+slack-logo	brands	brands,communications,logos,messaging
+sliders	media	media,system,music,audio,faders,filters,equalizer,volume,settings,preferences
+sliders-horizontal	media	media,system,music,audio,faders,filters,equalizer,volume,settings,preferences
+slideshow	media	media,system,pictures,images,photography,gallery,carousel
+smiley	communications	communications,people,face,emoji,happy,grinning,smiling
+smiley-angry	communications	communications,people,face,emoji,mad,frown
+smiley-blank	communications	communications,people,face,emoji,unimpressed,no face
+smiley-meh	communications	communications,people,face,emoji,unimpressed,neutral
+smiley-melting	communications	communications,people,face,emoji,embarrassment,sarcasm,shame,hot,heat
+smiley-nervous	communications	communications,people,face,emoji,anxious,uncomfortable,uneasy,queasy,sick,ill
+smiley-sad	communications	communications,people,face,emoji,unhappy,frowning
+smiley-sticker	communications	communications,people,face,emoji,happy,grinning,smiling
+smiley-wink	communications	communications,people,face,emoji,winking,flirting,cute
+smiley-x-eyes	communications	communications,people,face,emoji,dead,killed,unconscious
+snapchat-logo	brands	brands,communications,logos,messaging,social media
+sneaker	commerce	commerce,objects,health-and-wellness,clothes,clothing,shoes,trainers,sports,health and wellness
+sneaker-move	commerce	commerce,objects,health-and-wellness,clothes,clothing,shoes,trainers,sports,health and wellness
+snowflake	weather	weather,meteorology,snowy,snowing,snowstorm
+soccer-ball	games	games,health-and-wellness,objects,sports,football,mls,health and wellness
+sock	commerce	commerce,objects,clothes,clothing
+solar-panel	commerce	commerce,objects,renewable,energy,power,electricity
+solar-roof	commerce	commerce,objects,renewable,energy,power,electricity
+sort-ascending	editor	editor,sorted,sorting,increasing,a to z,arrows,list
+sort-descending	editor	editor,sorted,sorting,decreasing,z to a,arrows,list
+soundcloud-logo	brands	brands,media,music,social media,logos
+spade	games	games,spades,suits,cards,gambling,casino,gaming
+sparkle	communications	communications,nature,star,rate,ratings,favorites,favorited
+speaker-hifi	media	media,objects,music,audio,sound,stereo
+speaker-high	media	media,system,music,audio,volume,sound
+speaker-low	media	media,system,music,audio,volume,sound
+speaker-none	media	media,system,music,audio,muted,volume,sound
+speaker-simple-high	media	media,system,music,audio,volume,sound
+speaker-simple-low	media	media,system,music,audio,volume,sound
+speaker-simple-none	media	media,system,music,audio,muted,volume,sound
+speaker-simple-slash	media	media,system,music,audio,muted,volume,sound,disabled
+speaker-simple-x	media	media,system,music,audio,muted,volume,sound,disabled,errors
+speaker-slash	media	media,system,music,audio,muted,volume,sound,disabled
+speaker-x	media	media,system,music,audio,muted,volume,sound,disabled,errors
+speedometer	technology-and-development	technology-and-development,objects,system,gauge,dashboard,meter,speed,odometer,performance
+sphere	design	design,circle,ball,3d,mesh,cad,model
+spinner	system	system,loading,loader,waiting,progress
+spinner-ball	system	system,loading,loader,waiting,progress
+spinner-gap	system	system,loading,loader,waiting,progress
+spiral	communications	communications,design,spin,rotate,dizzy
+split-horizontal	arrows	arrows,design,editor,resize,columns
+split-vertical	arrows	arrows,design,editor,resize,rows
+spotify-logo	brands	brands,media,music,player,streaming
+spray-bottle	objects	objects,health-and-wellness,cleaner,cleaning,health and wellness
+square	design	design,4,shapes,polygons,box
+square-half	design	design,4,shapes,polygons,box,columns,sidebar,split vertical
+square-half-bottom	design	design,4,shapes,polygons,box,columns,sidebar,split vertical
+square-logo	brands	brands,commerce,finances,squareup,payment
+square-split-horizontal	design	design,editor,shapes,polygons,columns
+square-split-vertical	design	design,editor,shapes,polygons,rows
+squares-four	design	design,system,4,shapes,polygons,apps,applications,grid,table,microsoft,logos
+stack	design	design,office,editor,cards,layers
+stack-minus	design	design,office,editor,cards,layers,remove,delete
+stack-overflow-logo	brands	brands,technology-and-development,logos,code,technology and development
+stack-plus	design	design,office,editor,cards,layers,add
+stack-simple	design	design,office,editor,cards,layers
+stairs	commerce	commerce,objects,staircase,steps,escalator,exit,signs
+stamp	design	design,objects,clone,seal,official
+standard-definition	media	media,sd,resolution,video
+star	communications	communications,maps-and-travel,nature,rate,ratings,favorites,favorited,maps and travel
+star-and-crescent	communications	communications,people,islam,muslim,moon,religion,worship,symbol
+star-four	communications	communications,nature,rate,ratings,favorites,favorited
+star-half	communications	communications,rate,ratings
+star-of-david	communications	communications,people,judaism,jewish,hexagram,religion,worship,symbol
+steam-logo	brands	brands,games,gaming
+steering-wheel	maps-and-travel	maps-and-travel,objects,cars,vehicles,automobiles,driving
+steps	commerce	commerce,objects,stairs,staircase,exit,signs
+stethoscope	health-and-wellness	health-and-wellness,objects,hospital,medical,medicine,injury,safety,emergency,doctor,heart
+sticker	communications	communications,stickers,sticker pack,labels
+stool	objects	objects,commerce,chair,seat,furniture
+stop	media	media,system,music,audio
+stop-circle	media	media,system,music,audio,round
+storefront	commerce	commerce,maps-and-travel,shops,shopping,markets,stores,buildings,places,locations,maps and travel
+strategy	games	games,finances,sports,strategem,plan,tic-tac-toe
+stripe-logo	brands	brands,commerce,finances,payment
+student	people	people,pupil,graduate,classroom,teacher,education,school,college,university
+subset-of	finances	finances,technology-and-development,⊆,subset of,set,member,mathematics,arithmetic,calculator,technology and development
+subset-proper-of	finances	finances,technology-and-development,⊂,proper subset of,set,member,mathematics,arithmetic,calculator,technology and development
+subtitles	media	media,subtitles,television,tv,transcribed,transcription,accessibility,a11y
+subtitles-slash	media	media,subtitles,television,tv,transcribed,transcription,accessibility,a11y,disabled
+subtract	design	design,editor,boolean,intersection,combine,split,merge,union
+subtract-square	design	design,editor,boolean,intersection,combine,split,merge,union
+subway	maps-and-travel	maps-and-travel,objects,vehicles,underground,train,tunnel,metro,light rail,public transit,transportation,commuter,traveling,places,locations
+suitcase	office	office,objects,briefcase,valise,baggage,folders,portfolio
+suitcase-rolling	maps-and-travel	maps-and-travel,objects,suitcase,luggage,travel,transportation
+suitcase-simple	office	office,objects,briefcase,valise,baggage,folders,portfolio
+sun	nature	nature,system,weather,day,daytime,daylight,clear,sunny,sunshine,light mode,brightness,lighten,brighten
+sun-dim	nature	nature,system,weather,day,daytime,daylight,clear,sunny,sunshine,light mode,brightness,darken
+sun-horizon	nature	nature,weather,day,daytime,daylight,clear,sunny,sunshine,sunrise,sunset
+sunglasses	health-and-wellness	health-and-wellness,objects,vision,sun,spectacles
+superset-of	finances	finances,technology-and-development,⊇,superset of,set,member,mathematics,arithmetic,calculator,technology and development
+superset-proper-of	finances	finances,technology-and-development,⊃,proper superset of,set,member,mathematics,arithmetic,calculator,technology and development
+swap	design	design,editor,layers,replace,exchange,reverse
+swatches	design	design,editor,objects,colors,color picker,samples,pantone
+swimming-pool	health-and-wellness	health-and-wellness,maps-and-travel,games,swim,sports,exercise,olympics,aquatics,maps and travel
+sword	games	games,objects,weapon,knife,dagger,gladius,video games,rpg,gaming,war
+synagogue	maps-and-travel	maps-and-travel,jewish,judaism,temple,religion,worship
+syringe	health-and-wellness	health-and-wellness,needle,hypodermic,vaccine,medicine,doctor,shot,hospital
+t-shirt	objects	objects,commerce,clothes,clothing
+table	finances	finances,office,editor,tables,tabular,speadsheets,excel,grid,form
+tabs	system	system,browser,window,folders,files
+tag	commerce	commerce,technology-and-development,objects,tags,hashtag,labels,sale,sell,price,discount,technology and development
+tag-chevron	commerce	commerce,technology-and-development,objects,tags,hashtag,labels,sale,technology and development
+tag-simple	commerce	commerce,technology-and-development,objects,tags,hashtag,labels,sale,sell,price,discount,technology and development
+target	maps-and-travel	maps-and-travel,objects,bullseye,radar,archery,accuracy,precision
+taxi	maps-and-travel	maps-and-travel,objects,vehicles,cars,automobiles,livery,limousine,uber
+tea-bag	commerce	commerce,maps-and-travel,objects,drinks,beverages,sachet,caffeine,places,locations,bars,restaurants,food,dining,maps and travel
+telegram-logo	brands	brands,communications,logos,messages,messaging
+television	system	system,objects,screen,tv,displays
+television-simple	system	system,objects,screen,tv,displays
+tennis-ball	games	games,health-and-wellness,objects,sports,mlb,health and wellness
+tent	health-and-wellness	health-and-wellness,objects,nature,maps-and-travel,camping,outdoors,tarp,maps and travel
+terminal	technology-and-development	technology-and-development,system,command line,cli,bash,shell,caret,console
+terminal-window	technology-and-development	technology-and-development,system,command line,cli,bash,shell,caret,console
+test-tube	technology-and-development	technology-and-development,nature,health-and-wellness,objects,science,chemistry,experiment,vial,health and wellness
+text-a-underline	design	design,editor,typography,typeface,print,font,underscore,emphasis
+text-aa	design	design,editor,typography,typeface,print,font
+text-align-center	design	design,editor,typography,print,font,alignment,centered
+text-align-justify	design	design,editor,typography,print,font,alignment,justified
+text-align-left	design	design,editor,typography,print,font,alignment,flush left
+text-align-right	design	design,editor,typography,print,font,alignment,flush right
+text-b	design	design,editor,typography,typeface,print,font,bold,boldface,emphasis,text-bolder
+text-columns	design	design,editor,typography,print,font,alignment,article
+text-h	design	design,editor,heading,typography,print
+text-h-five	design	design,editor,heading,h5,typography,print
+text-h-four	design	design,editor,heading,h4,typography,print
+text-h-one	design	design,editor,heading,h1,typography,print
+text-h-six	design	design,editor,heading,h6,typography,print
+text-h-three	design	design,editor,heading,h3,typography,print
+text-h-two	design	design,editor,heading,h2,typography,print
+text-indent	design	design,editor,alignment,tab,menu
+text-italic	design	design,editor,typography,typeface,print,font,slant,oblique,stress,emphasis,calligraphy
+text-outdent	design	design,editor,alignment,tab,unindent,dedent,menu
+text-strikethrough	design	design,editor,typography,typeface,print,font,struck,remove,delete,change
+text-subscript	design	design,editor,finances,typography,font,formatting,mathematics,power,exponent,calculator
+text-superscript	design	design,editor,finances,typography,font,formatting,mathematics,calculator
+text-t	design	design,editor,typography,typeface,print,font
+text-t-slash	design	design,editor,typography,typeface,print,font,formatting,clear
+text-underline	design	design,editor,typography,typeface,print,font,underscore,emphasis
+textbox	editor	editor,system,input,cursor,field
+thermometer	weather	weather,health-and-wellness,objects,meteorology,temperature,degrees,°,celcius,centigrade,kelvin,fahrenheit,hot,warm,cold,health and wellness
+thermometer-cold	weather	weather,health-and-wellness,objects,meteorology,temperature,degrees,°,celcius,centigrade,kelvin,fahrenheit,health and wellness
+thermometer-hot	weather	weather,health-and-wellness,objects,meteorology,temperature,degrees,°,celcius,centigrade,kelvin,fahrenheit,warm,health and wellness
+thermometer-simple	weather	weather,health-and-wellness,objects,meteorology,temperature,degrees,°,celcius,centigrade,kelvin,fahrenheit,hot,warm,cold,health and wellness
+threads-logo	brands	brands,communications,meta,instagram,social media
+three-d	media	media,technology-and-development,3d,cad,model,technology and development
+thumbs-down	communications	communications,people,dislike,hate,emoji,no
+thumbs-up	communications	communications,people,like,love,favorited,favorites,emoji,yes
+ticket	commerce	commerce,maps-and-travel,objects,ticketstub,movie ticket,entry,admissions,events,maps and travel
+tidal-logo	brands	brands,media,music,logos
+tiktok-logo	brands	brands,communications,logos,social media
+tilde	finances	finances,technology-and-development,~,∼,proportional,comparison,mathematics,arithmetic,calculator,technology and development
+timer	system	system,objects,clock,alarm,schedule,events,stopwatch,sports
+tip-jar	commerce	commerce,finances,objects,give,deposit,donation,savings,money
+tipi	nature	nature,objects,maps-and-travel,teepee,lodge,tent,outdoors,camping,tarp,maps and travel
+tire	commerce	commerce,objects,wheel,vehicles,transportation
+toggle-left	system	system,switch,controls,settings,preferences
+toggle-right	system	system,switch,controls,settings,preferences
+toilet	health-and-wellness	health-and-wellness,objects,bathroom,restroom,lavatory,water closet
+toilet-paper	health-and-wellness	health-and-wellness,objects,bathroom,restroom,lavatory,water closet
+toolbox	objects	objects,system,commerce,tools,carpentry,construction
+tooth	health-and-wellness	health-and-wellness,teeth,dentistry,medical,medicine,doctor,cavity
+tornado	weather	weather,meteorology,twister,storm,wind,disaster
+tote	commerce	commerce,objects,suitcases,valises,baggage,tote-bag,portfolios
+tote-simple	commerce	commerce,objects,suitcases,valises,baggage,tote-bag,portfolios
+towel	commerce	commerce,objects,clothing,linen,hotel,beach,pool,swimming,shower,bath
+tractor	commerce	commerce,objects,vehicles,farmer,field,farming,agriculture
+trademark	commerce	commerce,tm,®,™,intellectual property
+trademark-registered	commerce	commerce,®,™,intellectual property
+traffic-cone	maps-and-travel	maps-and-travel,pylon,safety,transit,transportation
+traffic-sign	maps-and-travel	maps-and-travel,road signs,transit,transportation
+traffic-signal	maps-and-travel	maps-and-travel,stop light,safety,transit,transportation
+train	maps-and-travel	maps-and-travel,objects,vehicles,subway,light rail,public transit,transportation,commuter,traveling,places,locations
+train-regional	maps-and-travel	maps-and-travel,objects,vehicles,subway,railroad,public transit,transportation,commuter,freight,shipping,traveling,places,locations
+train-simple	maps-and-travel	maps-and-travel,objects,vehicles,subway,light rail,public transit,transportation,commuter,traveling,places,locations
+tram	maps-and-travel	maps-and-travel,objects,vehicles,subway,railroad,public transit,transportation,commuter,light rail,shipping,traveling,places,locations
+translate	communications	communications,system,translation,languages,internationalization,i18n,speech
+trash	office	office,system,garbage,remove,delete,destroy,recycle,recycling
+trash-simple	office	office,system,garbage,remove,delete,destroy,recycle,recycling
+tray	office	office,communications,system,inbox,mailbox,bin
+tray-arrow-down	office	office,system,inbox,saved,saving,archived,archiving,archival,downloaded,downloading,archive-tray
+tray-arrow-up	office	office,system,outbox,archival,unarchive,uploaded,uploading
+treasure-chest	games	games,objects,loot,lootbox,inventory,rewards,gaming,pirate
+tree	nature	nature,plants,branches,leaves,green,environmental
+tree-evergreen	nature	nature,plants,branches,leaves,pine,conifer,green,environmental
+tree-palm	nature	nature,tropical,beach,plants,branches,leaves,green,environmental
+tree-structure	technology-and-development	technology-and-development,office,data structures,family tree,genealogy,hierarchy,taxonomy,charts,flowchart
+tree-view	system	system,hierarchy
+trend-down	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis,decrease,arrows
+trend-up	finances	finances,office,graphs,graphing,charts,statistics,analyze,analysis,increase,arrows
+triangle	design	design,3,shapes,polygons
+triangle-dashed	design	design,3,shapes,polygons,missing
+trolley	office	office,objects,airport,briefcase,valise,baggage
+trolley-suitcase	office	office,objects,airport,briefcase,valise,baggage
+trophy	games	games,objects,ribbons,medals,winning,victory,awards,prize
+truck	commerce	commerce,maps-and-travel,objects,trucks,cars,vehicles,automobile,shipping,delivery,maps and travel
+truck-trailer	commerce	commerce,maps-and-travel,objects,vehicles,automobile,shipping,tractor,semi,maps and travel
+tumblr-logo	brands	brands,communications,social media,logos
+twitch-logo	brands	brands,communications,games,logos,streaming,livestream,gaming,video games,social media
+twitter-logo	brands	brands,communications,logos,social media,tweets,birds
+umbrella	objects	objects,weather,raining,rainy,insurance
+umbrella-simple	objects	objects,weather,raining,rainy,insurance
+union	finances	finances,technology-and-development,∪,union,set,member,mathematics,arithmetic,calculator,technology and development
+unite	design	design,editor,round,join,union,merge,combine,intersecting,intersection
+unite-square	design	design,editor,join,union,merge,combine,intersecting,intersection
+upload	system	system,saved,saving,archived,archiving,archival,uploaded,uploading,hard drive,disk
+upload-simple	system	system,saved,saving,archived,archiving,archival,uploaded,uploading,hard drive,disk
+usb	objects	objects,system,serial,port,plug,peripheral,device
+user	people	people,person,users,profile,account,contact,login
+user-check	people	people,person,users,profile,account,contact,login,verified
+user-circle	people	people,person,users,profile,account,contact,login
+user-circle-check	people	people,person,users,profile,account,contact,login,verified
+user-circle-dashed	people	people,person,users,profile,account,contact,login,pending,missing,removed
+user-circle-gear	people	people,person,users,profile,account,contact,settings,preferences
+user-circle-minus	people	people,person,users,profile,account,contact,delete,remove,-
+user-circle-plus	people	people,person,users,profile,account,contact,add,create,+
+user-focus	people	people,identification,biometrics,facial recognition,profile,person,account,autofocus
+user-gear	people	people,person,users,profile,account,contact,settings,preferences
+user-list	people	people,person,users,profiles,accounts,members,address book
+user-minus	people	people,person,users,profile,account,contact,delete,remove,-
+user-plus	people	people,person,users,profile,account,contact,add,create,+
+user-rectangle	people	people,person,users,profile,account,contact,login
+user-sound	people	people,person,users,profile,speech,speaking,voice
+user-square	people	people,person,users,profile,account,contact,login
+user-switch	people	people,person,users,profile,account,login,logout,signin,signout,settings,preferences
+users	people	people,user,group,team,profiles,accounts,contacts
+users-four	people	people,user,group,team,department,community,profiles,accounts,contacts
+users-three	people	people,user,group,team,community,profiles,accounts,contacts
+van	maps-and-travel	maps-and-travel,objects,westfalia,microbus,vanagon,cars,vehicles,automobile,transit,transportation,traveling
+vault	objects	objects,system,finances,safe,bank,security,secured,authentication,authenticated,locked,encrypted,encryption
+vector-three	arrows	arrows,technology-and-development,design,3d,xyz,cartesian,coordinates,plane,volume,dimensions,mathematics,technology and development
+vector-two	arrows	arrows,technology-and-development,design,2d,xy,cartesian,coordinates,plane,dimensions,mathematics,technology and development
+vibrate	system	system,audio,volume,viration,ringer,calls,silent,silenced
+video	people	people,training,course,education,tutorial
+video-camera	media	media,system,objects,videography,films,movies,recording
+video-camera-slash	media	media,system,videography,films,movies,recording,disabled
+video-conference	media	media,system,communications,video call,zoom,skype,discord,facetime,meeting
+vignette	design	design,photography,darkroom,movie,analog
+vinyl-record	media	media,office,recording,audio,album,music,ep,lp
+virtual-reality	games	games,media,virtual reality,vr,headset,metaverse
+virus	health-and-wellness	health-and-wellness,germs,disease,illness
+visor	technology-and-development	technology-and-development,media,objects,goggles,vision
+voicemail	system	system,phonecalls,missed,recording,telephone,landline
+volleyball	games	games,health-and-wellness,objects,sports,health and wellness
+wall	objects	objects,system,firewall,security,secured,blocks,bricks
+wallet	commerce	commerce,finances,objects,money,payment,paying,purchase
+warehouse	commerce	commerce,maps-and-travel,storage,industry,manufacture,buildings,places,locations,maps and travel
+warning	system	system,alert,danger,dangerous,caution,errors
+warning-circle	system	system,alert,danger,dangerous,caution,errors,round
+warning-diamond	system	system,alert,danger,dangerous,caution,errors
+warning-octagon	system	system,alert,danger,dangerous,caution,errors,8,eight
+washing-machine	commerce	commerce,maps-and-travel,objects,clothing,laundry,cleaning,maps and travel
+watch	system	system,objects,times,timer,alarm,schedule,events,clock,wristwatch,wearable
+wave-sawtooth	media	media,synth,synthesizer,sound,audio,music,waveform
+wave-sine	media	media,synth,synthesizer,sound,audio,music,waveform
+wave-square	media	media,synth,synthesizer,sound,audio,music,waveform
+wave-triangle	media	media,synth,synthesizer,sound,audio,music,waveform
+waveform	media	media,audio,sound,spectrum,spectrograph,music
+waveform-slash	media	media,audio,sound,spectrum,spectrograph,music
+waves	nature	nature,weather,ocean,tides,surf
+webcam	objects	objects,system,communications,camera,video conference
+webcam-slash	communications	communications,objects,system,camera,video conference
+webhooks-logo	technology-and-development	technology-and-development,brands,api
+wechat-logo	brands	brands,weixin,logos
+whatsapp-logo	brands	brands,communications,logos,messages,messaging
+wheelchair	health-and-wellness	health-and-wellness,maps-and-travel,people,handicapped,medical,disabled,differently abled,accessible,accessibility,a11y,maps and travel
+wheelchair-motion	health-and-wellness	health-and-wellness,maps-and-travel,people,handicapped,medical,disabled,differently abled,accessible,accessibility,a11y,maps and travel
+wifi-high	system	system,wireless,internet,network,connection,connectivity
+wifi-low	system	system,wireless,internet,network,connection,connectivity
+wifi-medium	system	system,wireless,internet,network,connection,connectivity
+wifi-none	system	system,wireless,internet,network,connection,connectivity
+wifi-slash	system	system,wireless,internet,network,connection,connectivity,disabled,disconnected
+wifi-x	system	system,wireless,internet,network,connection,connectivity,disconnected,errors
+wind	weather	weather,meteorology,windy,stormy,blustery,gusty,air
+windmill	commerce	commerce,turbine,energy,renewable,sustainability,countryside,landscape,green,power,buildings
+windows-logo	brands	brands,technology-and-development,microsoft,computers,technology and development
+wine	commerce	commerce,maps-and-travel,objects,drinks,beverages,vineyard,places,locations,bars,restaurants,food,dining,maps and travel
+wrench	system	system,objects,commerce,settings,setup,preferences,tools,machinery,mechanical,repairs
+x	technology-and-development	technology-and-development,finances,system,×,closed,cancelled,dismissed,times,multiply,mulitplication,product,mathematics,arithmetic,calculator
+x-circle	system	system,closed,cancelled,dismissed,round
+x-logo	brands	brands,communications,twitter,logos,social media,tweets
+x-square	system	system,closed,cancelled,dismissed
+yarn	games	games,commerce,knitting,sewing
+yin-yang	communications	communications,symbol,good,evil,black,white
+youtube-logo	brands	brands,communications,media,logos,google,videos,movies,social media

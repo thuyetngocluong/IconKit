@@ -1,0 +1,474 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D4E5F60718000000C8 /* SolarIconsBold in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000064 /* SolarIconsBold */; };
+		A1B2C3D4E5F60718000000C9 /* SolarIconsBoldDuotone in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000065 /* SolarIconsBoldDuotone */; };
+		A1B2C3D4E5F60718000000CA /* SolarIconsBroken in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000066 /* SolarIconsBroken */; };
+		A1B2C3D4E5F60718000000CB /* SolarIconsLineDuotone in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000067 /* SolarIconsLineDuotone */; };
+		A1B2C3D4E5F60718000000CC /* SolarIconsLinear in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000068 /* SolarIconsLinear */; };
+		A1B2C3D4E5F60718000000CD /* SolarIconsOutline in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000069 /* SolarIconsOutline */; };
+		A1B2C3D4E5F60718000000CE /* LucideIcons in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000006A /* LucideIcons */; };
+		A1B2C3D4E5F60718000000CF /* HeroiconsOutline in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000006B /* HeroiconsOutline */; };
+		A1B2C3D4E5F60718000000D0 /* HeroiconsSolid in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000006C /* HeroiconsSolid */; };
+		A1B2C3D4E5F60718000000D1 /* HeroiconsMini in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000006D /* HeroiconsMini */; };
+		A1B2C3D4E5F60718000000D2 /* HeroiconsMicro in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000006E /* HeroiconsMicro */; };
+		A1B2C3D4E5F60718000000D3 /* PhosphorIconsThin in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000006F /* PhosphorIconsThin */; };
+		A1B2C3D4E5F60718000000D4 /* PhosphorIconsLight in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000070 /* PhosphorIconsLight */; };
+		A1B2C3D4E5F60718000000D5 /* PhosphorIconsRegular in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000071 /* PhosphorIconsRegular */; };
+		A1B2C3D4E5F60718000000D6 /* PhosphorIconsBold in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000072 /* PhosphorIconsBold */; };
+		A1B2C3D4E5F60718000000D7 /* PhosphorIconsFill in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000073 /* PhosphorIconsFill */; };
+		A1B2C3D4E5F60718000000D8 /* PhosphorIconsDuotone in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000074 /* PhosphorIconsDuotone */; };
+		A1B2C3D4E5F60718000000D9 /* TablerIconsOutline in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000075 /* TablerIconsOutline */; };
+		A1B2C3D4E5F60718000000DA /* TablerIconsFilled in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000076 /* TablerIconsFilled */; };
+		A1B2C3D4E5F60718000000DB /* BootstrapIcons in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000077 /* BootstrapIcons */; };
+		A1B2C3D4E5F60718000000DC /* MaterialSymbolsOutlined in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000078 /* MaterialSymbolsOutlined */; };
+		A1B2C3D4E5F60718000000DD /* MaterialSymbolsOutlinedFill in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F6071800000079 /* MaterialSymbolsOutlinedFill */; };
+		A1B2C3D4E5F60718000000DE /* MaterialSymbolsRounded in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000007A /* MaterialSymbolsRounded */; };
+		A1B2C3D4E5F60718000000DF /* MaterialSymbolsRoundedFill in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000007B /* MaterialSymbolsRoundedFill */; };
+		A1B2C3D4E5F60718000000E0 /* MaterialSymbolsSharp in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000007C /* MaterialSymbolsSharp */; };
+		A1B2C3D4E5F60718000000E1 /* MaterialSymbolsSharpFill in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F607180000007D /* MaterialSymbolsSharpFill */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1B2C3D4E5F607180000000A /* IconGallery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IconGallery.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A1B2C3D4E5F607180000000B /* IconGallery */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = IconGallery; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D4E5F607180000000C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718000000C8 /* SolarIconsBold in Frameworks */,
+				A1B2C3D4E5F60718000000C9 /* SolarIconsBoldDuotone in Frameworks */,
+				A1B2C3D4E5F60718000000CA /* SolarIconsBroken in Frameworks */,
+				A1B2C3D4E5F60718000000CB /* SolarIconsLineDuotone in Frameworks */,
+				A1B2C3D4E5F60718000000CC /* SolarIconsLinear in Frameworks */,
+				A1B2C3D4E5F60718000000CD /* SolarIconsOutline in Frameworks */,
+				A1B2C3D4E5F60718000000CE /* LucideIcons in Frameworks */,
+				A1B2C3D4E5F60718000000CF /* HeroiconsOutline in Frameworks */,
+				A1B2C3D4E5F60718000000D0 /* HeroiconsSolid in Frameworks */,
+				A1B2C3D4E5F60718000000D1 /* HeroiconsMini in Frameworks */,
+				A1B2C3D4E5F60718000000D2 /* HeroiconsMicro in Frameworks */,
+				A1B2C3D4E5F60718000000D3 /* PhosphorIconsThin in Frameworks */,
+				A1B2C3D4E5F60718000000D4 /* PhosphorIconsLight in Frameworks */,
+				A1B2C3D4E5F60718000000D5 /* PhosphorIconsRegular in Frameworks */,
+				A1B2C3D4E5F60718000000D6 /* PhosphorIconsBold in Frameworks */,
+				A1B2C3D4E5F60718000000D7 /* PhosphorIconsFill in Frameworks */,
+				A1B2C3D4E5F60718000000D8 /* PhosphorIconsDuotone in Frameworks */,
+				A1B2C3D4E5F60718000000D9 /* TablerIconsOutline in Frameworks */,
+				A1B2C3D4E5F60718000000DA /* TablerIconsFilled in Frameworks */,
+				A1B2C3D4E5F60718000000DB /* BootstrapIcons in Frameworks */,
+				A1B2C3D4E5F60718000000DC /* MaterialSymbolsOutlined in Frameworks */,
+				A1B2C3D4E5F60718000000DD /* MaterialSymbolsOutlinedFill in Frameworks */,
+				A1B2C3D4E5F60718000000DE /* MaterialSymbolsRounded in Frameworks */,
+				A1B2C3D4E5F60718000000DF /* MaterialSymbolsRoundedFill in Frameworks */,
+				A1B2C3D4E5F60718000000E0 /* MaterialSymbolsSharp in Frameworks */,
+				A1B2C3D4E5F60718000000E1 /* MaterialSymbolsSharpFill in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D4E5F607180000000D = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F607180000000B /* IconGallery */,
+				A1B2C3D4E5F607180000000E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F607180000000E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F607180000000A /* IconGallery.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3D4E5F607180000000F /* IconGallery */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F607180000001E /* Build configuration list for PBXNativeTarget "IconGallery" */;
+			buildPhases = (
+				A1B2C3D4E5F6071800000010 /* Sources */,
+				A1B2C3D4E5F607180000000C /* Frameworks */,
+				A1B2C3D4E5F6071800000011 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A1B2C3D4E5F607180000000B /* IconGallery */,
+			);
+			name = IconGallery;
+			packageProductDependencies = (
+				A1B2C3D4E5F6071800000064 /* SolarIconsBold */,
+				A1B2C3D4E5F6071800000065 /* SolarIconsBoldDuotone */,
+				A1B2C3D4E5F6071800000066 /* SolarIconsBroken */,
+				A1B2C3D4E5F6071800000067 /* SolarIconsLineDuotone */,
+				A1B2C3D4E5F6071800000068 /* SolarIconsLinear */,
+				A1B2C3D4E5F6071800000069 /* SolarIconsOutline */,
+				A1B2C3D4E5F607180000006A /* LucideIcons */,
+				A1B2C3D4E5F607180000006B /* HeroiconsOutline */,
+				A1B2C3D4E5F607180000006C /* HeroiconsSolid */,
+				A1B2C3D4E5F607180000006D /* HeroiconsMini */,
+				A1B2C3D4E5F607180000006E /* HeroiconsMicro */,
+				A1B2C3D4E5F607180000006F /* PhosphorIconsThin */,
+				A1B2C3D4E5F6071800000070 /* PhosphorIconsLight */,
+				A1B2C3D4E5F6071800000071 /* PhosphorIconsRegular */,
+				A1B2C3D4E5F6071800000072 /* PhosphorIconsBold */,
+				A1B2C3D4E5F6071800000073 /* PhosphorIconsFill */,
+				A1B2C3D4E5F6071800000074 /* PhosphorIconsDuotone */,
+				A1B2C3D4E5F6071800000075 /* TablerIconsOutline */,
+				A1B2C3D4E5F6071800000076 /* TablerIconsFilled */,
+				A1B2C3D4E5F6071800000077 /* BootstrapIcons */,
+				A1B2C3D4E5F6071800000078 /* MaterialSymbolsOutlined */,
+				A1B2C3D4E5F6071800000079 /* MaterialSymbolsOutlinedFill */,
+				A1B2C3D4E5F607180000007A /* MaterialSymbolsRounded */,
+				A1B2C3D4E5F607180000007B /* MaterialSymbolsRoundedFill */,
+				A1B2C3D4E5F607180000007C /* MaterialSymbolsSharp */,
+				A1B2C3D4E5F607180000007D /* MaterialSymbolsSharpFill */,
+			);
+			productName = IconGallery;
+			productReference = A1B2C3D4E5F607180000000A /* IconGallery.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3D4E5F6071800000012 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A1B2C3D4E5F607180000000F = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3D4E5F607180000001F /* Build configuration list for PBXProject "IconGallery" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1B2C3D4E5F607180000000D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */,
+			);
+			productRefGroup = A1B2C3D4E5F607180000000E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D4E5F607180000000F /* IconGallery */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D4E5F6071800000011 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D4E5F6071800000010 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1B2C3D4E5F6071800000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Icon Gallery";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.iconkit.IconGallery;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6071800000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = NO;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Icon Gallery";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations[sdk=iphone*]" = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.iconkit.IconGallery;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A1B2C3D4E5F6071800000028 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F6071800000029 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B2C3D4E5F607180000001E /* Build configuration list for PBXNativeTarget "IconGallery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F6071800000020 /* Debug */,
+				A1B2C3D4E5F6071800000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F607180000001F /* Build configuration list for PBXProject "IconGallery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F6071800000028 /* Debug */,
+				A1B2C3D4E5F6071800000029 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1B2C3D4E5F6071800000064 /* SolarIconsBold */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = SolarIconsBold;
+		};
+		A1B2C3D4E5F6071800000065 /* SolarIconsBoldDuotone */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = SolarIconsBoldDuotone;
+		};
+		A1B2C3D4E5F6071800000066 /* SolarIconsBroken */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = SolarIconsBroken;
+		};
+		A1B2C3D4E5F6071800000067 /* SolarIconsLineDuotone */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = SolarIconsLineDuotone;
+		};
+		A1B2C3D4E5F6071800000068 /* SolarIconsLinear */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = SolarIconsLinear;
+		};
+		A1B2C3D4E5F6071800000069 /* SolarIconsOutline */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = SolarIconsOutline;
+		};
+		A1B2C3D4E5F607180000006A /* LucideIcons */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = LucideIcons;
+		};
+		A1B2C3D4E5F607180000006B /* HeroiconsOutline */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = HeroiconsOutline;
+		};
+		A1B2C3D4E5F607180000006C /* HeroiconsSolid */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = HeroiconsSolid;
+		};
+		A1B2C3D4E5F607180000006D /* HeroiconsMini */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = HeroiconsMini;
+		};
+		A1B2C3D4E5F607180000006E /* HeroiconsMicro */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = HeroiconsMicro;
+		};
+		A1B2C3D4E5F607180000006F /* PhosphorIconsThin */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = PhosphorIconsThin;
+		};
+		A1B2C3D4E5F6071800000070 /* PhosphorIconsLight */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = PhosphorIconsLight;
+		};
+		A1B2C3D4E5F6071800000071 /* PhosphorIconsRegular */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = PhosphorIconsRegular;
+		};
+		A1B2C3D4E5F6071800000072 /* PhosphorIconsBold */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = PhosphorIconsBold;
+		};
+		A1B2C3D4E5F6071800000073 /* PhosphorIconsFill */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = PhosphorIconsFill;
+		};
+		A1B2C3D4E5F6071800000074 /* PhosphorIconsDuotone */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = PhosphorIconsDuotone;
+		};
+		A1B2C3D4E5F6071800000075 /* TablerIconsOutline */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = TablerIconsOutline;
+		};
+		A1B2C3D4E5F6071800000076 /* TablerIconsFilled */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = TablerIconsFilled;
+		};
+		A1B2C3D4E5F6071800000077 /* BootstrapIcons */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = BootstrapIcons;
+		};
+		A1B2C3D4E5F6071800000078 /* MaterialSymbolsOutlined */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = MaterialSymbolsOutlined;
+		};
+		A1B2C3D4E5F6071800000079 /* MaterialSymbolsOutlinedFill */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = MaterialSymbolsOutlinedFill;
+		};
+		A1B2C3D4E5F607180000007A /* MaterialSymbolsRounded */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = MaterialSymbolsRounded;
+		};
+		A1B2C3D4E5F607180000007B /* MaterialSymbolsRoundedFill */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = MaterialSymbolsRoundedFill;
+		};
+		A1B2C3D4E5F607180000007C /* MaterialSymbolsSharp */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = MaterialSymbolsSharp;
+		};
+		A1B2C3D4E5F607180000007D /* MaterialSymbolsSharpFill */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F6071800000032 /* XCLocalSwiftPackageReference "../.." */;
+			productName = MaterialSymbolsSharpFill;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A1B2C3D4E5F6071800000012 /* Project object */;
+}

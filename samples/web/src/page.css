@@ -1,0 +1,120 @@
+/* Shared by the framework-free pages (vanilla.html, sprite.html). */
+:root {
+  --bg: #f8fafc;
+  --panel: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --accent: #e11d48;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --panel: #111a2e;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --line: #22304a;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+.topbar {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.topbar h1 {
+  margin: 0;
+  font-size: 18px;
+}
+.topbar nav {
+  margin-left: auto;
+  display: flex;
+  gap: 16px;
+}
+a {
+  color: var(--accent);
+}
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+.lede,
+.hint {
+  color: var(--muted);
+}
+h2 {
+  margin: 24px 0 8px;
+  font-size: 15px;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  margin: 12px 0;
+}
+.controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 12px;
+  min-width: 96px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+}
+figcaption {
+  color: var(--muted);
+  font-size: 11px;
+}
+pre {
+  padding: 12px;
+  overflow: auto;
+  border-radius: 8px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  font: 12px/1.5 ui-monospace, 'SF Mono', Menlo, monospace;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+h3 {
+  margin: 16px 0 6px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+h2 .hint {
+  font-weight: 400;
+  margin-left: 8px;
+}
+
+/* A label that is hidden (the sprite page hides what a single-style pack does not have) must not be re-shown by `display`. */
+[hidden] {
+  display: none !important;
+}

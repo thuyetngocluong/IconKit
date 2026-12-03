@@ -1,0 +1,33 @@
+[versions]
+agp = "9.5.3"
+kotlin = "2.4.21"
+composeBom = "2026.09.00"
+# Oldest Kotlin the Kotlin modules (compose, compose-core) are compiled for: language/api version and the kotlin-stdlib
+# they require. Newer compilers read the metadata; the drawable modules contain no Kotlin and depend on no stdlib.
+kotlinLibMin = "2.2.0"
+# Oldest Compose the generated code is compiled against; the library modules require exactly this as a minimum
+# (no BOM is published). Compose is source/binary compatible upwards, so a newer one in the app simply wins.
+composeLibMin = "1.7.0"
+activityCompose = "1.13.0"
+appcompat = "1.8.0"
+material = "1.14.0"
+coreKtx = "1.19.1"
+
+[libraries]
+agp = { module = "com.android.tools.build:gradle", version.ref = "agp" }
+kgp = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "composeBom" }
+compose-ui-graphics = { module = "androidx.compose.ui:ui-graphics" }
+compose-lib-ui = { module = "androidx.compose.ui:ui", version.ref = "composeLibMin" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+compose-foundation = { module = "androidx.compose.foundation:foundation" }
+compose-material3 = { module = "androidx.compose.material3:material3" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+androidx-core-ktx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

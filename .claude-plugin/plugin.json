@@ -1,0 +1,12 @@
+{
+  "name": "iconkit",
+  "version": "0.1.0",
+  "description": "Find and add UI icons to iOS/macOS, Android and web projects from seven open-source icon sets (Solar, Lucide, Heroicons, Phosphor, Tabler, Bootstrap Icons, Material Symbols). Searches by meaning in English or Vietnamese and verifies names offline, so no icon name is invented.",
+  "author": {
+    "name": "Zoro4rk"
+  },
+  "homepage": "https://github.com/thuyetngocluong/IconKit",
+  "repository": "https://github.com/thuyetngocluong/IconKit",
+  "license": "MIT",
+  "keywords": ["icons", "swiftui", "jetpack-compose", "react", "svg", "icon-search"]
+}

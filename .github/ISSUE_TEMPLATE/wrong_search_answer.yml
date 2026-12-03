@@ -1,0 +1,43 @@
+name: Wrong search answer
+description: The skill's search returned the wrong icon, or no icon, for a request.
+labels: [search]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Run the search from the skill folder, for example:
+        `node skills/icon-kit/scripts/icons.mjs search "your query" --pack lucide --json`
+  - type: input
+    id: query
+    attributes:
+      label: Query, exactly as typed
+      description: English or Vietnamese, with the same accents you used.
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Pack (`--pack`) and style (`--style`), or "all packs"
+      placeholder: "lucide, or: all packs"
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output of the command with --json
+      render: json
+    validations:
+      required: true
+  - type: input
+    id: expected
+    attributes:
+      label: Icon you expected (name and pack)
+      placeholder: "shopping-cart (lucide)"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version line
+      description: The first line of `node skills/icon-kit/scripts/icons.mjs --help`.
+      placeholder: "icon-kit icon finder (v0.1.0)"

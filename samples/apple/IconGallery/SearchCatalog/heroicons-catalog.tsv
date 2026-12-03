@@ -1,0 +1,316 @@
+academic-cap	people	people,education,graduation,school,student,learning,degree
+adjustments-horizontal	actions	actions,filter,sliders,settings,preferences,options,equalizer,tune,customize
+adjustments-vertical	actions	actions,filter,sliders,equalizer,mixer,preferences,settings,audio levels,adjustments
+archive-box	files	files,storage,archived,store away,package,stash,compressed,parcel,archive
+archive-box-arrow-down	files	files,move to archive,archiving,store away,put away,file away,save to archive
+archive-box-x-mark	files	files,delete archived,remove from archive,discard,purge,clear storage,delete permanently
+arrow-down	arrows	arrows,downward,south,descend,scroll down,move down,lower,arrow-sm-down,arrow-small-down
+arrow-down-circle	arrows	arrows,downward,south,scroll down,download,down button,descend,arrow-circle-down
+arrow-down-left	arrows	arrows,diagonal,southwest,bottom left,incoming,received
+arrow-down-on-square	actions	actions,save,save to device,import,store file,disk
+arrow-down-on-square-stack	actions	actions,save all,save as,save multiple,import files,backup,save-as
+arrow-down-right	arrows	arrows,diagonal,southeast,bottom right,slanting down,resize corner
+arrow-down-tray	actions	actions,download,save file,import,download file,save offline,install
+arrow-left	arrows	arrows,back,previous,west,go back,navigate back,arrow-sm-left,arrow-small-left
+arrow-left-circle	arrows	arrows,back,previous,go back,west,back button,arrow-circle-left
+arrow-left-end-on-rectangle	security	security,sign in,log in,enter,authenticate,access,arrow-left-on-rectangle,login
+arrow-left-start-on-rectangle	security	security,sign out,log out,exit,leave session,end session,disconnect
+arrow-long-down	arrows	arrows,downward,south,descend,scroll down,move down,arrow-narrow-down
+arrow-long-left	arrows	arrows,back,previous,west,go back,leftward,arrow-narrow-left
+arrow-long-right	arrows	arrows,forward,next,east,continue,proceed,rightward,arrow-narrow-right
+arrow-long-up	arrows	arrows,upward,north,ascend,scroll up,move up,arrow-narrow-up
+arrow-path	actions	actions,refresh,reload,sync,retry,repeat,cycle
+arrow-path-rounded-square	actions	actions,repeat,loop,refresh,sync,reload,synchronize
+arrow-right	arrows	arrows,forward,next,east,proceed,navigate next,continue,arrow-sm-right,arrow-small-right
+arrow-right-circle	arrows	arrows,forward,next,east,proceed,next button,arrow-circle-right
+arrow-right-end-on-rectangle	security	security,sign in,log in,enter,authenticate,access
+arrow-right-start-on-rectangle	security	security,sign out,log out,exit,leave session,end session,disconnect,arrow-right-on-rectangle,logout
+arrow-top-right-on-square	arrows	arrows,external link,new tab,open link,launch,outbound,leave site,external-link
+arrow-trending-down	arrows	arrows,decline,downward trend,drop,loss,falling,statistics,trending-down
+arrow-trending-up	arrows	arrows,growth,upward trend,rise,gain,climbing,statistics,trending-up
+arrow-turn-down-left	arrows	arrows,enter,return key,new line,line break,carriage return,submit
+arrow-turn-down-right	arrows	arrows,nested item,child item,indent,subitem,reply thread,down then right
+arrow-turn-left-down	arrows	arrows,left then down,corner arrow,bent arrow,elbow,change direction
+arrow-turn-left-up	arrows	arrows,left then up,corner arrow,bent arrow,elbow,change direction
+arrow-turn-right-down	arrows	arrows,right then down,corner arrow,bent arrow,elbow,change direction
+arrow-turn-right-up	arrows	arrows,right then up,corner arrow,bent arrow,elbow,change direction
+arrow-turn-up-left	arrows	arrows,up then left,corner arrow,bent arrow,elbow,change direction
+arrow-turn-up-right	arrows	arrows,up then right,corner arrow,bent arrow,elbow,change direction
+arrow-up	arrows	arrows,upward,north,ascend,scroll up,back to top,move up,arrow-sm-up,arrow-small-up
+arrow-up-circle	arrows	arrows,upward,north,scroll up,back to top,upload,up button,arrow-circle-up
+arrow-up-left	arrows	arrows,diagonal,northwest,top left,slanting up,move up left
+arrow-up-on-square	actions	actions,share,export,upload,ios share,share sheet,send to
+arrow-up-on-square-stack	actions	actions,share multiple,export all,bulk share,upload batch,export files,send all
+arrow-up-right	arrows	arrows,diagonal,northeast,top right,outgoing,sent,external
+arrow-up-tray	actions	actions,upload,upload file,send file,export,publish
+arrow-uturn-down	arrows	arrows,u-turn,u-turn down,reverse direction,loop back,hook arrow
+arrow-uturn-left	arrows	arrows,undo,reply,revert,go back,reverse,u-turn left
+arrow-uturn-right	arrows	arrows,redo,forward,forward message,repeat action,u-turn right
+arrow-uturn-up	arrows	arrows,u-turn,u-turn up,reverse direction,loop back,hook arrow
+arrows-pointing-in	arrows	arrows,collapse,shrink,minimize,exit fullscreen,compress
+arrows-pointing-out	arrows	arrows,expand,enlarge,fullscreen,maximize,resize,arrows-expand
+arrows-right-left	arrows	arrows,swap,exchange,transfer,switch sides,left and right,switch-horizontal
+arrows-up-down	arrows	arrows,swap,reorder,sort,rearrange,vertical swap,switch-vertical
+at-symbol	communication	communication,email,mention,handle,username,contact
+backspace	editing	editing,delete character,erase,delete key,clear input,remove text
+backward	media	media,rewind,previous track,skip back,fast rewind,seek back
+banknotes	commerce	commerce,cash,money,payment,bills,finance,salary
+bars-2	navigation	navigation,menu,minimal menu,two lines,drag handle,reorder,menu-alt-4
+bars-3	navigation	navigation,menu,hamburger,navigation drawer,toggle sidebar,options menu
+bars-3-bottom-left	navigation	navigation,align left,text alignment,left aligned,paragraph,menu,menu-alt-2
+bars-3-bottom-right	navigation	navigation,align right,text alignment,right aligned,paragraph,menu,menu-alt-3
+bars-3-center-left	navigation	navigation,menu,hamburger,navigation drawer,sidebar,side menu,menu-alt-1
+bars-4	navigation	navigation,menu,justify,align justify,list view,four lines,view-list
+bars-arrow-down	editing	editing,sort descending,largest first,z to a,high to low,order by,reorder list,sort-descending
+bars-arrow-up	editing	editing,sort ascending,smallest first,a to z,low to high,order by,reorder list,sort-ascending
+battery-0	devices	devices,empty battery,low battery,no charge,dead battery,power level
+battery-100	devices	devices,full battery,fully charged,charged,power level,battery status
+battery-50	devices	devices,half battery,half charged,medium battery,power level,battery status
+beaker	objects	objects,lab,experiment,chemistry,science,research,flask
+bell	communication	communication,notifications,alert,reminder,ring,alarm
+bell-alert	communication	communication,alarm,ringing,new notification,urgent,reminder,important alert
+bell-slash	communication	communication,mute notifications,silence,disable alerts,do not disturb,turn off reminders,quiet mode
+bell-snooze	communication	communication,remind later,postpone,delay reminder,pause alert,snooze alarm
+bold	editing	editing,text formatting,strong text,font weight,emphasis,format bold
+bolt	devices	devices,lightning,flash,energy,power,instant,fast action,lightning-bolt
+bolt-slash	devices	devices,flash off,disable flash,no flash,lightning off,no power
+book-open	files	files,reading,documentation,guide,manual,library
+bookmark	files	files,save,favorite,mark,remember,read later
+bookmark-slash	files	files,unsave,remove bookmark,unmark,remove from saved,remove favorite
+bookmark-square	files	files,saved items,save,favorite,collection,reading list,bookmark-alt
+briefcase	commerce	commerce,work,job,business,portfolio,career,office
+bug-ant	development	development,debug,report bug,issue,insect,glitch,error
+building-library	navigation	navigation,bank,museum,institution,courthouse,landmark,government,library
+building-office	navigation	navigation,company,workplace,headquarters,corporate,workspace,office-building
+building-office-2	navigation	navigation,company,skyscraper,headquarters,city,corporate,enterprise
+building-storefront	commerce	commerce,shop,store,retail,market,marketplace,local business
+cake	commerce	commerce,birthday,celebration,party,dessert,anniversary
+calculator	commerce	commerce,math,calculate,numbers,arithmetic,accounting
+calendar	time	time,date,schedule,event,appointment,agenda,booking
+calendar-date-range	time	time,date range picker,time span,period,duration,start and end,booking dates
+calendar-days	time	time,date,date picker,month view,events,agenda,schedule
+camera	media	media,photo,capture,picture,snapshot,lens
+chart-bar	charts	charts,graph,statistics,analytics,data visualization,metrics,report
+chart-bar-square	charts	charts,graph,statistics,analytics,dashboard,report,metrics,chart-square-bar
+chart-pie	charts	charts,graph,statistics,analytics,proportion,segments
+chat-bubble-bottom-center	communication	communication,message,speech balloon,conversation,comment,messaging,discussion
+chat-bubble-bottom-center-text	communication	communication,message,comment,annotation,note,conversation,text message
+chat-bubble-left	communication	communication,message,speech balloon,conversation,comment,messaging,discussion
+chat-bubble-left-ellipsis	communication	communication,typing,typing indicator,feedback,message,composing reply,comment,chat-alt
+chat-bubble-left-right	communication	communication,conversation,dialogue,discussion,messages,back and forth,exchange,chat-alt-2
+chat-bubble-oval-left	communication	communication,message,conversation,comment,speech balloon,messaging,talk
+chat-bubble-oval-left-ellipsis	communication	communication,typing,message,conversation,writing indicator,messaging,composing reply,chat
+check	actions	actions,done,confirm,success,complete,approve,tick,correct
+check-badge	security	security,verified,approved,certified,trusted,authentic,badge-check
+check-circle	actions	actions,done,success,confirm,complete,approve,validated
+chevron-double-down	arrows	arrows,jump to bottom,scroll to end,expand all,show more,double caret
+chevron-double-left	arrows	arrows,first page,previous page,back to start,skip to beginning,double caret
+chevron-double-right	arrows	arrows,last page,next page,skip to end,jump ahead,double caret
+chevron-double-up	arrows	arrows,jump to top,collapse all,scroll to top,back to top,double caret
+chevron-down	arrows	arrows,dropdown,expand,caret,show more,reveal
+chevron-left	arrows	arrows,back,previous,caret,go back,navigate
+chevron-right	arrows	arrows,forward,next,caret,go forward,navigate
+chevron-up	arrows	arrows,collapse,caret,scroll to top,less,close dropdown
+chevron-up-down	arrows	arrows,select,dropdown,picker,combobox,sort,listbox,selector
+circle-stack	development	development,database,storage,records,dataset,sql,server data
+clipboard	files	files,paste,notes,task list,notepad,form,copy
+clipboard-document	files	files,copy,paste,copy to clipboard,notes,record sheet,clipboard-copy
+clipboard-document-check	files	files,copied,task complete,checklist,todo,approved,assignment,clipboard-check
+clipboard-document-list	files	files,orders,checklist,task list,form,survey,inventory,clipboard-list
+clock	time	time,duration,history,hour,schedule,timer,time tracking
+cloud	files	files,cloudy,remote storage,sky,overcast,online backup,weather
+cloud-arrow-down	files	files,download,cloud download,download from cloud,restore backup,sync,fetch remote file,cloud-download
+cloud-arrow-up	files	files,upload,cloud upload,upload to cloud,backup,sync,remote save,cloud-upload
+code-bracket	development	development,programming,developer,source code,markup,html,embed,code
+code-bracket-square	development	development,programming,snippet,developer,embed code,api,code block
+cog	actions	actions,settings,gear,configuration,preferences,options
+cog-6-tooth	actions	actions,settings,gear,configuration,preferences,options
+cog-8-tooth	actions	actions,settings,gear,configuration,preferences,options
+command-line	development	development,terminal,console,cli,shell,prompt
+computer-desktop	devices	devices,pc,monitor,workstation,screen,display,imac,desktop-computer
+cpu-chip	development	development,processor,hardware,microchip,performance,circuit,chip
+credit-card	commerce	commerce,payment,billing,checkout,purchase,transaction
+cube	objects	objects,3d,3d model,block,product,package,box
+cube-transparent	objects	objects,wireframe,3d model,3d view,ar,augmented reality,hollow
+currency-bangladeshi	commerce	commerce,taka,bdt,money,payment,price,bangladesh
+currency-dollar	commerce	commerce,usd,money,payment,price,cash
+currency-euro	commerce	commerce,eur,money,payment,price,europe,euro sign
+currency-pound	commerce	commerce,gbp,money,payment,price,sterling
+currency-rupee	commerce	commerce,inr,money,payment,price,india,rupee sign
+currency-yen	commerce	commerce,jpy,money,payment,price,yuan
+cursor-arrow-rays	actions	actions,click,select,pointer,mouse cursor,tap,clicked,cursor-click
+cursor-arrow-ripple	actions	actions,click effect,tap,pointer,touch,press,select
+device-phone-mobile	devices	devices,smartphone,cellphone,mobile app,iphone,handheld,device-mobile
+device-tablet	devices	devices,ipad,touchscreen,ereader,portable device,android tablet
+divide	editing	editing,division,math,operator,formula,calculation,divided by
+document	files	files,file,page,paper,text file,report
+document-arrow-down	files	files,download file,download pdf,save file,export,get file,document-download
+document-arrow-up	files	files,upload file,export file,attach,send file,submit file
+document-chart-bar	charts	charts,report,analytics,statistics,summary report,data sheet,document-report
+document-check	files	files,approved,verified,signed,completed form,contract,accepted
+document-currency-bangladeshi	files	files,invoice,billing,bill,payment record,taka,bdt
+document-currency-dollar	files	files,invoice,billing,bill,payment record,usd,receipt
+document-currency-euro	files	files,invoice,billing,bill,payment record,eur
+document-currency-pound	files	files,invoice,billing,bill,payment record,gbp,sterling
+document-currency-rupee	files	files,invoice,billing,bill,payment record,inr
+document-currency-yen	files	files,invoice,billing,bill,payment record,jpy,yuan
+document-duplicate	files	files,copy,copy file,clone,make a copy,paste
+document-magnifying-glass	files	files,search file,find in file,review,inspect,audit,file preview,document-search
+document-minus	files	files,remove file,delete file,remove page,subtract,remove from list,document-remove
+document-plus	files	files,new file,create file,add file,new page,add record,document-add
+document-text	files	files,notes,article,pdf,terms,report,file
+ellipsis-horizontal	actions	actions,more options,overflow menu,more actions,meatballs menu,show more,three dots,dots-horizontal
+ellipsis-horizontal-circle	actions	actions,more options,more button,overflow button,more actions,three dots,show more,dots-circle-horizontal
+ellipsis-vertical	actions	actions,more options,overflow menu,more actions,kebab menu,three dots,show more,dots-vertical
+envelope	communication	communication,email,mail,message,inbox,letter
+envelope-open	communication	communication,read email,opened mail,mark as read,letter,read message,mail-open
+equals	editing	editing,equal sign,math,operator,result,same value
+exclamation-circle	actions	actions,error,alert,warning,important,attention,validation error
+exclamation-triangle	actions	actions,warning,alert,caution,danger,error,exclamation
+eye	actions	actions,view,visible,show,preview,visibility,show password,password toggle
+eye-dropper	editing	editing,color picker,pick color,sample color,extract color,pipette
+eye-slash	actions	actions,hide,invisible,hidden,conceal,hide password,visibility off,private,eye-off
+face-frown	people	people,sad,unhappy,negative feedback,emotion,mood,emoji-sad
+face-smile	people	people,happy,satisfied,positive feedback,emotion,mood,emoji-happy
+film	media	media,movie,video,cinema,reel,filmstrip
+finger-print	security	security,biometric,authentication,touch id,identity scan,unique identity,secure login
+fire	objects	objects,hot,trending,flame,popular,streak
+flag	objects	objects,report,milestone,country,mark important,national flag,report abuse
+folder	files	files,directory,organize,project,collection,storage
+folder-arrow-down	files	files,download directory,save to folder,import files,move to folder,download files,folder-download
+folder-minus	files	files,delete folder,remove directory,remove from folder,exclude files,subtract,folder-remove
+folder-open	files	files,browse files,open directory,view contents,explore files,file manager
+folder-plus	files	files,new folder,create directory,add folder,new directory,add to folder,folder-add
+forward	media	media,fast forward,next track,skip,skip forward,seek forward,fast-forward
+funnel	actions	actions,filter,filtering,narrow results,refine,refine search,search filter
+gif	media	media,animated image,animation,moving picture,looping clip,meme
+gift	commerce	commerce,present,reward,bonus,surprise,package
+gift-top	commerce	commerce,present,reward,bonus,surprise,gift box,gift card
+globe-alt	navigation	navigation,world,internet,website,worldwide,international,web
+globe-americas	navigation	navigation,world,earth,north america,south america,international,world map,globe
+globe-asia-australia	navigation	navigation,world,earth,asia pacific,oceania,international,world map
+globe-europe-africa	navigation	navigation,world,earth,emea,international,world map
+h1	editing	editing,heading,heading 1,title,typography,largest heading
+h2	editing	editing,subheading,heading 2,subtitle,typography,section title
+h3	editing	editing,subheading,heading 3,small heading,typography,section title
+hand-raised	people	people,raise hand,stop,ask to speak,hello,wave,halt,hand
+hand-thumb-down	people	people,dislike,negative,downvote,disapprove,reject,thumb-down
+hand-thumb-up	people	people,like,approve,upvote,positive feedback,agree,thumb-up
+hashtag	communication	communication,tag,number sign,topic,trending,label
+heart	objects	objects,like,favorite,love,wishlist,health
+home	navigation	navigation,house,main page,dashboard,start screen,landing page
+home-modern	navigation	navigation,house,real estate,property,residence,villa,architecture
+identification	people	people,id card,badge,profile,personal info,credentials
+inbox	communication	communication,mail,messages,received items,tray,incoming mail,message list
+inbox-arrow-down	communication	communication,receive,incoming mail,new mail,move to inbox,download messages,collect mail,inbox-in
+inbox-stack	communication	communication,multiple inboxes,all mail,all inboxes,mail folders,message categories
+information-circle	actions	actions,info,details,about,tooltip,more info,learn more
+italic	editing	editing,slanted text,font style,emphasis,text formatting,oblique
+key	security	security,password,unlock,access,license,credentials
+language	communication	communication,translate,locale,international,dictionary,localization
+lifebuoy	communication	communication,help,support,rescue,assistance,safety
+light-bulb	objects	objects,idea,tip,insight,suggestion,innovation
+link	actions	actions,hyperlink,url,connect,chain,copy link,permalink
+link-slash	actions	actions,unlink,disconnect,remove link,broken link,detach
+list-bullet	editing	editing,unordered list,bulleted list,items,list view,checklist
+lock-closed	security	security,locked,secure,private,password protected,restricted
+lock-open	security	security,unlocked,unlock,unsecured,public access,unrestricted
+magnifying-glass	actions	actions,search,find,lookup,explore,inspect
+magnifying-glass-circle	actions	actions,search button,find,lookup,search bar,explore,search-circle
+magnifying-glass-minus	actions	actions,zoom out,reduce view,shrink,decrease zoom,smaller,zoom-out
+magnifying-glass-plus	actions	actions,zoom in,enlarge,magnify,increase zoom,bigger,zoom-in
+map	navigation	navigation,directions,atlas,geography,travel,route
+map-pin	navigation	navigation,location marker,place marker,address,destination,geotag,point of interest,location-marker
+megaphone	communication	communication,announcement,broadcast,promote,marketing,news,campaign,speakerphone
+microphone	media	media,audio,record,voice,speak,podcast
+minus	actions	actions,subtract,remove,collapse,decrease,negative,minus-sm,minus-small
+minus-circle	actions	actions,remove item,subtract,decrease,remove,reduce quantity
+moon	objects	objects,night,dark mode,sleep,nighttime,lunar
+musical-note	media	media,music,audio,song,sound,tone,music-note
+newspaper	files	files,news,article,press,publication,feed,blog
+no-symbol	actions	actions,forbidden,not allowed,blocked,prohibited,restricted,ban
+numbered-list	editing	editing,ordered list,steps,ranking,sequence,step by step
+paint-brush	editing	editing,draw,design,art,painting,theme,customize theme
+paper-airplane	communication	communication,send,submit,send message,message sent,dispatch,share
+paper-clip	files	files,attachment,attach file,attach,attached,add attachment
+pause	media	media,hold,suspend,stop playback,media control,break
+pause-circle	media	media,hold,suspend,pause button,media control,stop playback
+pencil	editing	editing,edit,write,draw,modify,compose
+pencil-square	editing	editing,edit,compose,write,new post,quick note,signature,pencil-alt
+percent-badge	commerce	commerce,discount,sale,deal,promotion,coupon
+phone	communication	communication,call,telephone,contact,dial,mobile
+phone-arrow-down-left	communication	communication,incoming call,received call,answer call,call in,inbound call,phone-incoming
+phone-arrow-up-right	communication	communication,outgoing call,dial out,place a call,call out,outbound call,phone-outgoing
+phone-x-mark	communication	communication,missed call,declined call,hang up,reject call,end call,phone-missed-call
+photo	media	media,image,picture,gallery,camera roll,wallpaper,album,photograph
+play	media	media,start,resume,video,audio,play button,media control
+play-circle	media	media,start,play button,video,begin playback,episode
+play-pause	media	media,toggle playback,play or pause,media control,playback,music player
+plus	actions	actions,add,create,new,increase,insert,plus-sm,plus-small
+plus-circle	actions	actions,add,create new item,add button,new entry,insert,top up
+power	devices	devices,on off,shutdown,turn off,standby,switch
+presentation-chart-bar	charts	charts,slideshow,business report,pitch deck,slides,meeting,bar graph
+presentation-chart-line	charts	charts,slideshow,trend report,pitch deck,slides,line graph,growth report
+printer	files	files,print,hard copy,printing,print job,print receipt
+puzzle-piece	development	development,plugin,extension,module,integration,add-on,addon,puzzle
+qr-code	devices	devices,scan,scanner,barcode,scan code,2d code,qrcode
+question-mark-circle	actions	actions,help,faq,support,unknown,tooltip
+queue-list	editing	editing,playlist,up next,lineup,pending tasks,list view,stacked list
+radio	media	media,radio set,fm,am,tuner,audio receiver,stereo,podcast
+receipt-percent	commerce	commerce,discount,invoice,bill,sale slip,proof of purchase,reduced price,tax,vat,receipt-tax
+receipt-refund	commerce	commerce,return,reimbursement,money back,return order,cancelled order,invoice
+rectangle-group	navigation	navigation,dashboard,layout,panels,widgets,template,bento grid
+rectangle-stack	navigation	navigation,cards,collection,card deck,layers,stacked cards,library
+rocket-launch	objects	objects,startup,boost,speed,deploy,growth,liftoff
+rss	communication	communication,feed,subscribe,syndication,news feed,blog,updates
+scale	commerce	commerce,balance,compare,legal,justice,weigh,fairness
+scissors	editing	editing,cut,trim,snip,crop,cut out
+server	devices	devices,backend,hosting,infrastructure,hardware,storage,web server
+server-stack	devices	devices,servers,cluster,hosting,data center,infrastructure,rack
+share	actions	actions,send,share link,social,export,distribute,network
+shield-check	security	security,protected,secure,safe,trusted,insurance
+shield-exclamation	security	security,security warning,alert,risk,vulnerability,threat detected,security issue
+shopping-bag	commerce	commerce,purchase,shop,retail,checkout,tote,products
+shopping-cart	commerce	commerce,purchase,basket,checkout,buy,add to cart,ecommerce
+signal	devices	devices,broadcast,live,online status,transmitting,radio waves,on air,status-online
+signal-slash	devices	devices,no connection,offline,no signal,network lost,no reception,out of range,status-offline
+slash	actions	actions,divider,separator,forward slash,path separator,punctuation
+sparkles	objects	objects,new,magic,ai,highlight,special,shine
+speaker-wave	media	media,sound on,volume,audio,loudspeaker,unmute,sound,volume-up
+speaker-x-mark	media	media,mute,sound off,silent,no audio,quiet,disable sound,volume-off
+square-2-stack	files	files,copy,duplicate,clone,overlap,multiple windows
+square-3-stack-3d	files	files,layers,layer panel,isometric,depth,map layers,overlay
+squares-2x2	navigation	navigation,grid,grid view,apps,app launcher,dashboard,widgets,view-grid
+squares-plus	navigation	navigation,add widget,add app,add tile,new widget,customize dashboard,view-grid-add
+star	objects	objects,favorite,rating,featured,rate,review,best
+stop	media	media,end,halt,stop recording,media control,finish
+stop-circle	media	media,end,halt,stop button,stop recording,finish
+strikethrough	editing	editing,cross out,line through,strike,text formatting,deleted text,done item
+sun	objects	objects,light mode,daytime,bright,brightness,sunny
+swatch	editing	editing,color palette,theme colors,colors,color picker,appearance,theme,color-swatch
+table-cells	charts	charts,spreadsheet,grid,rows and columns,worksheet,excel,data table,table
+tag	commerce	commerce,label,price,category,discount,product,sale
+ticket	commerce	commerce,voucher,coupon,pass,admission,event entry
+trash	actions	actions,delete,remove,discard,bin,garbage
+trophy	objects	objects,award,achievement,winner,prize,champion
+truck	commerce	commerce,delivery,shipping,logistics,transport,freight
+tv	media	media,television,screen,broadcast,monitor,entertainment
+underline	editing	editing,text formatting,emphasis,font style,underscore,format text
+user	people	people,profile,account,person,contact,member,avatar
+user-circle	people	people,profile,account,avatar,person,my account,profile picture
+user-group	people	people,team,community,members,friends,group chat
+user-minus	people	people,remove person,unfollow,remove member,remove contact,remove friend,kick,user-remove
+user-plus	people	people,add person,invite,follow,add member,add friend,sign up,user-add
+users	people	people,team,group,community,members
+variable	development	development,function,formula,parameter,math expression,code
+video-camera	media	media,camcorder,webcam,video call,record video,filming,movie
+video-camera-slash	media	media,camera off,mute webcam,turn off video,video off,disable camera
+view-columns	navigation	navigation,split screen,kanban,three columns,panel layout,side panels,board,view-boards
+viewfinder-circle	media	media,focus,scan,target,aim,camera focus,scanner
+wallet	commerce	commerce,payment method,money,finance,purse,cards,balance
+wifi	devices	devices,wireless,internet,network,connection,hotspot,wlan
+window	devices	devices,browser,web page,application,desktop app,screen,browser window
+wrench	actions	actions,tools,repair,fix,maintenance,build
+wrench-screwdriver	actions	actions,tools,repair,settings,maintenance,toolbox,service
+x-circle	actions	actions,close,cancel,remove,dismiss,error,failed
+x-mark	actions	actions,close,cancel,dismiss,exit,remove,x

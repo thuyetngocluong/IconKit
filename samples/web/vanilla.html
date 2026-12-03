@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:," />
+    <title>Solar, Lucide, Heroicons and Phosphor - no framework</title>
+    <link rel="stylesheet" href="/src/page.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>No framework</h1>
+      <nav><a href="./">Gallery</a> <a href="./sprite.html">Sprite</a></nav>
+    </header>
+    <main class="page">
+      <p class="lede">
+        Icons are plain data. <code>toElement()</code> builds an <code>&lt;svg&gt;</code> with
+        <code>createElementNS</code>; <code>toSvg()</code> returns a string for SSR and templates. No
+        <code>innerHTML</code> is involved.
+      </p>
+      <section class="controls" aria-label="Controls">
+        <label>Color <input id="color" type="color" value="#e11d48" /></label>
+        <label>Size <input id="size" type="range" min="16" max="96" value="48" /> <output id="size-out">48</output></label>
+      </section>
+      <section id="solar">
+        <h2>Solar <span class="hint">six styles, <code>@iconkit/icons-solar</code></span></h2>
+        <section class="controls" aria-label="Solar controls">
+          <label>Stroke <input id="stroke" type="range" min="0.5" max="3" step="0.25" value="1.5" /> <output id="stroke-out">1.5</output></label>
+          <label>Secondary color <input id="secondary" type="color" value="#38bdf8" /></label>
+        </section>
+        <h3>toElement</h3>
+        <div id="elements" class="row"></div>
+        <h3>toSvg</h3>
+        <p class="hint">The string for <code>heart</code> in <code>line-duotone</code>, with the options above:</p>
+        <pre id="markup"></pre>
+      </section>
+      <section id="lucide">
+        <h2>Lucide <span class="hint">one style, <code>@iconkit/icons-lucide</code></span></h2>
+        <section class="controls" aria-label="Lucide controls">
+          <label>Stroke <input id="stroke-lucide" type="range" min="0.5" max="3" step="0.25" value="2" /> <output id="stroke-lucide-out">2</output></label>
+        </section>
+        <h3>toElement</h3>
+        <div id="elements-lucide" class="row"></div>
+        <h3>toSvg</h3>
+        <p class="hint">The string for <code>heart</code>, with the options above:</p>
+        <pre id="markup-lucide"></pre>
+      </section>
+      <section id="heroicons">
+        <h2>Heroicons <span class="hint">four styles on three grids, <code>@iconkit/icons-heroicons</code></span></h2>
+        <section class="controls" aria-label="Heroicons controls">
+          <label><input id="design-heroicons" type="checkbox" checked /> Design size (outline 24, solid 24, mini 20, micro 16)</label>
+          <label>Stroke (outline only) <input id="stroke-heroicons" type="range" min="0.5" max="3" step="0.25" value="1.5" /> <output id="stroke-heroicons-out">1.5</output></label>
+        </section>
+        <h3>toElement</h3>
+        <p class="hint">No <code>size</code> is passed while the box is checked: each icon comes out at its style's design size. Uncheck it to use the size above.</p>
+        <div id="elements-heroicons" class="row"></div>
+        <h3>toSvg</h3>
+        <p class="hint">The string for <code>heart</code> in <code>mini</code>, with the options above:</p>
+        <pre id="markup-heroicons"></pre>
+      </section>
+      <section id="phosphor">
+        <h2>Phosphor <span class="hint">six weights drawn on a 256 grid, shown at 24, <code>@iconkit/icons-phosphor</code></span></h2>
+        <section class="controls" aria-label="Phosphor controls">
+          <label><input id="design-phosphor" type="checkbox" checked /> Default size (24)</label>
+          <label>Secondary color (duotone only) <input id="secondary-phosphor" type="color" value="#38bdf8" /></label>
+          <label>Secondary opacity <input id="opacity-phosphor" type="range" min="0" max="1" step="0.05" value="0.2" /> <output id="opacity-phosphor-out">0.2</output></label>
+        </section>
+        <h3>toElement</h3>
+        <p class="hint">No <code>size</code> is passed while the box is checked: each icon comes out at 24 although it is drawn on a 256 grid. There is no stroke width in this pack; the secondary controls reach the duotone icons only.</p>
+        <div id="elements-phosphor" class="row"></div>
+        <h3>toSvg</h3>
+        <p class="hint">The string for <code>heart</code> in <code>duotone</code>, with the options above:</p>
+        <pre id="markup-phosphor"></pre>
+      </section>
+      <section id="tabler">
+        <h2>Tabler <span class="hint">two styles, outline (5,525 icons) and filled (1,056 of them), <code>@iconkit/icons-tabler</code></span></h2>
+        <section class="controls" aria-label="Tabler controls">
+          <label>Stroke (outline only) <input id="stroke-tabler" type="range" min="0.5" max="3" step="0.25" value="2" /> <output id="stroke-tabler-out">2</output></label>
+        </section>
+        <h3>toElement</h3>
+        <p class="hint">The filled style has only the icons that exist in it: <code>@iconkit/icons-tabler/filled/&lt;name&gt;</code> of an icon without a filled form fails when the bundler resolves it. <code>brand-parsinta</code> draws one shape at half opacity.</p>
+        <div id="elements-tabler" class="row"></div>
+        <h3>toSvg</h3>
+        <p class="hint">The string for <code>heart</code> in <code>filled</code>, with the options above:</p>
+        <pre id="markup-tabler"></pre>
+      </section>
+      <section id="bootstrap">
+        <h2>Bootstrap Icons <span class="hint">one style of filled shapes drawn and shown at 16, <code>@iconkit/icons-bootstrap</code></span></h2>
+        <section class="controls" aria-label="Bootstrap controls">
+          <label><input id="design-bootstrap" type="checkbox" checked /> Default size (16)</label>
+        </section>
+        <h3>toElement</h3>
+        <p class="hint">No <code>size</code> is passed while the box is checked: each icon comes out at 16. There is no stroke width and no secondary layer in this pack. <code>heart-fill</code> is the filled twin of <code>heart</code> (selected state); <code>0-circle</code> and <code>123</code> start with a digit, so their named exports are <code>_0CircleIcon</code> and <code>_123Icon</code> while the deep import path keeps the name.</p>
+        <div id="elements-bootstrap" class="row"></div>
+        <h3>toSvg</h3>
+        <p class="hint">The string for <code>heart-fill</code>, with the options above:</p>
+        <pre id="markup-bootstrap"></pre>
+      </section>
+      <section id="material">
+        <h2>Material Symbols <span class="hint">six styles of filled shapes drawn on a 960 grid (viewBox <code>0 -960 960 960</code>) and shown at 24, <code>@iconkit/icons-material</code></span></h2>
+        <section class="controls" aria-label="Material controls">
+          <label><input id="design-material" type="checkbox" checked /> Default size (24)</label>
+        </section>
+        <h3>toElement</h3>
+        <p class="hint">No <code>size</code> is passed while the box is checked: each icon comes out at 24. There is no stroke width and no secondary layer in this pack. <code>favorite</code> in <code>outlined</code> and <code>outlined-fill</code> are the idle and the selected state of one icon; <code>3d-rotation</code> and <code>10k</code> start with a digit (exports <code>_3dRotationSharp</code>, <code>_10kSharpFill</code>).</p>
+        <div id="elements-material" class="row"></div>
+        <h3>toSvg</h3>
+        <p class="hint">The string for <code>favorite</code> in <code>outlined-fill</code>, with the options above:</p>
+        <pre id="markup-material"></pre>
+      </section>
+    </main>
+    <script type="module" src="/src/vanilla.ts"></script>
+  </body>
+</html>

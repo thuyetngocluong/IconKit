@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "npmScope": "@iconkit",
+  "mavenGroup": "dev.iconkit",
+  "swiftPackage": "IconKit",
+  "skillName": "icon-kit",
+  "published": { "swift": true, "npm": false, "maven": false },
+  "project": {
+    "repository": "https://github.com/thuyetngocluong/IconKit",
+    "homepage": "https://github.com/thuyetngocluong/IconKit#readme",
+    "bugs": "https://github.com/thuyetngocluong/IconKit/issues",
+    "author": "Zoro4rk"
+  },
+  "packs": [
+    "solar",
+    "lucide",
+    "heroicons",
+    "phosphor",
+    "tabler",
+    "bootstrap",
+    "material"
+  ],
+  "apple": {
+    "iOS": "15.0",
+    "macOS": "12.0"
+  },
+  "android": {
+    "minSdk": 24
+  }
+}

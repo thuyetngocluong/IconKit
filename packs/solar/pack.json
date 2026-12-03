@@ -1,0 +1,67 @@
+{
+  "id": "solar",
+  "displayName": "Solar",
+  "source": {
+    "type": "npm",
+    "package": "@solar-icons/static",
+    "version": "2.8.0",
+    "tarball": "https://registry.npmjs.org/@solar-icons/static/-/static-2.8.0.tgz",
+    "integrity": "sha512-jb+ZIKPiD0JzEqKYj3y/0E04dLQ6USDEa/g1D2Y7m4rYoR3tRntRf9NHMinIDl188i+dGNK3mIZC8RVZbdajGQ=="
+  },
+  "viewBox": 24,
+  "docExample": "cart-large-2",
+  "defaultStrokeWidth": 1.5,
+  "secondaryOpacity": 0.5,
+  "styles": [
+    {
+      "id": "bold",
+      "kind": "fill",
+      "duotone": false
+    },
+    {
+      "id": "bold-duotone",
+      "kind": "fill",
+      "duotone": true
+    },
+    {
+      "id": "broken",
+      "kind": "stroke",
+      "duotone": false
+    },
+    {
+      "id": "line-duotone",
+      "kind": "stroke",
+      "duotone": true
+    },
+    {
+      "id": "linear",
+      "kind": "stroke",
+      "duotone": false
+    },
+    {
+      "id": "outline",
+      "kind": "fill",
+      "duotone": false
+    }
+  ],
+  "looks": { "filled": { "style": "bold" }, "outline": { "style": "outline" } },
+  "license": {
+    "attribution": "required",
+    "artwork": "CC-BY-4.0",
+    "artworkAuthor": "480 Design",
+    "artworkUrl": "https://www.figma.com/community/file/1166831539721848736",
+    "upstream": "https://github.com/saoudi-h/solar-icons",
+    "textFiles": ["LICENSE", "LICENSE-THIRD-PARTY"],
+    "packagedBy": {
+      "author": "Hakim Saoudi",
+      "url": "https://github.com/saoudi-h/solar-icons",
+      "license": "MIT"
+    },
+    "changes": [
+      "Changes made: the SVG sources were converted mechanically to platform formats.",
+      "Inherited paint attributes were resolved, CSS-variable based duotone layers were",
+      "made static where the platform has no CSS, unused definitions were removed, and",
+      "inside-stroke masks were replaced by equivalent shapes."
+    ]
+  }
+}

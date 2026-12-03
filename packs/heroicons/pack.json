@@ -1,0 +1,63 @@
+{
+  "id": "heroicons",
+  "displayName": "Heroicons",
+  "source": {
+    "type": "npm",
+    "package": "heroicons",
+    "version": "2.2.0",
+    "tarball": "https://registry.npmjs.org/heroicons/-/heroicons-2.2.0.tgz",
+    "integrity": "sha512-yOwvztmNiBWqR946t+JdgZmyzEmnRMC2nxvHFC90bF1SUttwB6yJKYeme1JeEcBfobdOs827nCyiWBS2z/brog=="
+  },
+  "metadataSource": {
+    "repository": "https://github.com/tailwindlabs/heroicons",
+    "ref": "v2.2.0"
+  },
+  "identifiers": {
+    "collection": "Heroicons",
+    "icon": "Heroicon",
+    "label": "heroicon"
+  },
+  "viewBox": 24,
+  "docExample": "arrow-path",
+  "defaultStrokeWidth": 1.5,
+  "styles": [
+    {
+      "id": "outline",
+      "kind": "stroke",
+      "duotone": false
+    },
+    {
+      "id": "solid",
+      "kind": "fill",
+      "duotone": false
+    },
+    {
+      "id": "mini",
+      "kind": "fill",
+      "duotone": false,
+      "viewBox": 20
+    },
+    {
+      "id": "micro",
+      "kind": "fill",
+      "duotone": false,
+      "viewBox": 16
+    }
+  ],
+  "looks": { "filled": { "style": "solid" }, "outline": { "style": "outline" } },
+  "license": {
+    "attribution": "none",
+    "artwork": "MIT",
+    "artworkAuthor": "Tailwind Labs, Inc.",
+    "artworkUrl": "https://heroicons.com",
+    "upstream": "https://github.com/tailwindlabs/heroicons",
+    "textFile": "LICENSE",
+    "changes": [
+      "Changes made: the SVG sources were converted mechanically to platform formats.",
+      "Inherited paint attributes were resolved, and the two attributes upstream puts on the root",
+      "element of every SVG file (aria-hidden, and the data attribute that marks the file as an",
+      "icon slot) were dropped. The eight icons upstream has deprecated were not shipped",
+      "(their names remain searchable)."
+    ]
+  }
+}

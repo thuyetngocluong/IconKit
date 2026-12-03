@@ -1,0 +1,8 @@
+{
+  "_comment": "Forms of a verb that the false-friend list of tools/emit/skill/inflection.json once lowered although the answer was right: the form is the verb of the intent key, and the icon is that key's own pick (moved -> the move arrows, registered -> the sign-up icon, panning -> the hand, mirrored -> the mirror). { form: { pack: [icons that are right, any of them first] } }. Each answers at high with no inflected_read note. The stems move, register, pan and mirror are NOT in the list because their noun sense (a move arrow, a cash register, a pan, a mirror) is not a trap here: the icon of the verb is the same icon. Judged by looking at the answers of the engine before the list existed (round 4) and at the icons.",
+  "moved": { "solar": ["move"], "lucide": ["move"], "phosphor": ["arrows-out-cardinal"], "tabler": ["arrows-move"] },
+  "moving": { "solar": ["move"], "phosphor": ["arrows-out-cardinal"] },
+  "registered": { "solar": ["user-plus"], "heroicons": ["user-plus"] },
+  "panning": { "solar": ["hand"] },
+  "mirrored": { "solar": ["mirror"] }
+}

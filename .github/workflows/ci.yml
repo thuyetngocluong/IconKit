@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  generate-and-test:
+    name: generate-and-test
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      # Reads the pnpm version from "packageManager" in package.json (no `version:` input needed).
+      - uses: pnpm/action-setup@v6
+
+      # Node 22: the version this repository is developed and verified on. Dependencies
+      # need Node >= 20 at most (pnpm-lock.yaml engines), and the skill CLI itself only needs >= 18.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      # The generator downloads each pinned npm tarball once into .cache/packs.
+      # The key changes only when a pack.json (version or integrity) changes.
+      - name: Cache icon-set tarballs
+        uses: actions/cache@v6
+        with:
+          path: .cache
+          key: packs-${{ hashFiles('packs/*/pack.json') }}
+          restore-keys: packs-
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Generate all outputs
+        run: node tools/cli.mjs gen
+
+      # Tracked generated files (apple/Sources, Package.swift, NOTICE, skills/, web package files)
+      # must already match what the generator produces.
+      - name: Committed generated files are up to date
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::gen changed tracked or new files. Run 'node tools/cli.mjs gen' and commit the result."
+            git status --short | head -50
+            exit 1
+          fi
+
+      # A second run must write nothing. The emitters word their counters differently
+      # ("N files written", "(N written, ...)", "dist written N", "NOTICE written"),
+      # so the log is checked for any non-zero count and for the word "written" on a file.
+      - name: Second gen writes 0 files
+        shell: bash
+        run: |
+          LOG="$RUNNER_TEMP/gen-second.log"
+          node tools/cli.mjs gen | tee "$LOG"
+          test -s "$LOG"
+          if grep -En '[1-9][0-9]* files written|\([1-9][0-9]* written|dist written [1-9]|(LICENSE|NOTICE|package\.json|README\.md) written|[1-9][0-9]* removed|removed [1-9]' "$LOG"; then
+            echo "::error::the second gen wrote or removed files; generation is not idempotent"
+            exit 1
+          fi
+          test -z "$(git status --porcelain)"
+
+      - run: node tools/cli.mjs check
+
+      # lint-search is a review aid and never fails by design; it is run so its report is in the log.
+      - run: node tools/cli.mjs lint-search
+
+      # Opt-in consumer builds (ICONKIT_SWIFT, ICONKIT_ANDROID_CONSUMER, ICONKIT_WEB_CONSUMER) stay off here.
+      - run: pnpm test
+
+  swift:
+    name: swift
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      # apple/Sources is committed, so no generation is needed.
+      - run: swift build
+      - run: swift test

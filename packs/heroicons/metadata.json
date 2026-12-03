@@ -1,0 +1,3495 @@
+{
+ "generatedBy": "node tools/packs/refresh-heroicons-metadata.mjs (the \"upstream\" block only; \"authored\" is edited by hand)",
+ "upstream": {
+  "repository": "https://github.com/tailwindlabs/heroicons",
+  "ref": "v2.2.0",
+  "commit": "ca7b62ead85d617ef4deacc56a82a5f3482184ef",
+  "source": "scripts/deprecated.js",
+  "deprecated": [
+   "arrow-left-on-rectangle",
+   "arrow-right-on-rectangle",
+   "arrow-small-down",
+   "arrow-small-left",
+   "arrow-small-right",
+   "arrow-small-up",
+   "minus-small",
+   "plus-small"
+  ],
+  "deprecations": {
+   "source": "GitHub release notes v2.1.0, section \"Deprecations\"",
+   "tag": "v2.1.0",
+   "url": "https://github.com/tailwindlabs/heroicons/releases/tag/v2.1.0",
+   "lines": [
+    "Renamed `arrow-left-on-rectangle` to `arrow-left-end-on-rectangle`",
+    "Renamed `arrow-right-on-rectangle` to `arrow-right-start-on-rectangle`",
+    "All `*-small` icons in the outline and solid sets, use mini set instead",
+    "All `*-small` icons in the mini set, use micro set instead"
+   ],
+   "renamed": {
+    "arrow-left-on-rectangle": "arrow-left-end-on-rectangle",
+    "arrow-right-on-rectangle": "arrow-right-start-on-rectangle"
+   },
+   "smallStyles": {
+    "outline": "mini",
+    "solid": "mini",
+    "mini": "micro"
+   }
+  },
+  "v1Renames": {
+   "source": "GitHub release notes v2.0.0, section \"Upgrading from v1\", table \"Update icon names\"",
+   "tag": "v2.0.0",
+   "url": "https://github.com/tailwindlabs/heroicons/releases/tag/v2.0.0",
+   "columns": "v1.0.6 -> v2.0.10",
+   "rows": {
+    "adjustments": "adjustments-vertical",
+    "annotation": "chat-bubble-bottom-center-text",
+    "archive": "archive-box",
+    "arrow-circle-down": "arrow-down-circle",
+    "arrow-circle-left": "arrow-left-circle",
+    "arrow-circle-right": "arrow-right-circle",
+    "arrow-circle-up": "arrow-up-circle",
+    "arrow-narrow-down": "arrow-long-down",
+    "arrow-narrow-left": "arrow-long-left",
+    "arrow-narrow-right": "arrow-long-right",
+    "arrow-narrow-up": "arrow-long-up",
+    "arrow-sm-left": "arrow-small-left",
+    "arrow-sm-right": "arrow-small-right",
+    "arrow-sm-up": "arrow-small-up",
+    "arrow-sm-down": "arrow-small-down",
+    "arrows-expand": "arrows-pointing-out",
+    "badge-check": "check-badge",
+    "ban": "no-symbol",
+    "bookmark-alt": "bookmark-square",
+    "cash": "banknotes",
+    "chart-square-bar": "chart-bar-square",
+    "chat-alt-2": "chat-bubble-left-right",
+    "chat-alt": "chat-bubble-left-ellipsis",
+    "chat": "chat-bubble-oval-left-ellipsis",
+    "chip": "cpu-chip",
+    "clipboard-check": "clipboard-document-check",
+    "clipboard-copy": "clipboard-document",
+    "clipboard-list": "clipboard-document-list",
+    "cloud-download": "cloud-arrow-down",
+    "cloud-upload": "cloud-arrow-up",
+    "code": "code-bracket",
+    "collection": "rectangle-stack",
+    "color-swatch": "swatch",
+    "cursor-click": "cursor-arrow-rays",
+    "database": "circle-stack",
+    "desktop-computer": "computer-desktop",
+    "device-mobile": "device-phone-mobile",
+    "document-add": "document-plus",
+    "document-download": "document-arrow-down",
+    "document-remove": "document-minus",
+    "document-report": "document-chart-bar",
+    "document-search": "document-magnifying-glass",
+    "dots-circle-horizontal": "ellipsis-horizontal-circle",
+    "dots-horizontal": "ellipsis-horizontal",
+    "dots-vertical": "ellipsis-vertical",
+    "download": "arrow-down-tray",
+    "duplicate": "square-2-stack",
+    "emoji-happy": "face-smile",
+    "emoji-sad": "face-frown",
+    "external-link": "arrow-top-right-on-square",
+    "exclamation": "exclamation-triangle",
+    "eye-off": "eye-slash",
+    "fast-forward": "forward",
+    "filter": "funnel",
+    "folder-add": "folder-plus",
+    "folder-download": "folder-arrow-down",
+    "folder-remove": "folder-minus",
+    "globe": "globe-americas",
+    "hand": "hand-raised",
+    "inbox-in": "inbox-arrow-down",
+    "library": "building-library",
+    "lightning-bolt": "bolt",
+    "location-marker": "map-pin",
+    "login": "arrow-left-on-rectangle",
+    "logout": "arrow-right-on-rectangle",
+    "mail-open": "envelope-open",
+    "mail": "envelope",
+    "menu-alt-1": "bars-3-center-left",
+    "menu-alt-2": "bars-3-bottom-left",
+    "menu-alt-3": "bars-3-bottom-right",
+    "menu-alt-4": "bars-2",
+    "menu": "bars-3",
+    "minus-sm": "minus-small",
+    "music-note": "musical-note",
+    "office-building": "building-office",
+    "pencil-alt": "pencil-square",
+    "phone-incoming": "phone-arrow-down-left",
+    "phone-missed-call": "phone-x-mark",
+    "phone-outgoing": "phone-arrow-up-right",
+    "photograph": "photo",
+    "plus-sm": "plus-small",
+    "puzzle": "puzzle-piece",
+    "qrcode": "qr-code",
+    "receipt-tax": "receipt-percent",
+    "refresh": "arrow-path",
+    "reply": "arrow-uturn-left",
+    "rewind": "backward",
+    "save-as": "arrow-down-on-square-stack",
+    "save": "arrow-down-on-square",
+    "search-circle": "magnifying-glass-circle",
+    "search": "magnifying-glass",
+    "selector": "chevron-up-down",
+    "sort-ascending": "bars-arrow-up",
+    "sort-descending": "bars-arrow-down",
+    "speakerphone": "megaphone",
+    "status-offline": "signal-slash",
+    "status-online": "signal",
+    "support": "lifebuoy",
+    "switch-horizontal": "arrows-right-left",
+    "switch-vertical": "arrows-up-down",
+    "table": "table-cells",
+    "template": "rectangle-group",
+    "terminal": "command-line",
+    "thumb-down": "hand-thumb-down",
+    "thumb-up": "hand-thumb-up",
+    "translate": "language",
+    "trending-down": "arrow-trending-down",
+    "trending-up": "arrow-trending-up",
+    "upload": "arrow-up-tray",
+    "user-add": "user-plus",
+    "user-remove": "user-minus",
+    "view-boards": "view-columns",
+    "view-grid-add": "squares-plus",
+    "view-grid": "squares-2x2",
+    "view-list": "bars-4",
+    "volume-off": "speaker-x-mark",
+    "volume-up": "speaker-wave",
+    "x": "x-mark",
+    "zoom-in": "magnifying-glass-plus",
+    "zoom-out": "magnifying-glass-minus"
+   }
+  }
+ },
+ "authored": {
+  "comment": "Written by this project, NOT by Tailwind Labs. Upstream ships no categories and no tags.",
+  "icons": {
+   "academic-cap": {
+    "category": "people",
+    "tags": [
+     "education",
+     "graduation",
+     "school",
+     "student",
+     "learning",
+     "degree"
+    ]
+   },
+   "adjustments-horizontal": {
+    "category": "actions",
+    "tags": [
+     "filter",
+     "sliders",
+     "settings",
+     "preferences",
+     "options",
+     "equalizer",
+     "tune",
+     "customize"
+    ]
+   },
+   "adjustments-vertical": {
+    "category": "actions",
+    "tags": [
+     "filter",
+     "sliders",
+     "equalizer",
+     "mixer",
+     "preferences",
+     "settings",
+     "audio levels"
+    ]
+   },
+   "archive-box": {
+    "category": "files",
+    "tags": [
+     "storage",
+     "archived",
+     "store away",
+     "package",
+     "stash",
+     "compressed",
+     "parcel"
+    ]
+   },
+   "archive-box-arrow-down": {
+    "category": "files",
+    "tags": [
+     "move to archive",
+     "archiving",
+     "store away",
+     "put away",
+     "file away",
+     "save to archive"
+    ]
+   },
+   "archive-box-x-mark": {
+    "category": "files",
+    "tags": [
+     "delete archived",
+     "remove from archive",
+     "discard",
+     "purge",
+     "clear storage",
+     "delete permanently"
+    ]
+   },
+   "arrow-down": {
+    "category": "arrows",
+    "tags": [
+     "downward",
+     "south",
+     "descend",
+     "scroll down",
+     "move down",
+     "lower"
+    ]
+   },
+   "arrow-down-circle": {
+    "category": "arrows",
+    "tags": [
+     "downward",
+     "south",
+     "scroll down",
+     "download",
+     "down button",
+     "descend"
+    ]
+   },
+   "arrow-down-left": {
+    "category": "arrows",
+    "tags": [
+     "diagonal",
+     "southwest",
+     "bottom left",
+     "incoming",
+     "received"
+    ]
+   },
+   "arrow-down-on-square": {
+    "category": "actions",
+    "tags": [
+     "save",
+     "save to device",
+     "import",
+     "store file",
+     "disk"
+    ]
+   },
+   "arrow-down-on-square-stack": {
+    "category": "actions",
+    "tags": [
+     "save all",
+     "save as",
+     "save multiple",
+     "import files",
+     "backup"
+    ]
+   },
+   "arrow-down-right": {
+    "category": "arrows",
+    "tags": [
+     "diagonal",
+     "southeast",
+     "bottom right",
+     "slanting down",
+     "resize corner"
+    ]
+   },
+   "arrow-down-tray": {
+    "category": "actions",
+    "tags": [
+     "download",
+     "save file",
+     "import",
+     "download file",
+     "save offline",
+     "install"
+    ]
+   },
+   "arrow-left": {
+    "category": "arrows",
+    "tags": [
+     "back",
+     "previous",
+     "west",
+     "go back",
+     "navigate back"
+    ]
+   },
+   "arrow-left-circle": {
+    "category": "arrows",
+    "tags": [
+     "back",
+     "previous",
+     "go back",
+     "west",
+     "back button"
+    ]
+   },
+   "arrow-left-end-on-rectangle": {
+    "category": "security",
+    "tags": [
+     "sign in",
+     "log in",
+     "enter",
+     "authenticate",
+     "access"
+    ]
+   },
+   "arrow-left-start-on-rectangle": {
+    "category": "security",
+    "tags": [
+     "sign out",
+     "log out",
+     "exit",
+     "leave session",
+     "end session",
+     "disconnect"
+    ]
+   },
+   "arrow-long-down": {
+    "category": "arrows",
+    "tags": [
+     "downward",
+     "south",
+     "descend",
+     "scroll down",
+     "move down"
+    ]
+   },
+   "arrow-long-left": {
+    "category": "arrows",
+    "tags": [
+     "back",
+     "previous",
+     "west",
+     "go back",
+     "leftward"
+    ]
+   },
+   "arrow-long-right": {
+    "category": "arrows",
+    "tags": [
+     "forward",
+     "next",
+     "east",
+     "continue",
+     "proceed",
+     "rightward"
+    ]
+   },
+   "arrow-long-up": {
+    "category": "arrows",
+    "tags": [
+     "upward",
+     "north",
+     "ascend",
+     "scroll up",
+     "move up"
+    ]
+   },
+   "arrow-path": {
+    "category": "actions",
+    "tags": [
+     "refresh",
+     "reload",
+     "sync",
+     "retry",
+     "repeat",
+     "cycle"
+    ]
+   },
+   "arrow-path-rounded-square": {
+    "category": "actions",
+    "tags": [
+     "repeat",
+     "loop",
+     "refresh",
+     "sync",
+     "reload",
+     "synchronize"
+    ]
+   },
+   "arrow-right": {
+    "category": "arrows",
+    "tags": [
+     "forward",
+     "next",
+     "east",
+     "proceed",
+     "navigate next",
+     "continue"
+    ]
+   },
+   "arrow-right-circle": {
+    "category": "arrows",
+    "tags": [
+     "forward",
+     "next",
+     "east",
+     "proceed",
+     "next button"
+    ]
+   },
+   "arrow-right-end-on-rectangle": {
+    "category": "security",
+    "tags": [
+     "sign in",
+     "log in",
+     "enter",
+     "authenticate",
+     "access"
+    ]
+   },
+   "arrow-right-start-on-rectangle": {
+    "category": "security",
+    "tags": [
+     "sign out",
+     "log out",
+     "exit",
+     "leave session",
+     "end session",
+     "disconnect"
+    ]
+   },
+   "arrow-top-right-on-square": {
+    "category": "arrows",
+    "tags": [
+     "external link",
+     "new tab",
+     "open link",
+     "launch",
+     "outbound",
+     "leave site"
+    ]
+   },
+   "arrow-trending-down": {
+    "category": "arrows",
+    "tags": [
+     "decline",
+     "downward trend",
+     "drop",
+     "loss",
+     "falling",
+     "statistics"
+    ]
+   },
+   "arrow-trending-up": {
+    "category": "arrows",
+    "tags": [
+     "growth",
+     "upward trend",
+     "rise",
+     "gain",
+     "climbing",
+     "statistics"
+    ]
+   },
+   "arrow-turn-down-left": {
+    "category": "arrows",
+    "tags": [
+     "enter",
+     "return key",
+     "new line",
+     "line break",
+     "carriage return",
+     "submit"
+    ]
+   },
+   "arrow-turn-down-right": {
+    "category": "arrows",
+    "tags": [
+     "nested item",
+     "child item",
+     "indent",
+     "subitem",
+     "reply thread",
+     "down then right"
+    ]
+   },
+   "arrow-turn-left-down": {
+    "category": "arrows",
+    "tags": [
+     "left then down",
+     "corner arrow",
+     "bent arrow",
+     "elbow",
+     "change direction"
+    ]
+   },
+   "arrow-turn-left-up": {
+    "category": "arrows",
+    "tags": [
+     "left then up",
+     "corner arrow",
+     "bent arrow",
+     "elbow",
+     "change direction"
+    ]
+   },
+   "arrow-turn-right-down": {
+    "category": "arrows",
+    "tags": [
+     "right then down",
+     "corner arrow",
+     "bent arrow",
+     "elbow",
+     "change direction"
+    ]
+   },
+   "arrow-turn-right-up": {
+    "category": "arrows",
+    "tags": [
+     "right then up",
+     "corner arrow",
+     "bent arrow",
+     "elbow",
+     "change direction"
+    ]
+   },
+   "arrow-turn-up-left": {
+    "category": "arrows",
+    "tags": [
+     "up then left",
+     "corner arrow",
+     "bent arrow",
+     "elbow",
+     "change direction"
+    ]
+   },
+   "arrow-turn-up-right": {
+    "category": "arrows",
+    "tags": [
+     "up then right",
+     "corner arrow",
+     "bent arrow",
+     "elbow",
+     "change direction"
+    ]
+   },
+   "arrow-up": {
+    "category": "arrows",
+    "tags": [
+     "upward",
+     "north",
+     "ascend",
+     "scroll up",
+     "back to top",
+     "move up"
+    ]
+   },
+   "arrow-up-circle": {
+    "category": "arrows",
+    "tags": [
+     "upward",
+     "north",
+     "scroll up",
+     "back to top",
+     "upload",
+     "up button"
+    ]
+   },
+   "arrow-up-left": {
+    "category": "arrows",
+    "tags": [
+     "diagonal",
+     "northwest",
+     "top left",
+     "slanting up",
+     "move up left"
+    ]
+   },
+   "arrow-up-on-square": {
+    "category": "actions",
+    "tags": [
+     "share",
+     "export",
+     "upload",
+     "ios share",
+     "share sheet",
+     "send to"
+    ]
+   },
+   "arrow-up-on-square-stack": {
+    "category": "actions",
+    "tags": [
+     "share multiple",
+     "export all",
+     "bulk share",
+     "upload batch",
+     "export files",
+     "send all"
+    ]
+   },
+   "arrow-up-right": {
+    "category": "arrows",
+    "tags": [
+     "diagonal",
+     "northeast",
+     "top right",
+     "outgoing",
+     "sent",
+     "external"
+    ]
+   },
+   "arrow-up-tray": {
+    "category": "actions",
+    "tags": [
+     "upload",
+     "upload file",
+     "send file",
+     "export",
+     "publish"
+    ]
+   },
+   "arrow-uturn-down": {
+    "category": "arrows",
+    "tags": [
+     "u-turn",
+     "u-turn down",
+     "reverse direction",
+     "loop back",
+     "hook arrow"
+    ]
+   },
+   "arrow-uturn-left": {
+    "category": "arrows",
+    "tags": [
+     "undo",
+     "reply",
+     "revert",
+     "go back",
+     "reverse",
+     "u-turn left"
+    ]
+   },
+   "arrow-uturn-right": {
+    "category": "arrows",
+    "tags": [
+     "redo",
+     "forward",
+     "forward message",
+     "repeat action",
+     "u-turn right"
+    ]
+   },
+   "arrow-uturn-up": {
+    "category": "arrows",
+    "tags": [
+     "u-turn",
+     "u-turn up",
+     "reverse direction",
+     "loop back",
+     "hook arrow"
+    ]
+   },
+   "arrows-pointing-in": {
+    "category": "arrows",
+    "tags": [
+     "collapse",
+     "shrink",
+     "minimize",
+     "exit fullscreen",
+     "compress"
+    ]
+   },
+   "arrows-pointing-out": {
+    "category": "arrows",
+    "tags": [
+     "expand",
+     "enlarge",
+     "fullscreen",
+     "maximize",
+     "resize"
+    ]
+   },
+   "arrows-right-left": {
+    "category": "arrows",
+    "tags": [
+     "swap",
+     "exchange",
+     "transfer",
+     "switch sides",
+     "left and right"
+    ]
+   },
+   "arrows-up-down": {
+    "category": "arrows",
+    "tags": [
+     "swap",
+     "reorder",
+     "sort",
+     "rearrange",
+     "vertical swap"
+    ]
+   },
+   "at-symbol": {
+    "category": "communication",
+    "tags": [
+     "email",
+     "mention",
+     "handle",
+     "username",
+     "contact"
+    ]
+   },
+   "backspace": {
+    "category": "editing",
+    "tags": [
+     "delete character",
+     "erase",
+     "delete key",
+     "clear input",
+     "remove text"
+    ]
+   },
+   "backward": {
+    "category": "media",
+    "tags": [
+     "rewind",
+     "previous track",
+     "skip back",
+     "fast rewind",
+     "seek back"
+    ]
+   },
+   "banknotes": {
+    "category": "commerce",
+    "tags": [
+     "cash",
+     "money",
+     "payment",
+     "bills",
+     "finance",
+     "salary"
+    ]
+   },
+   "bars-2": {
+    "category": "navigation",
+    "tags": [
+     "menu",
+     "minimal menu",
+     "two lines",
+     "drag handle",
+     "reorder"
+    ]
+   },
+   "bars-3": {
+    "category": "navigation",
+    "tags": [
+     "menu",
+     "hamburger",
+     "navigation drawer",
+     "toggle sidebar",
+     "options menu"
+    ]
+   },
+   "bars-3-bottom-left": {
+    "category": "navigation",
+    "tags": [
+     "align left",
+     "text alignment",
+     "left aligned",
+     "paragraph",
+     "menu"
+    ]
+   },
+   "bars-3-bottom-right": {
+    "category": "navigation",
+    "tags": [
+     "align right",
+     "text alignment",
+     "right aligned",
+     "paragraph",
+     "menu"
+    ]
+   },
+   "bars-3-center-left": {
+    "category": "navigation",
+    "tags": [
+     "menu",
+     "hamburger",
+     "navigation drawer",
+     "sidebar",
+     "side menu"
+    ]
+   },
+   "bars-4": {
+    "category": "navigation",
+    "tags": [
+     "menu",
+     "justify",
+     "align justify",
+     "list view",
+     "four lines"
+    ]
+   },
+   "bars-arrow-down": {
+    "category": "editing",
+    "tags": [
+     "sort descending",
+     "largest first",
+     "z to a",
+     "high to low",
+     "order by",
+     "reorder list"
+    ]
+   },
+   "bars-arrow-up": {
+    "category": "editing",
+    "tags": [
+     "sort ascending",
+     "smallest first",
+     "a to z",
+     "low to high",
+     "order by",
+     "reorder list"
+    ]
+   },
+   "battery-0": {
+    "category": "devices",
+    "tags": [
+     "empty battery",
+     "low battery",
+     "no charge",
+     "dead battery",
+     "power level"
+    ]
+   },
+   "battery-100": {
+    "category": "devices",
+    "tags": [
+     "full battery",
+     "fully charged",
+     "charged",
+     "power level",
+     "battery status"
+    ]
+   },
+   "battery-50": {
+    "category": "devices",
+    "tags": [
+     "half battery",
+     "half charged",
+     "medium battery",
+     "power level",
+     "battery status"
+    ]
+   },
+   "beaker": {
+    "category": "objects",
+    "tags": [
+     "lab",
+     "experiment",
+     "chemistry",
+     "science",
+     "research",
+     "flask"
+    ]
+   },
+   "bell": {
+    "category": "communication",
+    "tags": [
+     "notifications",
+     "alert",
+     "reminder",
+     "ring",
+     "alarm"
+    ]
+   },
+   "bell-alert": {
+    "category": "communication",
+    "tags": [
+     "alarm",
+     "ringing",
+     "new notification",
+     "urgent",
+     "reminder",
+     "important alert"
+    ]
+   },
+   "bell-slash": {
+    "category": "communication",
+    "tags": [
+     "mute notifications",
+     "silence",
+     "disable alerts",
+     "do not disturb",
+     "turn off reminders",
+     "quiet mode"
+    ]
+   },
+   "bell-snooze": {
+    "category": "communication",
+    "tags": [
+     "remind later",
+     "postpone",
+     "delay reminder",
+     "pause alert",
+     "snooze alarm"
+    ]
+   },
+   "bold": {
+    "category": "editing",
+    "tags": [
+     "text formatting",
+     "strong text",
+     "font weight",
+     "emphasis",
+     "format bold"
+    ]
+   },
+   "bolt": {
+    "category": "devices",
+    "tags": [
+     "lightning",
+     "flash",
+     "energy",
+     "power",
+     "instant",
+     "fast action"
+    ]
+   },
+   "bolt-slash": {
+    "category": "devices",
+    "tags": [
+     "flash off",
+     "disable flash",
+     "no flash",
+     "lightning off",
+     "no power"
+    ]
+   },
+   "book-open": {
+    "category": "files",
+    "tags": [
+     "reading",
+     "documentation",
+     "guide",
+     "manual",
+     "library"
+    ]
+   },
+   "bookmark": {
+    "category": "files",
+    "tags": [
+     "save",
+     "favorite",
+     "mark",
+     "remember",
+     "read later"
+    ]
+   },
+   "bookmark-slash": {
+    "category": "files",
+    "tags": [
+     "unsave",
+     "remove bookmark",
+     "unmark",
+     "remove from saved",
+     "remove favorite"
+    ]
+   },
+   "bookmark-square": {
+    "category": "files",
+    "tags": [
+     "saved items",
+     "save",
+     "favorite",
+     "collection",
+     "reading list"
+    ]
+   },
+   "briefcase": {
+    "category": "commerce",
+    "tags": [
+     "work",
+     "job",
+     "business",
+     "portfolio",
+     "career",
+     "office"
+    ]
+   },
+   "bug-ant": {
+    "category": "development",
+    "tags": [
+     "debug",
+     "report bug",
+     "issue",
+     "insect",
+     "glitch",
+     "error"
+    ]
+   },
+   "building-library": {
+    "category": "navigation",
+    "tags": [
+     "bank",
+     "museum",
+     "institution",
+     "courthouse",
+     "landmark",
+     "government"
+    ]
+   },
+   "building-office": {
+    "category": "navigation",
+    "tags": [
+     "company",
+     "workplace",
+     "headquarters",
+     "corporate",
+     "workspace"
+    ]
+   },
+   "building-office-2": {
+    "category": "navigation",
+    "tags": [
+     "company",
+     "skyscraper",
+     "headquarters",
+     "city",
+     "corporate",
+     "enterprise"
+    ]
+   },
+   "building-storefront": {
+    "category": "commerce",
+    "tags": [
+     "shop",
+     "store",
+     "retail",
+     "market",
+     "marketplace",
+     "local business"
+    ]
+   },
+   "cake": {
+    "category": "commerce",
+    "tags": [
+     "birthday",
+     "celebration",
+     "party",
+     "dessert",
+     "anniversary"
+    ]
+   },
+   "calculator": {
+    "category": "commerce",
+    "tags": [
+     "math",
+     "calculate",
+     "numbers",
+     "arithmetic",
+     "accounting"
+    ]
+   },
+   "calendar": {
+    "category": "time",
+    "tags": [
+     "date",
+     "schedule",
+     "event",
+     "appointment",
+     "agenda",
+     "booking"
+    ]
+   },
+   "calendar-date-range": {
+    "category": "time",
+    "tags": [
+     "date range picker",
+     "time span",
+     "period",
+     "duration",
+     "start and end",
+     "booking dates"
+    ]
+   },
+   "calendar-days": {
+    "category": "time",
+    "tags": [
+     "date",
+     "date picker",
+     "month view",
+     "events",
+     "agenda",
+     "schedule"
+    ]
+   },
+   "camera": {
+    "category": "media",
+    "tags": [
+     "photo",
+     "capture",
+     "picture",
+     "snapshot",
+     "lens"
+    ]
+   },
+   "chart-bar": {
+    "category": "charts",
+    "tags": [
+     "graph",
+     "statistics",
+     "analytics",
+     "data visualization",
+     "metrics",
+     "report"
+    ]
+   },
+   "chart-bar-square": {
+    "category": "charts",
+    "tags": [
+     "graph",
+     "statistics",
+     "analytics",
+     "dashboard",
+     "report",
+     "metrics"
+    ]
+   },
+   "chart-pie": {
+    "category": "charts",
+    "tags": [
+     "graph",
+     "statistics",
+     "analytics",
+     "proportion",
+     "segments"
+    ]
+   },
+   "chat-bubble-bottom-center": {
+    "category": "communication",
+    "tags": [
+     "message",
+     "speech balloon",
+     "conversation",
+     "comment",
+     "messaging",
+     "discussion"
+    ]
+   },
+   "chat-bubble-bottom-center-text": {
+    "category": "communication",
+    "tags": [
+     "message",
+     "comment",
+     "annotation",
+     "note",
+     "conversation",
+     "text message"
+    ]
+   },
+   "chat-bubble-left": {
+    "category": "communication",
+    "tags": [
+     "message",
+     "speech balloon",
+     "conversation",
+     "comment",
+     "messaging",
+     "discussion"
+    ]
+   },
+   "chat-bubble-left-ellipsis": {
+    "category": "communication",
+    "tags": [
+     "typing",
+     "typing indicator",
+     "feedback",
+     "message",
+     "composing reply",
+     "comment"
+    ]
+   },
+   "chat-bubble-left-right": {
+    "category": "communication",
+    "tags": [
+     "conversation",
+     "dialogue",
+     "discussion",
+     "messages",
+     "back and forth",
+     "exchange"
+    ]
+   },
+   "chat-bubble-oval-left": {
+    "category": "communication",
+    "tags": [
+     "message",
+     "conversation",
+     "comment",
+     "speech balloon",
+     "messaging",
+     "talk"
+    ]
+   },
+   "chat-bubble-oval-left-ellipsis": {
+    "category": "communication",
+    "tags": [
+     "typing",
+     "message",
+     "conversation",
+     "writing indicator",
+     "messaging",
+     "composing reply"
+    ]
+   },
+   "check": {
+    "category": "actions",
+    "tags": [
+     "done",
+     "confirm",
+     "success",
+     "complete",
+     "approve",
+     "tick",
+     "correct"
+    ]
+   },
+   "check-badge": {
+    "category": "security",
+    "tags": [
+     "verified",
+     "approved",
+     "certified",
+     "trusted",
+     "authentic"
+    ]
+   },
+   "check-circle": {
+    "category": "actions",
+    "tags": [
+     "done",
+     "success",
+     "confirm",
+     "complete",
+     "approve",
+     "validated"
+    ]
+   },
+   "chevron-double-down": {
+    "category": "arrows",
+    "tags": [
+     "jump to bottom",
+     "scroll to end",
+     "expand all",
+     "show more",
+     "double caret"
+    ]
+   },
+   "chevron-double-left": {
+    "category": "arrows",
+    "tags": [
+     "first page",
+     "previous page",
+     "back to start",
+     "skip to beginning",
+     "double caret"
+    ]
+   },
+   "chevron-double-right": {
+    "category": "arrows",
+    "tags": [
+     "last page",
+     "next page",
+     "skip to end",
+     "jump ahead",
+     "double caret"
+    ]
+   },
+   "chevron-double-up": {
+    "category": "arrows",
+    "tags": [
+     "jump to top",
+     "collapse all",
+     "scroll to top",
+     "back to top",
+     "double caret"
+    ]
+   },
+   "chevron-down": {
+    "category": "arrows",
+    "tags": [
+     "dropdown",
+     "expand",
+     "caret",
+     "show more",
+     "reveal"
+    ]
+   },
+   "chevron-left": {
+    "category": "arrows",
+    "tags": [
+     "back",
+     "previous",
+     "caret",
+     "go back",
+     "navigate"
+    ]
+   },
+   "chevron-right": {
+    "category": "arrows",
+    "tags": [
+     "forward",
+     "next",
+     "caret",
+     "go forward",
+     "navigate"
+    ]
+   },
+   "chevron-up": {
+    "category": "arrows",
+    "tags": [
+     "collapse",
+     "caret",
+     "scroll to top",
+     "less",
+     "close dropdown"
+    ]
+   },
+   "chevron-up-down": {
+    "category": "arrows",
+    "tags": [
+     "select",
+     "dropdown",
+     "picker",
+     "combobox",
+     "sort",
+     "listbox"
+    ]
+   },
+   "circle-stack": {
+    "category": "development",
+    "tags": [
+     "database",
+     "storage",
+     "records",
+     "dataset",
+     "sql",
+     "server data"
+    ]
+   },
+   "clipboard": {
+    "category": "files",
+    "tags": [
+     "paste",
+     "notes",
+     "task list",
+     "notepad",
+     "form",
+     "copy"
+    ]
+   },
+   "clipboard-document": {
+    "category": "files",
+    "tags": [
+     "copy",
+     "paste",
+     "copy to clipboard",
+     "notes",
+     "record sheet"
+    ]
+   },
+   "clipboard-document-check": {
+    "category": "files",
+    "tags": [
+     "copied",
+     "task complete",
+     "checklist",
+     "todo",
+     "approved",
+     "assignment"
+    ]
+   },
+   "clipboard-document-list": {
+    "category": "files",
+    "tags": [
+     "orders",
+     "checklist",
+     "task list",
+     "form",
+     "survey",
+     "inventory"
+    ]
+   },
+   "clock": {
+    "category": "time",
+    "tags": [
+     "duration",
+     "history",
+     "hour",
+     "schedule",
+     "timer",
+     "time tracking"
+    ]
+   },
+   "cloud": {
+    "category": "files",
+    "tags": [
+     "cloudy",
+     "remote storage",
+     "sky",
+     "overcast",
+     "online backup",
+     "weather"
+    ]
+   },
+   "cloud-arrow-down": {
+    "category": "files",
+    "tags": [
+     "download",
+     "cloud download",
+     "download from cloud",
+     "restore backup",
+     "sync",
+     "fetch remote file"
+    ]
+   },
+   "cloud-arrow-up": {
+    "category": "files",
+    "tags": [
+     "upload",
+     "cloud upload",
+     "upload to cloud",
+     "backup",
+     "sync",
+     "remote save"
+    ]
+   },
+   "code-bracket": {
+    "category": "development",
+    "tags": [
+     "programming",
+     "developer",
+     "source code",
+     "markup",
+     "html",
+     "embed"
+    ]
+   },
+   "code-bracket-square": {
+    "category": "development",
+    "tags": [
+     "programming",
+     "snippet",
+     "developer",
+     "embed code",
+     "api",
+     "code block"
+    ]
+   },
+   "cog": {
+    "category": "actions",
+    "tags": [
+     "settings",
+     "gear",
+     "configuration",
+     "preferences",
+     "options"
+    ]
+   },
+   "cog-6-tooth": {
+    "category": "actions",
+    "tags": [
+     "settings",
+     "gear",
+     "configuration",
+     "preferences",
+     "options"
+    ]
+   },
+   "cog-8-tooth": {
+    "category": "actions",
+    "tags": [
+     "settings",
+     "gear",
+     "configuration",
+     "preferences",
+     "options"
+    ]
+   },
+   "command-line": {
+    "category": "development",
+    "tags": [
+     "terminal",
+     "console",
+     "cli",
+     "shell",
+     "prompt"
+    ]
+   },
+   "computer-desktop": {
+    "category": "devices",
+    "tags": [
+     "pc",
+     "monitor",
+     "workstation",
+     "screen",
+     "display",
+     "imac"
+    ]
+   },
+   "cpu-chip": {
+    "category": "development",
+    "tags": [
+     "processor",
+     "hardware",
+     "microchip",
+     "performance",
+     "circuit"
+    ]
+   },
+   "credit-card": {
+    "category": "commerce",
+    "tags": [
+     "payment",
+     "billing",
+     "checkout",
+     "purchase",
+     "transaction"
+    ]
+   },
+   "cube": {
+    "category": "objects",
+    "tags": [
+     "3d",
+     "3d model",
+     "block",
+     "product",
+     "package",
+     "box"
+    ]
+   },
+   "cube-transparent": {
+    "category": "objects",
+    "tags": [
+     "wireframe",
+     "3d model",
+     "3d view",
+     "ar",
+     "augmented reality",
+     "hollow"
+    ]
+   },
+   "currency-bangladeshi": {
+    "category": "commerce",
+    "tags": [
+     "taka",
+     "bdt",
+     "money",
+     "payment",
+     "price",
+     "bangladesh"
+    ]
+   },
+   "currency-dollar": {
+    "category": "commerce",
+    "tags": [
+     "usd",
+     "money",
+     "payment",
+     "price",
+     "cash"
+    ]
+   },
+   "currency-euro": {
+    "category": "commerce",
+    "tags": [
+     "eur",
+     "money",
+     "payment",
+     "price",
+     "europe",
+     "euro sign"
+    ]
+   },
+   "currency-pound": {
+    "category": "commerce",
+    "tags": [
+     "gbp",
+     "money",
+     "payment",
+     "price",
+     "sterling"
+    ]
+   },
+   "currency-rupee": {
+    "category": "commerce",
+    "tags": [
+     "inr",
+     "money",
+     "payment",
+     "price",
+     "india",
+     "rupee sign"
+    ]
+   },
+   "currency-yen": {
+    "category": "commerce",
+    "tags": [
+     "jpy",
+     "money",
+     "payment",
+     "price",
+     "yuan"
+    ]
+   },
+   "cursor-arrow-rays": {
+    "category": "actions",
+    "tags": [
+     "click",
+     "select",
+     "pointer",
+     "mouse cursor",
+     "tap",
+     "clicked"
+    ]
+   },
+   "cursor-arrow-ripple": {
+    "category": "actions",
+    "tags": [
+     "click effect",
+     "tap",
+     "pointer",
+     "touch",
+     "press",
+     "select"
+    ]
+   },
+   "device-phone-mobile": {
+    "category": "devices",
+    "tags": [
+     "smartphone",
+     "cellphone",
+     "mobile app",
+     "iphone",
+     "handheld"
+    ]
+   },
+   "device-tablet": {
+    "category": "devices",
+    "tags": [
+     "ipad",
+     "touchscreen",
+     "ereader",
+     "portable device",
+     "android tablet"
+    ]
+   },
+   "divide": {
+    "category": "editing",
+    "tags": [
+     "division",
+     "math",
+     "operator",
+     "formula",
+     "calculation",
+     "divided by"
+    ]
+   },
+   "document": {
+    "category": "files",
+    "tags": [
+     "file",
+     "page",
+     "paper",
+     "text file",
+     "report"
+    ]
+   },
+   "document-arrow-down": {
+    "category": "files",
+    "tags": [
+     "download file",
+     "download pdf",
+     "save file",
+     "export",
+     "get file"
+    ]
+   },
+   "document-arrow-up": {
+    "category": "files",
+    "tags": [
+     "upload file",
+     "export file",
+     "attach",
+     "send file",
+     "submit file"
+    ]
+   },
+   "document-chart-bar": {
+    "category": "charts",
+    "tags": [
+     "report",
+     "analytics",
+     "statistics",
+     "summary report",
+     "data sheet"
+    ]
+   },
+   "document-check": {
+    "category": "files",
+    "tags": [
+     "approved",
+     "verified",
+     "signed",
+     "completed form",
+     "contract",
+     "accepted"
+    ]
+   },
+   "document-currency-bangladeshi": {
+    "category": "files",
+    "tags": [
+     "invoice",
+     "billing",
+     "bill",
+     "payment record",
+     "taka",
+     "bdt"
+    ]
+   },
+   "document-currency-dollar": {
+    "category": "files",
+    "tags": [
+     "invoice",
+     "billing",
+     "bill",
+     "payment record",
+     "usd",
+     "receipt"
+    ]
+   },
+   "document-currency-euro": {
+    "category": "files",
+    "tags": [
+     "invoice",
+     "billing",
+     "bill",
+     "payment record",
+     "eur"
+    ]
+   },
+   "document-currency-pound": {
+    "category": "files",
+    "tags": [
+     "invoice",
+     "billing",
+     "bill",
+     "payment record",
+     "gbp",
+     "sterling"
+    ]
+   },
+   "document-currency-rupee": {
+    "category": "files",
+    "tags": [
+     "invoice",
+     "billing",
+     "bill",
+     "payment record",
+     "inr"
+    ]
+   },
+   "document-currency-yen": {
+    "category": "files",
+    "tags": [
+     "invoice",
+     "billing",
+     "bill",
+     "payment record",
+     "jpy",
+     "yuan"
+    ]
+   },
+   "document-duplicate": {
+    "category": "files",
+    "tags": [
+     "copy",
+     "copy file",
+     "clone",
+     "make a copy",
+     "paste"
+    ]
+   },
+   "document-magnifying-glass": {
+    "category": "files",
+    "tags": [
+     "search file",
+     "find in file",
+     "review",
+     "inspect",
+     "audit",
+     "file preview"
+    ]
+   },
+   "document-minus": {
+    "category": "files",
+    "tags": [
+     "remove file",
+     "delete file",
+     "remove page",
+     "subtract",
+     "remove from list"
+    ]
+   },
+   "document-plus": {
+    "category": "files",
+    "tags": [
+     "new file",
+     "create file",
+     "add file",
+     "new page",
+     "add record"
+    ]
+   },
+   "document-text": {
+    "category": "files",
+    "tags": [
+     "notes",
+     "article",
+     "pdf",
+     "terms",
+     "report",
+     "file"
+    ]
+   },
+   "ellipsis-horizontal": {
+    "category": "actions",
+    "tags": [
+     "more options",
+     "overflow menu",
+     "more actions",
+     "meatballs menu",
+     "show more",
+     "three dots"
+    ]
+   },
+   "ellipsis-horizontal-circle": {
+    "category": "actions",
+    "tags": [
+     "more options",
+     "more button",
+     "overflow button",
+     "more actions",
+     "three dots",
+     "show more"
+    ]
+   },
+   "ellipsis-vertical": {
+    "category": "actions",
+    "tags": [
+     "more options",
+     "overflow menu",
+     "more actions",
+     "kebab menu",
+     "three dots",
+     "show more"
+    ]
+   },
+   "envelope": {
+    "category": "communication",
+    "tags": [
+     "email",
+     "mail",
+     "message",
+     "inbox",
+     "letter"
+    ]
+   },
+   "envelope-open": {
+    "category": "communication",
+    "tags": [
+     "read email",
+     "opened mail",
+     "mark as read",
+     "letter",
+     "read message"
+    ]
+   },
+   "equals": {
+    "category": "editing",
+    "tags": [
+     "equal sign",
+     "math",
+     "operator",
+     "result",
+     "same value"
+    ]
+   },
+   "exclamation-circle": {
+    "category": "actions",
+    "tags": [
+     "error",
+     "alert",
+     "warning",
+     "important",
+     "attention",
+     "validation error"
+    ]
+   },
+   "exclamation-triangle": {
+    "category": "actions",
+    "tags": [
+     "warning",
+     "alert",
+     "caution",
+     "danger",
+     "error"
+    ]
+   },
+   "eye": {
+    "category": "actions",
+    "tags": [
+     "view",
+     "visible",
+     "show",
+     "preview",
+     "visibility",
+     "show password",
+     "password toggle"
+    ]
+   },
+   "eye-dropper": {
+    "category": "editing",
+    "tags": [
+     "color picker",
+     "pick color",
+     "sample color",
+     "extract color",
+     "pipette"
+    ]
+   },
+   "eye-slash": {
+    "category": "actions",
+    "tags": [
+     "hide",
+     "invisible",
+     "hidden",
+     "conceal",
+     "hide password",
+     "visibility off",
+     "private"
+    ]
+   },
+   "face-frown": {
+    "category": "people",
+    "tags": [
+     "sad",
+     "unhappy",
+     "negative feedback",
+     "emotion",
+     "mood"
+    ]
+   },
+   "face-smile": {
+    "category": "people",
+    "tags": [
+     "happy",
+     "satisfied",
+     "positive feedback",
+     "emotion",
+     "mood"
+    ]
+   },
+   "film": {
+    "category": "media",
+    "tags": [
+     "movie",
+     "video",
+     "cinema",
+     "reel",
+     "filmstrip"
+    ]
+   },
+   "finger-print": {
+    "category": "security",
+    "tags": [
+     "biometric",
+     "authentication",
+     "touch id",
+     "identity scan",
+     "unique identity",
+     "secure login"
+    ]
+   },
+   "fire": {
+    "category": "objects",
+    "tags": [
+     "hot",
+     "trending",
+     "flame",
+     "popular",
+     "streak"
+    ]
+   },
+   "flag": {
+    "category": "objects",
+    "tags": [
+     "report",
+     "milestone",
+     "country",
+     "mark important",
+     "national flag",
+     "report abuse"
+    ]
+   },
+   "folder": {
+    "category": "files",
+    "tags": [
+     "directory",
+     "files",
+     "organize",
+     "project",
+     "collection",
+     "storage"
+    ]
+   },
+   "folder-arrow-down": {
+    "category": "files",
+    "tags": [
+     "download directory",
+     "save to folder",
+     "import files",
+     "move to folder",
+     "download files"
+    ]
+   },
+   "folder-minus": {
+    "category": "files",
+    "tags": [
+     "delete folder",
+     "remove directory",
+     "remove from folder",
+     "exclude files",
+     "subtract"
+    ]
+   },
+   "folder-open": {
+    "category": "files",
+    "tags": [
+     "browse files",
+     "open directory",
+     "view contents",
+     "explore files",
+     "file manager"
+    ]
+   },
+   "folder-plus": {
+    "category": "files",
+    "tags": [
+     "new folder",
+     "create directory",
+     "add folder",
+     "new directory",
+     "add to folder"
+    ]
+   },
+   "forward": {
+    "category": "media",
+    "tags": [
+     "fast forward",
+     "next track",
+     "skip",
+     "skip forward",
+     "seek forward"
+    ]
+   },
+   "funnel": {
+    "category": "actions",
+    "tags": [
+     "filter",
+     "filtering",
+     "narrow results",
+     "refine",
+     "refine search",
+     "search filter"
+    ]
+   },
+   "gif": {
+    "category": "media",
+    "tags": [
+     "animated image",
+     "animation",
+     "moving picture",
+     "looping clip",
+     "meme"
+    ]
+   },
+   "gift": {
+    "category": "commerce",
+    "tags": [
+     "present",
+     "reward",
+     "bonus",
+     "surprise",
+     "package"
+    ]
+   },
+   "gift-top": {
+    "category": "commerce",
+    "tags": [
+     "present",
+     "reward",
+     "bonus",
+     "surprise",
+     "gift box",
+     "gift card"
+    ]
+   },
+   "globe-alt": {
+    "category": "navigation",
+    "tags": [
+     "world",
+     "internet",
+     "website",
+     "worldwide",
+     "international",
+     "web"
+    ]
+   },
+   "globe-americas": {
+    "category": "navigation",
+    "tags": [
+     "world",
+     "earth",
+     "north america",
+     "south america",
+     "international",
+     "world map"
+    ]
+   },
+   "globe-asia-australia": {
+    "category": "navigation",
+    "tags": [
+     "world",
+     "earth",
+     "asia pacific",
+     "oceania",
+     "international",
+     "world map"
+    ]
+   },
+   "globe-europe-africa": {
+    "category": "navigation",
+    "tags": [
+     "world",
+     "earth",
+     "emea",
+     "international",
+     "world map"
+    ]
+   },
+   "h1": {
+    "category": "editing",
+    "tags": [
+     "heading",
+     "heading 1",
+     "title",
+     "typography",
+     "largest heading"
+    ]
+   },
+   "h2": {
+    "category": "editing",
+    "tags": [
+     "subheading",
+     "heading 2",
+     "subtitle",
+     "typography",
+     "section title"
+    ]
+   },
+   "h3": {
+    "category": "editing",
+    "tags": [
+     "subheading",
+     "heading 3",
+     "small heading",
+     "typography",
+     "section title"
+    ]
+   },
+   "hand-raised": {
+    "category": "people",
+    "tags": [
+     "raise hand",
+     "stop",
+     "ask to speak",
+     "hello",
+     "wave",
+     "halt"
+    ]
+   },
+   "hand-thumb-down": {
+    "category": "people",
+    "tags": [
+     "dislike",
+     "negative",
+     "downvote",
+     "disapprove",
+     "reject"
+    ]
+   },
+   "hand-thumb-up": {
+    "category": "people",
+    "tags": [
+     "like",
+     "approve",
+     "upvote",
+     "positive feedback",
+     "agree"
+    ]
+   },
+   "hashtag": {
+    "category": "communication",
+    "tags": [
+     "tag",
+     "number sign",
+     "topic",
+     "trending",
+     "label"
+    ]
+   },
+   "heart": {
+    "category": "objects",
+    "tags": [
+     "like",
+     "favorite",
+     "love",
+     "wishlist",
+     "health"
+    ]
+   },
+   "home": {
+    "category": "navigation",
+    "tags": [
+     "house",
+     "main page",
+     "dashboard",
+     "start screen",
+     "landing page"
+    ]
+   },
+   "home-modern": {
+    "category": "navigation",
+    "tags": [
+     "house",
+     "real estate",
+     "property",
+     "residence",
+     "villa",
+     "architecture"
+    ]
+   },
+   "identification": {
+    "category": "people",
+    "tags": [
+     "id card",
+     "badge",
+     "profile",
+     "personal info",
+     "credentials"
+    ]
+   },
+   "inbox": {
+    "category": "communication",
+    "tags": [
+     "mail",
+     "messages",
+     "received items",
+     "tray",
+     "incoming mail",
+     "message list"
+    ]
+   },
+   "inbox-arrow-down": {
+    "category": "communication",
+    "tags": [
+     "receive",
+     "incoming mail",
+     "new mail",
+     "move to inbox",
+     "download messages",
+     "collect mail"
+    ]
+   },
+   "inbox-stack": {
+    "category": "communication",
+    "tags": [
+     "multiple inboxes",
+     "all mail",
+     "all inboxes",
+     "mail folders",
+     "message categories"
+    ]
+   },
+   "information-circle": {
+    "category": "actions",
+    "tags": [
+     "info",
+     "details",
+     "about",
+     "tooltip",
+     "more info",
+     "learn more"
+    ]
+   },
+   "italic": {
+    "category": "editing",
+    "tags": [
+     "slanted text",
+     "font style",
+     "emphasis",
+     "text formatting",
+     "oblique"
+    ]
+   },
+   "key": {
+    "category": "security",
+    "tags": [
+     "password",
+     "unlock",
+     "access",
+     "license",
+     "credentials"
+    ]
+   },
+   "language": {
+    "category": "communication",
+    "tags": [
+     "translate",
+     "locale",
+     "international",
+     "dictionary",
+     "localization"
+    ]
+   },
+   "lifebuoy": {
+    "category": "communication",
+    "tags": [
+     "help",
+     "support",
+     "rescue",
+     "assistance",
+     "safety"
+    ]
+   },
+   "light-bulb": {
+    "category": "objects",
+    "tags": [
+     "idea",
+     "tip",
+     "insight",
+     "suggestion",
+     "innovation"
+    ]
+   },
+   "link": {
+    "category": "actions",
+    "tags": [
+     "hyperlink",
+     "url",
+     "connect",
+     "chain",
+     "copy link",
+     "permalink"
+    ]
+   },
+   "link-slash": {
+    "category": "actions",
+    "tags": [
+     "unlink",
+     "disconnect",
+     "remove link",
+     "broken link",
+     "detach"
+    ]
+   },
+   "list-bullet": {
+    "category": "editing",
+    "tags": [
+     "unordered list",
+     "bulleted list",
+     "items",
+     "list view",
+     "checklist"
+    ]
+   },
+   "lock-closed": {
+    "category": "security",
+    "tags": [
+     "locked",
+     "secure",
+     "private",
+     "password protected",
+     "restricted"
+    ]
+   },
+   "lock-open": {
+    "category": "security",
+    "tags": [
+     "unlocked",
+     "unlock",
+     "unsecured",
+     "public access",
+     "unrestricted"
+    ]
+   },
+   "magnifying-glass": {
+    "category": "actions",
+    "tags": [
+     "search",
+     "find",
+     "lookup",
+     "explore",
+     "inspect"
+    ]
+   },
+   "magnifying-glass-circle": {
+    "category": "actions",
+    "tags": [
+     "search button",
+     "find",
+     "lookup",
+     "search bar",
+     "explore"
+    ]
+   },
+   "magnifying-glass-minus": {
+    "category": "actions",
+    "tags": [
+     "zoom out",
+     "reduce view",
+     "shrink",
+     "decrease zoom",
+     "smaller"
+    ]
+   },
+   "magnifying-glass-plus": {
+    "category": "actions",
+    "tags": [
+     "zoom in",
+     "enlarge",
+     "magnify",
+     "increase zoom",
+     "bigger"
+    ]
+   },
+   "map": {
+    "category": "navigation",
+    "tags": [
+     "directions",
+     "atlas",
+     "geography",
+     "travel",
+     "route",
+     "navigation"
+    ]
+   },
+   "map-pin": {
+    "category": "navigation",
+    "tags": [
+     "location marker",
+     "place marker",
+     "address",
+     "destination",
+     "geotag",
+     "point of interest"
+    ]
+   },
+   "megaphone": {
+    "category": "communication",
+    "tags": [
+     "announcement",
+     "broadcast",
+     "promote",
+     "marketing",
+     "news",
+     "campaign"
+    ]
+   },
+   "microphone": {
+    "category": "media",
+    "tags": [
+     "audio",
+     "record",
+     "voice",
+     "speak",
+     "podcast"
+    ]
+   },
+   "minus": {
+    "category": "actions",
+    "tags": [
+     "subtract",
+     "remove",
+     "collapse",
+     "decrease",
+     "negative"
+    ]
+   },
+   "minus-circle": {
+    "category": "actions",
+    "tags": [
+     "remove item",
+     "subtract",
+     "decrease",
+     "remove",
+     "reduce quantity"
+    ]
+   },
+   "moon": {
+    "category": "objects",
+    "tags": [
+     "night",
+     "dark mode",
+     "sleep",
+     "nighttime",
+     "lunar"
+    ]
+   },
+   "musical-note": {
+    "category": "media",
+    "tags": [
+     "music",
+     "audio",
+     "song",
+     "sound",
+     "tone"
+    ]
+   },
+   "newspaper": {
+    "category": "files",
+    "tags": [
+     "news",
+     "article",
+     "press",
+     "publication",
+     "feed",
+     "blog"
+    ]
+   },
+   "no-symbol": {
+    "category": "actions",
+    "tags": [
+     "forbidden",
+     "not allowed",
+     "blocked",
+     "prohibited",
+     "restricted"
+    ]
+   },
+   "numbered-list": {
+    "category": "editing",
+    "tags": [
+     "ordered list",
+     "steps",
+     "ranking",
+     "sequence",
+     "step by step"
+    ]
+   },
+   "paint-brush": {
+    "category": "editing",
+    "tags": [
+     "draw",
+     "design",
+     "art",
+     "painting",
+     "theme",
+     "customize theme"
+    ]
+   },
+   "paper-airplane": {
+    "category": "communication",
+    "tags": [
+     "send",
+     "submit",
+     "send message",
+     "message sent",
+     "dispatch",
+     "share"
+    ]
+   },
+   "paper-clip": {
+    "category": "files",
+    "tags": [
+     "attachment",
+     "attach file",
+     "attach",
+     "attached",
+     "add attachment"
+    ]
+   },
+   "pause": {
+    "category": "media",
+    "tags": [
+     "hold",
+     "suspend",
+     "stop playback",
+     "media control",
+     "break"
+    ]
+   },
+   "pause-circle": {
+    "category": "media",
+    "tags": [
+     "hold",
+     "suspend",
+     "pause button",
+     "media control",
+     "stop playback"
+    ]
+   },
+   "pencil": {
+    "category": "editing",
+    "tags": [
+     "edit",
+     "write",
+     "draw",
+     "modify",
+     "compose"
+    ]
+   },
+   "pencil-square": {
+    "category": "editing",
+    "tags": [
+     "edit",
+     "compose",
+     "write",
+     "new post",
+     "quick note",
+     "signature"
+    ]
+   },
+   "percent-badge": {
+    "category": "commerce",
+    "tags": [
+     "discount",
+     "sale",
+     "deal",
+     "promotion",
+     "coupon"
+    ]
+   },
+   "phone": {
+    "category": "communication",
+    "tags": [
+     "call",
+     "telephone",
+     "contact",
+     "dial",
+     "mobile"
+    ]
+   },
+   "phone-arrow-down-left": {
+    "category": "communication",
+    "tags": [
+     "incoming call",
+     "received call",
+     "answer call",
+     "call in",
+     "inbound call"
+    ]
+   },
+   "phone-arrow-up-right": {
+    "category": "communication",
+    "tags": [
+     "outgoing call",
+     "dial out",
+     "place a call",
+     "call out",
+     "outbound call"
+    ]
+   },
+   "phone-x-mark": {
+    "category": "communication",
+    "tags": [
+     "missed call",
+     "declined call",
+     "hang up",
+     "reject call",
+     "end call"
+    ]
+   },
+   "photo": {
+    "category": "media",
+    "tags": [
+     "image",
+     "picture",
+     "gallery",
+     "camera roll",
+     "wallpaper",
+     "album"
+    ]
+   },
+   "play": {
+    "category": "media",
+    "tags": [
+     "start",
+     "resume",
+     "video",
+     "audio",
+     "play button",
+     "media control"
+    ]
+   },
+   "play-circle": {
+    "category": "media",
+    "tags": [
+     "start",
+     "play button",
+     "video",
+     "begin playback",
+     "episode"
+    ]
+   },
+   "play-pause": {
+    "category": "media",
+    "tags": [
+     "toggle playback",
+     "play or pause",
+     "media control",
+     "playback",
+     "music player"
+    ]
+   },
+   "plus": {
+    "category": "actions",
+    "tags": [
+     "add",
+     "create",
+     "new",
+     "increase",
+     "insert"
+    ]
+   },
+   "plus-circle": {
+    "category": "actions",
+    "tags": [
+     "add",
+     "create new item",
+     "add button",
+     "new entry",
+     "insert",
+     "top up"
+    ]
+   },
+   "power": {
+    "category": "devices",
+    "tags": [
+     "on off",
+     "shutdown",
+     "turn off",
+     "standby",
+     "switch"
+    ]
+   },
+   "presentation-chart-bar": {
+    "category": "charts",
+    "tags": [
+     "slideshow",
+     "business report",
+     "pitch deck",
+     "slides",
+     "meeting",
+     "bar graph"
+    ]
+   },
+   "presentation-chart-line": {
+    "category": "charts",
+    "tags": [
+     "slideshow",
+     "trend report",
+     "pitch deck",
+     "slides",
+     "line graph",
+     "growth report"
+    ]
+   },
+   "printer": {
+    "category": "files",
+    "tags": [
+     "print",
+     "hard copy",
+     "printing",
+     "print job",
+     "print receipt"
+    ]
+   },
+   "puzzle-piece": {
+    "category": "development",
+    "tags": [
+     "plugin",
+     "extension",
+     "module",
+     "integration",
+     "add-on",
+     "addon"
+    ]
+   },
+   "qr-code": {
+    "category": "devices",
+    "tags": [
+     "scan",
+     "scanner",
+     "barcode",
+     "scan code",
+     "2d code"
+    ]
+   },
+   "question-mark-circle": {
+    "category": "actions",
+    "tags": [
+     "help",
+     "faq",
+     "support",
+     "unknown",
+     "tooltip"
+    ]
+   },
+   "queue-list": {
+    "category": "editing",
+    "tags": [
+     "playlist",
+     "up next",
+     "lineup",
+     "pending tasks",
+     "list view",
+     "stacked list"
+    ]
+   },
+   "radio": {
+    "category": "media",
+    "tags": [
+     "radio set",
+     "fm",
+     "am",
+     "tuner",
+     "audio receiver",
+     "stereo",
+     "podcast"
+    ]
+   },
+   "receipt-percent": {
+    "category": "commerce",
+    "tags": [
+     "discount",
+     "invoice",
+     "bill",
+     "sale slip",
+     "proof of purchase",
+     "reduced price",
+     "tax",
+     "vat"
+    ]
+   },
+   "receipt-refund": {
+    "category": "commerce",
+    "tags": [
+     "return",
+     "reimbursement",
+     "money back",
+     "return order",
+     "cancelled order",
+     "invoice"
+    ]
+   },
+   "rectangle-group": {
+    "category": "navigation",
+    "tags": [
+     "dashboard",
+     "layout",
+     "panels",
+     "widgets",
+     "template",
+     "bento grid"
+    ]
+   },
+   "rectangle-stack": {
+    "category": "navigation",
+    "tags": [
+     "cards",
+     "collection",
+     "card deck",
+     "layers",
+     "stacked cards",
+     "library"
+    ]
+   },
+   "rocket-launch": {
+    "category": "objects",
+    "tags": [
+     "startup",
+     "boost",
+     "speed",
+     "deploy",
+     "growth",
+     "liftoff"
+    ]
+   },
+   "rss": {
+    "category": "communication",
+    "tags": [
+     "feed",
+     "subscribe",
+     "syndication",
+     "news feed",
+     "blog",
+     "updates"
+    ]
+   },
+   "scale": {
+    "category": "commerce",
+    "tags": [
+     "balance",
+     "compare",
+     "legal",
+     "justice",
+     "weigh",
+     "fairness"
+    ]
+   },
+   "scissors": {
+    "category": "editing",
+    "tags": [
+     "cut",
+     "trim",
+     "snip",
+     "crop",
+     "cut out"
+    ]
+   },
+   "server": {
+    "category": "devices",
+    "tags": [
+     "backend",
+     "hosting",
+     "infrastructure",
+     "hardware",
+     "storage",
+     "web server"
+    ]
+   },
+   "server-stack": {
+    "category": "devices",
+    "tags": [
+     "servers",
+     "cluster",
+     "hosting",
+     "data center",
+     "infrastructure",
+     "rack"
+    ]
+   },
+   "share": {
+    "category": "actions",
+    "tags": [
+     "send",
+     "share link",
+     "social",
+     "export",
+     "distribute",
+     "network"
+    ]
+   },
+   "shield-check": {
+    "category": "security",
+    "tags": [
+     "protected",
+     "secure",
+     "security",
+     "safe",
+     "trusted",
+     "insurance"
+    ]
+   },
+   "shield-exclamation": {
+    "category": "security",
+    "tags": [
+     "security warning",
+     "alert",
+     "risk",
+     "vulnerability",
+     "threat detected",
+     "security issue"
+    ]
+   },
+   "shopping-bag": {
+    "category": "commerce",
+    "tags": [
+     "purchase",
+     "shop",
+     "retail",
+     "checkout",
+     "tote",
+     "products"
+    ]
+   },
+   "shopping-cart": {
+    "category": "commerce",
+    "tags": [
+     "purchase",
+     "basket",
+     "checkout",
+     "buy",
+     "add to cart",
+     "ecommerce"
+    ]
+   },
+   "signal": {
+    "category": "devices",
+    "tags": [
+     "broadcast",
+     "live",
+     "online status",
+     "transmitting",
+     "radio waves",
+     "on air"
+    ]
+   },
+   "signal-slash": {
+    "category": "devices",
+    "tags": [
+     "no connection",
+     "offline",
+     "no signal",
+     "network lost",
+     "no reception",
+     "out of range"
+    ]
+   },
+   "slash": {
+    "category": "actions",
+    "tags": [
+     "divider",
+     "separator",
+     "forward slash",
+     "path separator",
+     "punctuation"
+    ]
+   },
+   "sparkles": {
+    "category": "objects",
+    "tags": [
+     "new",
+     "magic",
+     "ai",
+     "highlight",
+     "special",
+     "shine"
+    ]
+   },
+   "speaker-wave": {
+    "category": "media",
+    "tags": [
+     "sound on",
+     "volume",
+     "audio",
+     "loudspeaker",
+     "unmute",
+     "sound"
+    ]
+   },
+   "speaker-x-mark": {
+    "category": "media",
+    "tags": [
+     "mute",
+     "sound off",
+     "silent",
+     "no audio",
+     "quiet",
+     "disable sound"
+    ]
+   },
+   "square-2-stack": {
+    "category": "files",
+    "tags": [
+     "copy",
+     "duplicate",
+     "clone",
+     "overlap",
+     "multiple windows"
+    ]
+   },
+   "square-3-stack-3d": {
+    "category": "files",
+    "tags": [
+     "layers",
+     "layer panel",
+     "isometric",
+     "depth",
+     "map layers",
+     "overlay"
+    ]
+   },
+   "squares-2x2": {
+    "category": "navigation",
+    "tags": [
+     "grid",
+     "grid view",
+     "apps",
+     "app launcher",
+     "dashboard",
+     "widgets"
+    ]
+   },
+   "squares-plus": {
+    "category": "navigation",
+    "tags": [
+     "add widget",
+     "add app",
+     "add tile",
+     "new widget",
+     "customize dashboard"
+    ]
+   },
+   "star": {
+    "category": "objects",
+    "tags": [
+     "favorite",
+     "rating",
+     "featured",
+     "rate",
+     "review",
+     "best"
+    ]
+   },
+   "stop": {
+    "category": "media",
+    "tags": [
+     "end",
+     "halt",
+     "stop recording",
+     "media control",
+     "finish"
+    ]
+   },
+   "stop-circle": {
+    "category": "media",
+    "tags": [
+     "end",
+     "halt",
+     "stop button",
+     "stop recording",
+     "finish"
+    ]
+   },
+   "strikethrough": {
+    "category": "editing",
+    "tags": [
+     "cross out",
+     "line through",
+     "strike",
+     "text formatting",
+     "deleted text",
+     "done item"
+    ]
+   },
+   "sun": {
+    "category": "objects",
+    "tags": [
+     "light mode",
+     "daytime",
+     "bright",
+     "brightness",
+     "sunny"
+    ]
+   },
+   "swatch": {
+    "category": "editing",
+    "tags": [
+     "color palette",
+     "theme colors",
+     "colors",
+     "color picker",
+     "appearance",
+     "theme"
+    ]
+   },
+   "table-cells": {
+    "category": "charts",
+    "tags": [
+     "spreadsheet",
+     "grid",
+     "rows and columns",
+     "worksheet",
+     "excel",
+     "data table"
+    ]
+   },
+   "tag": {
+    "category": "commerce",
+    "tags": [
+     "label",
+     "price",
+     "category",
+     "discount",
+     "product",
+     "sale"
+    ]
+   },
+   "ticket": {
+    "category": "commerce",
+    "tags": [
+     "voucher",
+     "coupon",
+     "pass",
+     "admission",
+     "event entry"
+    ]
+   },
+   "trash": {
+    "category": "actions",
+    "tags": [
+     "delete",
+     "remove",
+     "discard",
+     "bin",
+     "garbage"
+    ]
+   },
+   "trophy": {
+    "category": "objects",
+    "tags": [
+     "award",
+     "achievement",
+     "winner",
+     "prize",
+     "champion"
+    ]
+   },
+   "truck": {
+    "category": "commerce",
+    "tags": [
+     "delivery",
+     "shipping",
+     "logistics",
+     "transport",
+     "freight"
+    ]
+   },
+   "tv": {
+    "category": "media",
+    "tags": [
+     "television",
+     "screen",
+     "broadcast",
+     "monitor",
+     "entertainment"
+    ]
+   },
+   "underline": {
+    "category": "editing",
+    "tags": [
+     "text formatting",
+     "emphasis",
+     "font style",
+     "underscore",
+     "format text"
+    ]
+   },
+   "user": {
+    "category": "people",
+    "tags": [
+     "profile",
+     "account",
+     "person",
+     "contact",
+     "member",
+     "avatar"
+    ]
+   },
+   "user-circle": {
+    "category": "people",
+    "tags": [
+     "profile",
+     "account",
+     "avatar",
+     "person",
+     "my account",
+     "profile picture"
+    ]
+   },
+   "user-group": {
+    "category": "people",
+    "tags": [
+     "team",
+     "community",
+     "members",
+     "people",
+     "friends",
+     "group chat"
+    ]
+   },
+   "user-minus": {
+    "category": "people",
+    "tags": [
+     "remove person",
+     "unfollow",
+     "remove member",
+     "remove contact",
+     "remove friend",
+     "kick"
+    ]
+   },
+   "user-plus": {
+    "category": "people",
+    "tags": [
+     "add person",
+     "invite",
+     "follow",
+     "add member",
+     "add friend",
+     "sign up"
+    ]
+   },
+   "users": {
+    "category": "people",
+    "tags": [
+     "team",
+     "group",
+     "community",
+     "people",
+     "members"
+    ]
+   },
+   "variable": {
+    "category": "development",
+    "tags": [
+     "function",
+     "formula",
+     "parameter",
+     "math expression",
+     "code"
+    ]
+   },
+   "video-camera": {
+    "category": "media",
+    "tags": [
+     "camcorder",
+     "webcam",
+     "video call",
+     "record video",
+     "filming",
+     "movie"
+    ]
+   },
+   "video-camera-slash": {
+    "category": "media",
+    "tags": [
+     "camera off",
+     "mute webcam",
+     "turn off video",
+     "video off",
+     "disable camera"
+    ]
+   },
+   "view-columns": {
+    "category": "navigation",
+    "tags": [
+     "split screen",
+     "kanban",
+     "three columns",
+     "panel layout",
+     "side panels",
+     "board"
+    ]
+   },
+   "viewfinder-circle": {
+    "category": "media",
+    "tags": [
+     "focus",
+     "scan",
+     "target",
+     "aim",
+     "camera focus",
+     "scanner"
+    ]
+   },
+   "wallet": {
+    "category": "commerce",
+    "tags": [
+     "payment method",
+     "money",
+     "finance",
+     "purse",
+     "cards",
+     "balance"
+    ]
+   },
+   "wifi": {
+    "category": "devices",
+    "tags": [
+     "wireless",
+     "internet",
+     "network",
+     "connection",
+     "hotspot",
+     "wlan"
+    ]
+   },
+   "window": {
+    "category": "devices",
+    "tags": [
+     "browser",
+     "web page",
+     "application",
+     "desktop app",
+     "screen",
+     "browser window"
+    ]
+   },
+   "wrench": {
+    "category": "actions",
+    "tags": [
+     "tools",
+     "repair",
+     "fix",
+     "maintenance",
+     "build"
+    ]
+   },
+   "wrench-screwdriver": {
+    "category": "actions",
+    "tags": [
+     "tools",
+     "repair",
+     "settings",
+     "maintenance",
+     "toolbox",
+     "service"
+    ]
+   },
+   "x-circle": {
+    "category": "actions",
+    "tags": [
+     "close",
+     "cancel",
+     "remove",
+     "dismiss",
+     "error",
+     "failed"
+    ]
+   },
+   "x-mark": {
+    "category": "actions",
+    "tags": [
+     "close",
+     "cancel",
+     "dismiss",
+     "exit",
+     "remove"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lucide",
+  "displayName": "Lucide",
+  "source": {
+    "type": "npm",
+    "package": "lucide-static",
+    "version": "1.84.0",
+    "tarball": "https://registry.npmjs.org/lucide-static/-/lucide-static-1.84.0.tgz",
+    "integrity": "sha512-nr7xSL04HGusrhcIsFeUrPN0uGQ0ZJFx3oTBZStMBSjszS0xOtI/sl1YrRH3iQ1MDPo+yrJZlAmk2u+4P3WvIQ=="
+  },
+  "metadataSource": {
+    "repository": "https://github.com/lucide-icons/lucide",
+    "ref": "1.84.0"
+  },
+  "viewBox": 24,
+  "docExample": "map-pin",
+  "defaultStrokeWidth": 2,
+  "styles": [
+    {
+      "id": "regular",
+      "kind": "stroke",
+      "duotone": false
+    }
+  ],
+  "looks": { "outline": { "style": "regular" } },
+  "license": {
+    "attribution": "none",
+    "artwork": "ISC",
+    "artworkAuthor": "Lucide Icons and Contributors",
+    "artworkUrl": "https://lucide.dev",
+    "upstream": "https://github.com/lucide-icons/lucide",
+    "textFile": "LICENSE",
+    "additional": [
+      {
+        "spdx": "MIT",
+        "scope": "The icons derived from the Feather project",
+        "copyright": "Copyright (c) 2013-present Cole Bemis"
+      }
+    ],
+    "changes": [
+      "Changes made: the SVG sources were converted mechanically to platform formats.",
+      "Inherited paint attributes were resolved, <line>, <polyline> and <polygon> elements",
+      "were rewritten as paths with the same outline, and the files upstream keeps only as",
+      "aliases of renamed icons were not shipped (their names remain searchable)."
+    ]
+  }
+}

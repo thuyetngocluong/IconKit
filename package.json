@@ -1,0 +1,44 @@
+{
+  "name": "icons-monorepo",
+  "private": true,
+  "description": "IconKit: seven open-source icon sets as native icon libraries for iOS/macOS, Android and the web, plus an AI agent skill, generated from pinned upstream packages.",
+  "license": "MIT",
+  "author": "Zoro4rk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thuyetngocluong/IconKit.git"
+  },
+  "homepage": "https://github.com/thuyetngocluong/IconKit#readme",
+  "bugs": {
+    "url": "https://github.com/thuyetngocluong/IconKit/issues"
+  },
+  "type": "module",
+  "packageManager": "pnpm@12.21.0",
+  "scripts": {
+    "gen": "node tools/cli.mjs gen",
+    "gen:apple": "node tools/cli.mjs gen --only apple",
+    "gen:android": "node tools/cli.mjs gen --only android",
+    "gen:web": "node tools/cli.mjs gen --only web",
+    "gen:skill": "node tools/cli.mjs gen --only skill",
+    "check": "node tools/cli.mjs check",
+    "test": "node --test \"tools/test/*.test.mjs\""
+  },
+  "devDependencies": {
+    "@iconkit/icons-bootstrap": "workspace:*",
+    "@iconkit/icons-heroicons": "workspace:*",
+    "@iconkit/icons-lucide": "workspace:*",
+    "@iconkit/icons-material": "workspace:*",
+    "@iconkit/icons-phosphor": "workspace:*",
+    "@iconkit/icons-solar": "workspace:*",
+    "@iconkit/icons-tabler": "workspace:*",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "path-bool": "^1.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "svgo": "^3.3.2",
+    "typescript": "^7.0.2"
+  }
+}

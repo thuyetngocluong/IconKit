@@ -1,0 +1,401 @@
+{
+  "_comment": "Words with two or more meanings among the action and status vocabulary, shared by every pack. The key is the word the engine reads as ambiguous; `words` are its spellings (diacritic-stripped, in any language). Each sense: `say` = what to search for that meaning, `key` = the intent key of synonyms.json whose preferred list (per pack, [] where the pack has none) answers it, `cues` = the words (stripped) that make a query mean it. The FIRST sense is the default when the word comes with other words that name no sense (\"report comment\" is report abuse). A bare word answers every sense and says it has several meanings. The next pack has to answer every sense key in preferred/<pack>.json (a list or []): generation checks the keys, a test checks every pack.",
+  "report": {
+    "words": [
+      "report",
+      "bao cao"
+    ],
+    "senses": [
+      {
+        "say": "report abuse",
+        "key": "report abuse"
+      },
+      {
+        "say": "report document",
+        "key": "report document",
+        "cues": [
+          "document",
+          "doc",
+          "pdf",
+          "sales",
+          "monthly",
+          "weekly",
+          "daily",
+          "annual",
+          "yearly",
+          "summary",
+          "chart",
+          "data",
+          "revenue",
+          "analytics",
+          "statistics",
+          "tai lieu",
+          "doanh thu",
+          "thang",
+          "tuan",
+          "nam",
+          "thong ke",
+          "tai chinh"
+        ]
+      }
+    ]
+  },
+  "block": {
+    "words": [
+      "block"
+    ],
+    "senses": [
+      {
+        "say": "block user",
+        "key": "block user"
+      },
+      {
+        "say": "building block",
+        "key": "building block",
+        "cues": [
+          "element",
+          "layout",
+          "code",
+          "content",
+          "quote",
+          "building",
+          "toy",
+          "lego",
+          "cube",
+          "design",
+          "editor",
+          "khoi",
+          "noi dung",
+          "thanh phan"
+        ]
+      }
+    ]
+  },
+  "pin": {
+    "words": [
+      "pin"
+    ],
+    "senses": [
+      {
+        "say": "pin message",
+        "key": "pin message"
+      },
+      {
+        "say": "map pin",
+        "key": "map pin",
+        "cues": [
+          "map",
+          "location",
+          "place",
+          "address",
+          "marker",
+          "gps",
+          "ban do",
+          "vi tri",
+          "dia chi",
+          "dinh vi"
+        ]
+      },
+      {
+        "say": "pin điện thoại",
+        "key": "pin dien",
+        "cues": [
+          "dien thoai",
+          "phone",
+          "battery",
+          "sac",
+          "yeu",
+          "day",
+          "dung luong",
+          "charge",
+          "charging",
+          "low"
+        ]
+      }
+    ]
+  },
+  "record": {
+    "words": [
+      "record"
+    ],
+    "senses": [
+      {
+        "say": "record audio",
+        "key": "record audio"
+      },
+      {
+        "say": "vinyl record",
+        "key": "vinyl record",
+        "cues": [
+          "vinyl",
+          "music",
+          "album",
+          "disc",
+          "disk",
+          "dia",
+          "nhac",
+          "turntable",
+          "player"
+        ]
+      }
+    ]
+  },
+  "note": {
+    "words": [
+      "note"
+    ],
+    "senses": [
+      {
+        "say": "text note",
+        "key": "text note",
+        "cues": [
+          "text",
+          "memo",
+          "sticky",
+          "write",
+          "writing",
+          "ghi chu"
+        ]
+      },
+      {
+        "say": "music note",
+        "key": "music note",
+        "cues": [
+          "music",
+          "song",
+          "audio",
+          "sound",
+          "melody",
+          "musical",
+          "nhac",
+          "am nhac",
+          "bai hat"
+        ]
+      }
+    ]
+  },
+  "hr": {
+    "words": [
+      "hr"
+    ],
+    "senses": [
+      {
+        "say": "horizontal rule",
+        "key": "horizontal rule"
+      },
+      {
+        "say": "human resources",
+        "key": "human resources",
+        "cues": [
+          "department",
+          "employee",
+          "employees",
+          "staff",
+          "people",
+          "recruit",
+          "recruiting",
+          "hiring",
+          "payroll",
+          "manager",
+          "nhan su",
+          "nhan vien",
+          "tuyen dung",
+          "phong",
+          "bo phan"
+        ]
+      }
+    ]
+  },
+  "like": {
+    "words": [
+      "like",
+      "thich"
+    ],
+    "senses": [
+      {
+        "say": "like heart",
+        "key": "like heart"
+      },
+      {
+        "say": "thumbs up",
+        "key": "thumbs up",
+        "cues": [
+          "thumb",
+          "thumbs",
+          "up",
+          "ngon",
+          "cai",
+          "gesture",
+          "hand",
+          "dislike"
+        ]
+      }
+    ]
+  },
+  "hail": {
+    "words": [
+      "hail"
+    ],
+    "senses": [
+      {
+        "say": "hail storm",
+        "key": "hail storm"
+      },
+      {
+        "say": "hail a taxi",
+        "key": "hail taxi",
+        "cues": [
+          "taxi",
+          "cab",
+          "ride",
+          "uber",
+          "grab",
+          "xe",
+          "goi xe",
+          "be",
+          "xe om"
+        ]
+      }
+    ]
+  },
+  "album": {
+    "words": [
+      "album"
+    ],
+    "senses": [
+      {
+        "say": "photo album",
+        "key": "photo album"
+      },
+      {
+        "say": "music album",
+        "key": "vinyl record",
+        "cues": [
+          "music",
+          "song",
+          "artist",
+          "band",
+          "cd",
+          "vinyl",
+          "disc",
+          "record",
+          "nhac",
+          "bai hat",
+          "ca si",
+          "dia"
+        ]
+      }
+    ]
+  },
+  "blind": {
+    "words": [
+      "blind"
+    ],
+    "senses": [
+      {
+        "say": "window blind",
+        "key": "window blind",
+        "cues": [
+          "window",
+          "windows",
+          "curtain",
+          "curtains",
+          "shade",
+          "shades",
+          "shutter",
+          "shutters",
+          "rem",
+          "cua so",
+          "room",
+          "home",
+          "house"
+        ]
+      },
+      {
+        "say": "blind person",
+        "key": "blind person",
+        "cues": [
+          "person",
+          "people",
+          "man",
+          "woman",
+          "cane",
+          "accessibility",
+          "accessible",
+          "disability",
+          "disabled",
+          "nguoi",
+          "khiem thi",
+          "gay",
+          "walking"
+        ]
+      }
+    ]
+  },
+  "_seeAlso": {
+    "save": {
+      "words": [
+        "save",
+        "luu"
+      ],
+      "savedState": true,
+      "also": [
+        {
+          "meaning": "save for later",
+          "say": "bookmark",
+          "key": "luu dau trang",
+          "cues": [
+            "later",
+            "xem sau",
+            "doc sau",
+            "read later",
+            "wishlist"
+          ]
+        }
+      ]
+    },
+    "theo doi": {
+      "words": [
+        "theo doi"
+      ],
+      "also": [
+        {
+          "meaning": "track an order or a delivery",
+          "say": "tracking",
+          "key": "tracking",
+          "cues": [
+            "don hang",
+            "van chuyen",
+            "giao hang",
+            "order",
+            "delivery",
+            "shipment",
+            "shipping",
+            "parcel",
+            "kien hang",
+            "buu kien"
+          ]
+        }
+      ]
+    },
+    "post": {
+      "words": [
+        "post"
+      ],
+      "also": [
+        {
+          "meaning": "a post as content in a feed",
+          "say": "bai viet",
+          "key": "bai viet",
+          "cues": [
+            "feed",
+            "content",
+            "article",
+            "blog",
+            "news"
+          ]
+        }
+      ]
+    }
+  }
+}
