@@ -109,14 +109,16 @@ Each style is a separate entry point; styles you never import are never loaded.
 
 What a consumer downloads for a whole style (all 1512 icons), by style:
 
-| Style | Data | Data gzip | Sprite | Sprite gzip |
-|---|---|---|---|---|
-| `thin` | 781 KB | 200 KB | 812 KB | 200 KB |
-| `light` | 782 KB | 202 KB | 813 KB | 203 KB |
-| `regular` | 740 KB | 190 KB | 772 KB | 190 KB |
-| `bold` | 733 KB | 190 KB | 764 KB | 190 KB |
-| `fill` | 659 KB | 163 KB | 690 KB | 164 KB |
-| `duotone` | 1070 KB | 233 KB | 1095 KB | 233 KB |
+| Style | Data | Sprite |
+|---|---|---|
+| `thin` | 781 KB | 812 KB |
+| `light` | 782 KB | 813 KB |
+| `regular` | 740 KB | 772 KB |
+| `bold` | 733 KB | 764 KB |
+| `fill` | 659 KB | 690 KB |
+| `duotone` | 1070 KB | 1095 KB |
+
+Sizes are uncompressed. The gzip size is not recorded here because it depends on the zlib build (it differs by a percent or two between machines); `node tools/cli.mjs gen --only web` prints it for the machine it runs on.
 
 The whole package is 27255 files, 19 MB unpacked (every icon exists as data, as a React module and as an SVG file; sprites add one file per style).
 Path data is kept exactly as drawn upstream (it is already compact), so nothing is rewritten. In practice you import single icons and pay about 0.4-0.7 KB each.

@@ -45,7 +45,7 @@ You need Node 22 or newer and pnpm (the repository pins `pnpm@12.21.0` in `packa
 
 ### iOS / macOS (SwiftPM)
 
-Requirements: Swift 5.9 or newer, iOS 15 or macOS 12 as the minimum deployment target.
+Requirements: Swift 5.9 or newer, iOS 15 or macOS 12 as the minimum deployment target. Build the app with Xcode or `xcodebuild`, which compile the asset catalogs the icons live in; the plain `swift build` command line does that only with a recent toolchain (see [Building from source](#building-from-source)).
 
 **Install.** Add the package and link only the products you use. In Xcode: File > Add Package Dependencies, paste `https://github.com/thuyetngocluong/IconKit.git`. In a `Package.swift`:
 
@@ -576,10 +576,13 @@ For example `ICONKIT_WEB_CONSUMER=1 node --test tools/test/web.test.mjs`. Every 
 **Platform builds.**
 
 ```sh
-swift build && swift test                     # Apple; apple/Sources is committed, no gen needed
+swift build && swift test                     # Apple; apple/Sources is committed, no gen needed (Swift 6.4 / Xcode 27.2, see below)
+xcodebuild test -scheme IconKit-Package -destination 'platform=macOS'   # the same tests with any Xcode
 cd android && ./gradlew buildLibraries        # Android; run `node tools/cli.mjs gen --only android` first
 cd web/icons-lucide && npm pack --dry-run     # what a web package would publish
 ```
+
+The icons live in asset catalogs. Xcode and `xcodebuild` compile them with every Xcode version. The `swift build` command line compiles them only with a recent toolchain (verified with Swift 6.4 / Xcode 27.2); with the Xcode on GitHub's `macos-26` runner image it copies the catalogs uncompiled, the build still succeeds, and no icon resolves at run time. CI therefore runs the `xcodebuild` line.
 
 **What is committed and what is generated.** Hand-written: `tools/`, `packs/*/pack.json`, `icons.config.json`, the samples' own sources, the Gradle build logic, this documentation. Vendored (committed, but not written by this project): `packs/*/metadata.json`, upstream categories/tags/rename history refreshed by a `tools/packs/refresh-*.mjs` script; `packs/material/metadata.json` specifically is Google's fonts-metadata response, kept so generation is reproducible, and it is not covered by this repository's MIT licence (see [Licences, attribution and trademarks](#licences-attribution-and-trademarks)). Generated and committed (never edit by hand; change `tools/` and run `gen`): `apple/Sources`, `Package.swift`, `NOTICE`, `skills/icon-kit/**`, `web/*/package.json`, `web/*/README.md`, `web/*/LICENSE` and `web/*/NOTICE`, the per-module `build.gradle.kts`, and the sample catalogs. Generated and git-ignored: `web/*/dist`, `android/*/src/main/res/drawable`, the Android generated Kotlin and per-module `META-INF`, `.cache/`, build folders. Generated trees are marked in `.gitattributes`.
 

@@ -45,7 +45,7 @@ node --test "tools/test/*.test.mjs"   # the full suite (about 15 minutes); 0 fai
 Platform builds, only for the platform you touched:
 
 ```sh
-swift build && swift test                        # Apple
+swift build && swift test                        # Apple (Swift 6.4 / Xcode 27.2; with an older Xcode: xcodebuild test -scheme IconKit-Package -destination 'platform=macOS')
 cd android && ./gradlew buildLibraries           # Android (see android/README.md for the rest)
 cd web/icons-lucide && npm pack --dry-run        # Web package contents
 ```

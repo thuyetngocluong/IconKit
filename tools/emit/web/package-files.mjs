@@ -131,7 +131,8 @@ function buildMultiStyleReadme({ install, config, pack, fillOnly = false, identi
     return lo === hi ? `${lo} MB` : `${lo}-${hi} MB`
   })()
   const sizeRows = styles
-    .map((s) => `| \`${s}\` | ${kb(sizes[s].data)} | ${kb(sizes[s].dataGzip)} | ${kb(sizes[s].sprite)} | ${kb(sizes[s].spriteGzip)} |`)
+    // No gzip column: the committed README must be the same on every machine, and gzip output depends on the zlib build (web.mjs logs it instead).
+    .map((s) => `| \`${s}\` | ${kb(sizes[s].data)} | ${kb(sizes[s].sprite)} |`)
     .join('\n')
   const saved = (((rawPathBytes - minPathBytes) / rawPathBytes) * 100).toFixed(0)
   return `<!-- ${GENERATED} -->
@@ -238,9 +239,11 @@ Each style is a separate entry point; styles you never import are never loaded.
 
 What a consumer downloads for a whole style (${partial.length ? styles.map((x) => `\`${x}\` ${fmt(perStyle(x))} icons`).join(', ') : `all ${count} icons`}), by style:
 
-| Style | Data | Data gzip | Sprite | Sprite gzip |
-|---|---|---|---|---|
+| Style | Data | Sprite |
+|---|---|---|
 ${sizeRows}
+
+Sizes are uncompressed. The gzip size is not recorded here because it depends on the zlib build (it differs by a percent or two between machines); \`node tools/cli.mjs gen --only web\` prints it for the machine it runs on.
 
 The whole package is ${distFiles} files, ${(distBytes / 1048576).toFixed(0)} MB unpacked (every icon exists as data, as a React module and as an SVG file${partial.length ? ' in each style that has it' : ''}; sprites add one file per style).
 ${minify ? `Path data is minified without changing a single coordinate (relative commands, H/V and smooth-curve shorthands, no redundant separators),
@@ -398,9 +401,11 @@ A tool that ignores \`sideEffects\` has to include the whole barrel (${mb} of ic
 
 What a consumer downloads for the whole pack (all ${count} icons):
 
-| Data | Data gzip | Sprite | Sprite gzip |
-|---|---|---|---|
-| ${kb(sizes[style].data)} | ${kb(sizes[style].dataGzip)} | ${kb(sizes[style].sprite)} | ${kb(sizes[style].spriteGzip)} |
+| Data | Sprite |
+|---|---|
+| ${kb(sizes[style].data)} | ${kb(sizes[style].sprite)} |
+
+Sizes are uncompressed. The gzip size is not recorded here because it depends on the zlib build (it differs by a percent or two between machines); \`node tools/cli.mjs gen --only web\` prints it for the machine it runs on.
 
 The whole package is ${distFiles} files, ${(distBytes / 1048576).toFixed(0)} MB unpacked (every icon exists as data, as a React module and as an SVG file; the sprite is one more file).
 ${fillOnly && !minify ? 'Path data is kept exactly as drawn upstream (it is already compact), so nothing is rewritten.' : `Path data is minified without changing a single coordinate (relative commands, H/V and smooth-curve shorthands, no redundant separators),

@@ -100,9 +100,11 @@ A tool that ignores `sideEffects` has to include the whole barrel (1.1 MB of ico
 
 What a consumer downloads for the whole pack (all 2078 icons):
 
-| Data | Data gzip | Sprite | Sprite gzip |
-|---|---|---|---|
-| 1093 KB | 219 KB | 1145 KB | 220 KB |
+| Data | Sprite |
+|---|---|
+| 1093 KB | 1145 KB |
+
+Sizes are uncompressed. The gzip size is not recorded here because it depends on the zlib build (it differs by a percent or two between machines); `node tools/cli.mjs gen --only web` prints it for the machine it runs on.
 
 The whole package is 6248 files, 5 MB unpacked (every icon exists as data, as a React module and as an SVG file; the sprite is one more file).
 Path data is kept exactly as drawn upstream (it is already compact), so nothing is rewritten. In practice you import single icons and pay about 0.4 KB each.

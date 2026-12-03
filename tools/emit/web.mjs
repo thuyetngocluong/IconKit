@@ -289,6 +289,8 @@ async function emitPack(ctx, pack) {
 
   ctx.log(`${pkgName}: ${files.size} dist files (${names.length} icons, ${styles.map((style) => `${style} ${namesOf(style).length}`).join(', ')})`)
   ctx.log(`${pkgName}: dist written ${result.written}, unchanged ${result.unchanged}, removed ${result.removed}; LICENSE ${licenseChanged ? 'written' : 'unchanged'}, NOTICE ${noticeChanged ? 'written' : 'unchanged'}; package.json ${pkgChanged ? 'written' : 'unchanged'}, README.md ${readmeChanged ? 'written' : 'unchanged'}`)
+  // Gzip sizes are logged, not written into the README: the output of gzip depends on the zlib build, and committed files must not.
+  ctx.log(`${pkgName}: gzip on this machine: ${styles.map((style) => `${style} data ${Math.round(sizes[style].dataGzip / 1024)} KB, sprite ${Math.round(sizes[style].spriteGzip / 1024)} KB`).join('; ')}`)
   ctx.log(`${pkgName}: path data ${raw} -> ${min} bytes (${minify ? `${((1 - min / raw) * 100).toFixed(1)}% smaller, lossless` : 'kept verbatim, already compact'}) in ${((performance.now() - started) / 1000).toFixed(1)}s`)
 }
 
