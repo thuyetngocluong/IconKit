@@ -42,6 +42,8 @@ node --test "tools/test/*.test.mjs"   # the full suite (about 15 minutes); 0 fai
 
 `gen --pack <id> --only <apple|android|web|skill>` limits a run while you iterate; run the full commands before you push. Commit the regenerated output together with the change that caused it.
 
+The preview pictures at the top of the README (`docs/preview-light.svg`, `docs/preview-dark.svg`) are drawn by `node tools/readme-preview.mjs`. Run it again and commit the result when a pack, an icon count or a style changes.
+
 Platform builds, only for the platform you touched:
 
 ```sh

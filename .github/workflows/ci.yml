@@ -76,8 +76,8 @@ jobs:
       - run: node tools/cli.mjs lint-search
 
   # The default test suite (`pnpm test`), split over several runners. One test file can take
-  # 6 to 7 GB of memory on Linux (web, android), so the files of a shard run one at a time
-  # (--test-concurrency=1) and the heavy files get a runner each. Locally `pnpm test` runs them all at once.
+  # several GB of memory on Linux (web.test.mjs: close to 7 GB), so the files of a shard run one at a
+  # time (--test-concurrency=1) and the heavy files get a runner each. Locally `pnpm test` runs them all at once.
   # Opt-in consumer builds (ICONKIT_SWIFT, ICONKIT_ANDROID_CONSUMER, ICONKIT_WEB_CONSUMER) stay off here.
   test:
     name: test (${{ matrix.name }})
@@ -87,13 +87,15 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - name: ir
+            files: tools/test/ir.test.mjs
           - name: web
             files: tools/test/web.test.mjs
           - name: android, apple, foundation
             files: tools/test/android.test.mjs tools/test/apple.test.mjs tools/test/foundation.test.mjs
           - name: skill
             files: tools/test/skill.test.mjs
-          # Every other test file except ir.test.mjs (see test-ir): a new test file lands here by itself.
+          # Every other test file: a new test file lands here by itself.
           - name: search and the rest
             files: ''
     steps:
@@ -122,32 +124,6 @@ jobs:
           fi
           echo "test files: $FILES"
           node --test --test-concurrency=1 $FILES
-
-  # tools/test/ir.test.mjs parses and renders every icon of every pack and needs more memory than the
-  # 7 GB runner of a private repository has (the runner is shut down). Public repositories get 16 GB
-  # runners, so this job runs there and is skipped in a private copy.
-  test-ir:
-    name: test (ir)
-    if: ${{ !github.event.repository.private }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v7
-        with:
-          node-version: 22
-          cache: pnpm
-      - name: Cache icon-set tarballs
-        uses: actions/cache@v6
-        with:
-          path: .cache
-          key: packs-${{ hashFiles('packs/*/pack.json') }}
-          restore-keys: packs-
-      - run: pnpm install --frozen-lockfile
-      # The tests read the generated Android and web output, which is not committed.
-      - run: node tools/cli.mjs gen
-      - run: node --test --test-concurrency=1 tools/test/ir.test.mjs
 
   swift:
     name: swift

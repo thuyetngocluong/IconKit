@@ -1170,25 +1170,25 @@ test('lucide react: ordinary icons call no hook at all', async () => {
 
 test('lucide parity: toSvg of every icon renders like the upstream SVG (all 2151, 0 differing pixels)', async () => {
   const data = await lBarrel()
-  const result = compareToUpstream(lucide, (_ir, name) => resolveVars(ltoSvg(data[lcamel(name)])), { size: 64, tolerance: 8 })
+  const result = await compareToUpstream(lucide, (_ir, name) => resolveVars(ltoSvg(data[lcamel(name)])), { size: 64, tolerance: 8 })
   assert.equal(result.checked, LN)
   assert.equal(result.masked, 0)
   assert.deepEqual(result.worst.slice(0, 5), [])
 })
 
-test('lucide parity: standalone svg files render like the upstream SVG', () => {
-  const result = compareToUpstream(lucide, (_ir, name) => fs.readFileSync(path.join(lucideDist, 'svg', `${name}.svg`), 'utf8'), { size: 64, tolerance: 8 })
+test('lucide parity: standalone svg files render like the upstream SVG', async () => {
+  const result = await compareToUpstream(lucide, (_ir, name) => fs.readFileSync(path.join(lucideDist, 'svg', `${name}.svg`), 'utf8'), { size: 64, tolerance: 8 })
   assert.equal(result.checked, LN)
   assert.deepEqual(result.worst.slice(0, 5), [])
 })
 
-test('lucide parity: every sprite symbol, unwrapped to a standalone svg, renders like the upstream SVG', () => {
+test('lucide parity: every sprite symbol, unwrapped to a standalone svg, renders like the upstream SVG', async () => {
   const sprite = fs.readFileSync(path.join(lucideDist, 'sprite.svg'), 'utf8')
   const symbols = [...sprite.matchAll(/<symbol id="([^"]+)" viewBox="([^"]+)" fill="none"( style="[^"]*")?>(.*?)<\/symbol>/g)]
   assert.equal(symbols.length, LN)
   const byName = new Map(symbols.map(([, id, viewBox, style_, inner], i) => [lucideNames[i], { id, viewBox, style_, inner }]))
   for (const [i, [, id]] of symbols.entries()) assert.equal(id, lidentifiers(lucideNames[i]).web.symbol)
-  const result = compareToUpstream(lucide, (_ir, name) => {
+  const result = await compareToUpstream(lucide, (_ir, name) => {
     const { viewBox, style_, inner } = byName.get(name)
     return resolveVars(`<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="${viewBox}" fill="none"${style_ ?? ''}>${inner}</svg>`)
   }, { size: 64, tolerance: 8 })
@@ -1626,15 +1626,15 @@ test('heroicons parity: toSvg of every icon renders like the upstream SVG at its
   const barrels = Object.fromEntries(await Promise.all(hStyles.map(async (s) => [s, await hBarrel(s)])))
   const produce = (_ir, name, style) => resolveVars(htoSvg(barrels[style][hWeb(name, style).data]))
   for (const size of [(style) => DESIGN[style], 64]) {
-    const result = compareToUpstream(hero, produce, { size, tolerance: 8 })
+    const result = await compareToUpstream(hero, produce, { size, tolerance: 8 })
     assert.equal(result.checked, HN * HS)
     assert.equal(result.masked, 0)
     assert.deepEqual(result.worst.slice(0, 5), [])
   }
 })
 
-test('heroicons parity: standalone svg files and sprite symbols render like the upstream SVG', () => {
-  const files = compareToUpstream(hero, (_ir, name, style) => fs.readFileSync(path.join(HDIST, 'svg', style, `${name}.svg`), 'utf8'), { size: (s) => DESIGN[s], tolerance: 8 })
+test('heroicons parity: standalone svg files and sprite symbols render like the upstream SVG', async () => {
+  const files = await compareToUpstream(hero, (_ir, name, style) => fs.readFileSync(path.join(HDIST, 'svg', style, `${name}.svg`), 'utf8'), { size: (s) => DESIGN[s], tolerance: 8 })
   assert.equal(files.checked, HN * HS)
   assert.deepEqual(files.worst.slice(0, 5), [])
   const symbols = {}
@@ -1650,7 +1650,7 @@ test('heroicons parity: standalone svg files and sprite symbols render like the 
     assert.equal(new Set(ids).size, HN, `${style}: one unique id per symbol (Heroicons has no clip paths)`)
     assert.ok(!/url\(#|<clipPath|<defs/.test(sprite), style)
   }
-  const sprites = compareToUpstream(hero, (_ir, name, style) => {
+  const sprites = await compareToUpstream(hero, (_ir, name, style) => {
     const { viewBox, style_, inner } = symbols[`${style}/${name}`]
     return resolveVars(`<svg xmlns="http://www.w3.org/2000/svg" width="${DESIGN[style]}" height="${DESIGN[style]}" viewBox="${viewBox}" fill="none"${style_ ?? ''}>${inner}</svg>`)
   }, { size: (s) => DESIGN[s], tolerance: 8 })
@@ -2002,15 +2002,15 @@ test('phosphor parity: toSvg of every icon renders like the upstream SVG at 24 a
   const barrels = Object.fromEntries(await Promise.all(pStyles.map(async (s) => [s, await pBarrel(s)])))
   const produce = (_ir, name, style) => resolveVars(ptoSvg(barrels[style][pWeb(name, style).data]))
   for (const size of [24, 96]) {
-    const result = compareToUpstream(phos, produce, { size, tolerance: 0 })
+    const result = await compareToUpstream(phos, produce, { size, tolerance: 0 })
     assert.equal(result.checked, PN * PS)
     assert.equal(result.masked, 0)
     assert.deepEqual(result.worst.slice(0, 5), [], `${size}px`)
   }
 })
 
-test('phosphor parity: standalone svg files and sprite symbols render like the upstream SVG', () => {
-  const files = compareToUpstream(phos, (_ir, name, style) => fs.readFileSync(path.join(PHDIST, 'svg', style, `${name}.svg`), 'utf8'), { size: 96, tolerance: 0 })
+test('phosphor parity: standalone svg files and sprite symbols render like the upstream SVG', async () => {
+  const files = await compareToUpstream(phos, (_ir, name, style) => fs.readFileSync(path.join(PHDIST, 'svg', style, `${name}.svg`), 'utf8'), { size: 96, tolerance: 0 })
   assert.equal(files.checked, PN * PS)
   assert.deepEqual(files.worst.slice(0, 5), [])
   const symbols = {}
@@ -2026,7 +2026,7 @@ test('phosphor parity: standalone svg files and sprite symbols render like the u
     assert.equal(new Set(ids).size, PN, `${style}: one unique id per symbol (no clip paths ship)`)
     assert.ok(!/url\(#|<clipPath|<defs/.test(sprite), style)
   }
-  const sprites = compareToUpstream(phos, (_ir, name, style) => {
+  const sprites = await compareToUpstream(phos, (_ir, name, style) => {
     const { viewBox, style_, inner } = symbols[`${style}/${name}`]
     return resolveVars(`<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="${viewBox}" fill="none"${style_ ?? ''}>${inner}</svg>`)
   }, { size: 96, tolerance: 0 })
@@ -2383,17 +2383,17 @@ test('bootstrap parity: toSvg of every icon renders like the upstream SVG at 16 
   const data = await bBarrel()
   const others = bnames.filter((n) => n !== 'opencollective')
   for (const px of [16, 64]) {
-    const result = compareToUpstream(bootstrap, (_ir, name) => resolveVars(btoSvg(data[bids(name).data])), { size: px, tolerance: 0, names: others })
+    const result = await compareToUpstream(bootstrap, (_ir, name) => resolveVars(btoSvg(data[bids(name).data])), { size: px, tolerance: 0, names: others })
     assert.equal(result.checked, BN - 1)
     assert.deepEqual(result.worst.slice(0, 5), [], `${px}px`)
-    const one = compareToUpstream(bootstrap, (_ir, name) => resolveVars(btoSvg(data[bids(name).data])), { size: px, tolerance: 1, names: ['opencollective'] })
+    const one = await compareToUpstream(bootstrap, (_ir, name) => resolveVars(btoSvg(data[bids(name).data])), { size: px, tolerance: 1, names: ['opencollective'] })
     assert.deepEqual([one.checked, one.worst], [1, []], `opencollective at ${px}px`)
   }
 })
 
-test('bootstrap parity: standalone svg files and sprite symbols render like the upstream SVG', () => {
+test('bootstrap parity: standalone svg files and sprite symbols render like the upstream SVG', async () => {
   const others = bnames.filter((n) => n !== 'opencollective')
-  const files = compareToUpstream(bootstrap, (_ir, name) => fs.readFileSync(path.join(BDIST, 'svg', `${name}.svg`), 'utf8'), { size: 64, tolerance: 0, names: others })
+  const files = await compareToUpstream(bootstrap, (_ir, name) => fs.readFileSync(path.join(BDIST, 'svg', `${name}.svg`), 'utf8'), { size: 64, tolerance: 0, names: others })
   assert.equal(files.checked, BN - 1)
   assert.deepEqual(files.worst.slice(0, 5), [])
   const sprite = fs.readFileSync(path.join(BDIST, 'sprite.svg'), 'utf8')
@@ -2401,7 +2401,7 @@ test('bootstrap parity: standalone svg files and sprite symbols render like the 
   assert.equal(symbols.length, BN)
   const byName = new Map(symbols.map(([, id, viewBox, style_, inner], i) => [bnames[i], { id, viewBox, style_, inner }]))
   for (const [i, [, id]] of symbols.entries()) assert.equal(id, bids(bnames[i]).symbol)
-  const result = compareToUpstream(bootstrap, (_ir, name) => {
+  const result = await compareToUpstream(bootstrap, (_ir, name) => {
     const { viewBox, style_, inner } = byName.get(name)
     return resolveVars(`<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="${viewBox}" fill="none"${style_ ?? ''}>${inner}</svg>`)
   }, { size: 64, tolerance: 0, names: others })
@@ -2842,15 +2842,15 @@ test('tabler parity: toSvg of every icon renders like the upstream SVG at 24 and
   const barrels = Object.fromEntries(await Promise.all(tStyles.map(async (s) => [s, await tBarrel(s)])))
   const produce = (_ir, name, style) => resolveVars(ttoSvg(barrels[style][tWeb(name, style).data]))
   for (const size of [24, 96]) {
-    const result = compareToUpstream(tab, produce, { size, tolerance: 0 })
+    const result = await compareToUpstream(tab, produce, { size, tolerance: 0 })
     assert.equal(result.checked, TN + TF)
     assert.equal(result.masked, 0)
     assert.deepEqual(result.worst.slice(0, 5), [], `${size}px`)
   }
 })
 
-test('tabler parity: standalone svg files and sprite symbols render like the upstream SVG', () => {
-  const files = compareToUpstream(tab, (_ir, name, style) => fs.readFileSync(path.join(TDIST, 'svg', style, `${name}.svg`), 'utf8'), { size: 96, tolerance: 0 })
+test('tabler parity: standalone svg files and sprite symbols render like the upstream SVG', async () => {
+  const files = await compareToUpstream(tab, (_ir, name, style) => fs.readFileSync(path.join(TDIST, 'svg', style, `${name}.svg`), 'utf8'), { size: 96, tolerance: 0 })
   assert.equal(files.checked, TN + TF)
   assert.deepEqual(files.worst.slice(0, 5), [])
   const symbols = {}
@@ -2866,7 +2866,7 @@ test('tabler parity: standalone svg files and sprite symbols render like the ups
     const ids = [...sprite.matchAll(/ id="([^"]+)"/g)].map((m) => m[1])
     assert.equal(new Set(ids).size, names.length, `${style}: one unique id per symbol (no clip paths ship)`)
   }
-  const sprites = compareToUpstream(tab, (_ir, name, style) => {
+  const sprites = await compareToUpstream(tab, (_ir, name, style) => {
     const { viewBox, style_, inner } = symbols[`${style}/${name}`]
     return resolveVars(`<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="${viewBox}" fill="none"${style_ ?? ''}>${inner}</svg>`)
   }, { size: 96, tolerance: 0 })

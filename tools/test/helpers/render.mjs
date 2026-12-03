@@ -29,6 +29,11 @@ export function renderPng(svgText, size = 64) {
   return resvg.render().asPng()
 }
 
+/** How many icons a comparison loop renders before it lets the event loop turn (see compareToUpstream). */
+export const YIELD_EVERY = 100
+/** Resolves on the next turn of the event loop, after pending native finalizers have run. */
+export const nextTurn = () => new Promise((resolve) => setImmediate(resolve))
+
 /** Number of pixels whose alpha differs by more than `tolerance` (0-255). */
 export function diffPixels(a, b, tolerance = 8) {
   if (a.length !== b.length) throw new Error(`diffPixels: size mismatch (${a.length} vs ${b.length})`)
@@ -71,9 +76,13 @@ export const hasMask = (pack, name, style) => pack.readSvg(name, style).includes
  * @param {(icon: object, name: string, style: string) => string} produce
  * @param {{ size?: number | ((styleId: string) => number), tolerance?: number, styles?: string[], names?: string[] }} [options]
  *   size: raster width in pixels, or a function of the style id (a pack whose styles draw on different grids compares each at its own size)
- * @returns {{ checked: number, masked: number, worst: {icon: string, diff: number}[] }} worst: icons with any differing pixel, largest first
+ * @returns {Promise<{ checked: number, masked: number, worst: {icon: string, diff: number}[] }>} worst: icons with any differing pixel, largest first
+ *
+ * Async on purpose: resvg frees the native memory of a render (the pixmap and the parsed tree) only when the event loop
+ * turns. A synchronous loop over a whole pack kept every render alive until the test returned (more than 10 GB for
+ * Material Symbols at 240 px, which stopped a 16 GB CI runner), so the loop yields every YIELD_EVERY icons.
  */
-export function compareToUpstream(pack, produce, options = {}) {
+export async function compareToUpstream(pack, produce, options = {}) {
   const worst = []
   let masked = 0
   let checked = 0
@@ -89,6 +98,7 @@ export function compareToUpstream(pack, produce, options = {}) {
       const diff = diffPixels(render(referenceSvg(pack, name, style.id), px), render(produce(pack.ir(name, style.id), name, style.id), px), options.tolerance)
       checked += 1
       if (diff > 0) worst.push({ icon: `${style.id}/${name}`, diff })
+      if (checked % YIELD_EVERY === 0) await nextTurn()
     }
   }
   worst.sort((a, b) => b.diff - a.diff)

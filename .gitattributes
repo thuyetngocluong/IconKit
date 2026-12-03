@@ -22,6 +22,7 @@ android/sample/src/gallery/kotlin/**/generated/** linguist-generated=true
 android/sample/src/gallery/assets/** linguist-generated=true
 samples/apple/IconGallery/SearchCatalog/** linguist-generated=true
 pnpm-lock.yaml linguist-generated=true
+docs/preview-*.svg linguist-generated=true
 
 # Vendored upstream data (refreshed by tools/packs/refresh-*.mjs, reviewed as a diff).
 packs/*/metadata.json linguist-vendored=true

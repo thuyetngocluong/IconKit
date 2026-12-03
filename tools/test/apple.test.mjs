@@ -84,7 +84,7 @@ for (const packId of config.packs) {
     }
   })
 
-  test(t('every SVG equals the IR serialization and renders like the upstream source'), () => {
+  test(t('every SVG equals the IR serialization and renders like the upstream source'), async () => {
     const options = { ...literalOptions(pack), mode: 'literal' }
     for (const style of pack.styles) {
       for (const name of pack.namesIn(style.id)) {
@@ -96,7 +96,7 @@ for (const packId of config.packs) {
     for (const style of pack.styles) {
       // every `sample`-th icon of the icons the style has (a partial style has fewer than the pack)
       const subset = pack.namesIn(style.id).filter((_, i) => i % expect.sample === 0)
-      const r = compareToUpstream(
+      const r = await compareToUpstream(
         pack,
         (icon, name, styleId) => readText(svgFile(pack.styles.find((x) => x.id === styleId), name)),
         { size: 48, tolerance: 16, names: subset, styles: [style.id] },

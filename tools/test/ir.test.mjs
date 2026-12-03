@@ -109,12 +109,12 @@ for (const pack of packs) {
     }
   })
 
-  test(`${pack.id}: IR renders identically to the upstream source`, () => {
+  test(`${pack.id}: IR renders identically to the upstream source`, async () => {
     // Reference: the upstream file with only its CSS-variable duotone marker
     // made static, which is what the IR's literal mode expresses (referenceSvg).
     // Icons with a mask are deliberately rendered differently (see ir.mjs: maskToClip) and have their own test.
     const options = literalOptions(pack)
-    const { worst, masked, checked } = compareToUpstream(pack, (icon) => irToSvg(icon, options))
+    const { worst, masked, checked } = await compareToUpstream(pack, (icon) => irToSvg(icon, options))
     assert.equal(checked + masked, pack.styles.reduce((n, style) => n + pack.countIn(style.id), 0))
     // The only tolerated differences are a handful of edge pixels on icons whose
     // upstream file wraps the artwork in a full-canvas clip path: the IR drops
@@ -148,11 +148,11 @@ for (const pack of packs) {
 const hero = packs.find((p) => p.id === 'heroicons')
 const SIDES = { outline: 24, solid: 24, mini: 20, micro: 16 }
 
-test('heroicons: all 316 x 4 icons render like the upstream file at each style\'s own size', () => {
+test('heroicons: all 316 x 4 icons render like the upstream file at each style\'s own size', async () => {
   assert.ok(hero, 'heroicons is a configured pack')
   const options = literalOptions(hero)
   for (const factor of [1, 4]) {
-    const { checked, masked, worst } = compareToUpstream(hero, (icon) => irToSvg(icon, options), { size: (style) => displaySize({ size: hero.viewBoxOf(style) }) * factor })
+    const { checked, masked, worst } = await compareToUpstream(hero, (icon) => irToSvg(icon, options), { size: (style) => displaySize({ size: hero.viewBoxOf(style) }) * factor })
     assert.equal(checked, 316 * 4)
     assert.equal(masked, 0)
     assert.deepEqual(worst, [], `${worst.length} icons differ at x${factor}: ${JSON.stringify(worst.slice(0, 10))}`)
@@ -193,11 +193,11 @@ test('heroicons: paint matches the style kind (outline strokes at 1.5, solid/min
 
 const phosphor = packs.find((p) => p.id === 'phosphor')
 
-test('phosphor: all 1512 x 6 icons render exactly like the upstream file, at the display size and at a larger one', () => {
+test('phosphor: all 1512 x 6 icons render exactly like the upstream file, at the display size and at a larger one', async () => {
   assert.ok(phosphor, 'phosphor is a configured pack')
   const options = literalOptions(phosphor)
   for (const px of [24, 96, 256]) {
-    const { checked, masked, worst } = compareToUpstream(phosphor, (icon) => irToSvg(icon, options), { size: px, tolerance: 0 })
+    const { checked, masked, worst } = await compareToUpstream(phosphor, (icon) => irToSvg(icon, options), { size: px, tolerance: 0 })
     assert.equal(checked, 1512 * 6)
     assert.equal(masked, 0)
     assert.deepEqual(worst, [], `${worst.length} icons differ at ${px}px: ${JSON.stringify(worst.slice(0, 10))}`)
@@ -288,11 +288,11 @@ test('phosphor: no shipped file of any weight carries an opacity outside the duo
 
 const tabler = packs.find((p) => p.id === 'tabler')
 
-test('tabler: all 5525 outline and 1056 filled icons render exactly like the upstream file, at the display size and at a larger one', () => {
+test('tabler: all 5525 outline and 1056 filled icons render exactly like the upstream file, at the display size and at a larger one', async () => {
   assert.ok(tabler, 'tabler is a configured pack')
   const options = literalOptions(tabler)
   for (const px of [24, 96]) {
-    const { checked, masked, worst } = compareToUpstream(tabler, (icon) => irToSvg(icon, options), { size: px, tolerance: 0 })
+    const { checked, masked, worst } = await compareToUpstream(tabler, (icon) => irToSvg(icon, options), { size: px, tolerance: 0 })
     assert.equal(checked, 5525 + 1056)
     assert.equal(masked, 0)
     assert.deepEqual(worst, [], `${worst.length} icons differ at ${px}px: ${JSON.stringify(worst.slice(0, 10))}`)
@@ -501,18 +501,18 @@ const BS = { pack: 'bootstrap', name: 'icon', style: 'regular', size: 16, displa
 const parseBs = (name, body, options = {}) =>
   parseIcon(`${BS_ROOT(name)}${body}</svg>`, { ...BS, name, normalizeShape: (shape) => bsNormalizeShape(shape, name), shapeOpacity: (v) => bsShapeOpacity(v, 'regular'), ...options })
 
-test('bootstrap: all 2078 icons render exactly like the upstream file at the design size 16 and at four times that', () => {
+test('bootstrap: all 2078 icons render exactly like the upstream file at the design size 16 and at four times that', async () => {
   assert.ok(bootstrap, 'bootstrap is a configured pack')
   const options = literalOptions(bootstrap)
   for (const px of [16, 64]) {
     // not one pixel differs, except opencollective: its fill-opacity=".4" is the IR's opacity="0.4", and the rasterizer rounds the two
     // alpha values one level apart (checked below with a tolerance of exactly one level, and not more)
     const others = bootstrap.names.filter((n) => n !== 'opencollective')
-    const { checked, masked, worst } = compareToUpstream(bootstrap, (icon) => irToSvg(icon, options), { size: px, tolerance: 0, names: others })
+    const { checked, masked, worst } = await compareToUpstream(bootstrap, (icon) => irToSvg(icon, options), { size: px, tolerance: 0, names: others })
     assert.equal(checked, 2077)
     assert.equal(masked, 0)
     assert.deepEqual(worst, [], `${worst.length} icons differ at ${px}px: ${JSON.stringify(worst.slice(0, 10))}`)
-    const one = compareToUpstream(bootstrap, (icon) => irToSvg(icon, options), { size: px, tolerance: 1, names: ['opencollective'] })
+    const one = await compareToUpstream(bootstrap, (icon) => irToSvg(icon, options), { size: px, tolerance: 1, names: ['opencollective'] })
     assert.deepEqual([one.checked, one.worst], [1, []], `opencollective at ${px}px`)
   }
 })
@@ -651,25 +651,25 @@ const MATERIAL_STYLES = ['outlined', 'outlined-fill', 'rounded', 'rounded-fill',
 
 // The whole set (3,945 x 6 = 23,670 icons, two renders each) is about 15 s for the two sizes on the development machine (measured 29 s for three
 // sizes while other work ran on the machine): it stays in the normal suite instead of being split out.
-test('material: all 3945 x 6 icons render exactly like the upstream file (black default fill, origin 0 -960), at the display size and at 10x', () => {
+test('material: all 3945 x 6 icons render exactly like the upstream file (black default fill, origin 0 -960), at the display size and at 10x', async () => {
   assert.ok(material, 'material is a configured pack')
   const options = literalOptions(material)
   for (const px of [24, 240]) {
-    const { checked, masked, worst } = compareToUpstream(material, (icon) => irToSvg(icon, options), { size: px, tolerance: 0 })
+    const { checked, masked, worst } = await compareToUpstream(material, (icon) => irToSvg(icon, options), { size: px, tolerance: 0 })
     assert.equal(checked, 3945 * 6)
     assert.equal(masked, 0)
     assert.deepEqual(worst, [], `${worst.length} icons differ at ${px}px: ${JSON.stringify(worst.slice(0, 10))}`)
   }
 })
 
-test('material: the render parity notices a wrong origin (the comparison is not blind to the viewBox)', () => {
+test('material: the render parity notices a wrong origin (the comparison is not blind to the viewBox)', async () => {
   const options = literalOptions(material)
   const wrongOrigin = (icon) => irToSvg(icon, options).replace('viewBox="0 -960 960 960"', 'viewBox="0 0 960 960"')
-  const { checked, worst } = compareToUpstream(material, (icon) => wrongOrigin(icon), { size: 48, tolerance: 0, names: ['home', 'settings', 'favorite'], styles: ['outlined', 'sharp-fill'] })
+  const { checked, worst } = await compareToUpstream(material, (icon) => wrongOrigin(icon), { size: 48, tolerance: 0, names: ['home', 'settings', 'favorite'], styles: ['outlined', 'sharp-fill'] })
   assert.equal(checked, 6)
   assert.equal(worst.length, 6, 'a viewBox that starts at 0 0 shifts the drawing out of the picture: every icon differs')
   const shifted = (icon) => irToSvg(icon, options).replace('viewBox="0 -960 960 960"', 'viewBox="0 -940 960 960"')
-  assert.equal(compareToUpstream(material, shifted, { size: 48, tolerance: 0, names: ['home'], styles: ['outlined'] }).worst.length, 1)
+  assert.equal((await compareToUpstream(material, shifted, { size: 48, tolerance: 0, names: ['home'], styles: ['outlined'] })).worst.length, 1)
 })
 
 test('material: every standalone SVG says viewBox="0 -960 960 960" and is shown at 24; the grid, the origin and the display size are three separate facts', () => {

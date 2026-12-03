@@ -868,7 +868,7 @@ test('lucide: every module carries the ISC text and the NOTICE under a path uniq
   assert.ok(notice.includes(verbatim), 'the LICENSE of lucide-static is inside the NOTICE, verbatim (indented)')
 })
 
-test('lucide: the gallery index and catalog are generated for the pack', () => {
+test('lucide: the gallery index and catalog are generated for the pack', async () => {
   const { indexDir, assetsDir } = sampleDirs(ROOT)
   const index = indexSource(indexDir, 'GalleryLucideIndex.kt')
   assert.ok(index.includes(`import ${L.drawableNamespace}.R\n`))
@@ -896,11 +896,11 @@ test('lucide: the gallery index and catalog are generated for the pack', () => {
 const LUCIDE_AA_ICONS = 20
 const LUCIDE_AA_PIXELS = 16
 
-function lucideParity(label, reconstruct, fileFor) {
+async function lucideParity(label, reconstruct, fileFor) {
   bothPaints = 0
   const options = literalOptions(lucide)
   const asPaths = []
-  const { checked, masked, worst } = compareToUpstream(
+  const { checked, masked, worst } = await compareToUpstream(
     lucide,
     (ir, name) => {
       const svg = reconstruct(fileFor(name))
@@ -919,12 +919,12 @@ function lucideParity(label, reconstruct, fileFor) {
   for (const w of worst) assert.ok(w.diff <= LUCIDE_AA_PIXELS, `${w.icon}: ${w.diff} pixels`)
 }
 
-test('lucide: VectorDrawables render like the IR and the upstream SVG (all 2151 icons)', () => {
-  lucideParity('VectorDrawable', vectorDrawableToSvg, (name) => read(path.join(L.drawableDir, `${identifiers(lucide, name).android.drawable}.xml`)))
+test('lucide: VectorDrawables render like the IR and the upstream SVG (all 2151 icons)', async () => {
+  await lucideParity('VectorDrawable', vectorDrawableToSvg, (name) => read(path.join(L.drawableDir, `${identifiers(lucide, name).android.drawable}.xml`)))
 })
 
-test('lucide: Compose files render like the IR and the upstream SVG (all 2151 icons)', () => {
-  lucideParity('Compose', composeToSvg, (name) => read(path.join(L.composeDir, `${lucideStems.get(name)}.kt`)))
+test('lucide: Compose files render like the IR and the upstream SVG (all 2151 icons)', async () => {
+  await lucideParity('Compose', composeToSvg, (name) => read(path.join(L.composeDir, `${lucideStems.get(name)}.kt`)))
 })
 
 test('lucide: stroke attributes and filled-and-stroked shapes reach both formats', () => {
@@ -1061,7 +1061,7 @@ test('heroicons: build scripts and licence files exist for every module (MIT, Ta
   assert.ok(notice.includes(verbatim), 'the LICENSE of the pinned heroicons package is inside the NOTICE, verbatim (indented)')
 })
 
-test('heroicons: the gallery index, packs list and catalog are generated for the pack', () => {
+test('heroicons: the gallery index, packs list and catalog are generated for the pack', async () => {
   const { indexDir, assetsDir } = sampleDirs(ROOT)
   for (const style of Object.keys(HSIZES)) {
     const index = indexSource(indexDir, `GalleryHeroicons${pascalCase(style)}Index.kt`)
@@ -1085,11 +1085,11 @@ test('heroicons: the gallery index, packs list and catalog are generated for the
   assert.ok(rows.find((r) => r.startsWith('arrow-left-end-on-rectangle\t')).includes('arrow-left-on-rectangle'))
 })
 
-function heroiconsParity(label, reconstruct, fileFor) {
+async function heroiconsParity(label, reconstruct, fileFor) {
   bothPaints = 0
   const options = literalOptions(heroicons)
   const asPaths = []
-  const { checked, masked, worst } = compareToUpstream(
+  const { checked, masked, worst } = await compareToUpstream(
     heroicons,
     (ir, name, style) => {
       const svg = reconstruct(fileFor(style, name), heroicons.sizeOf(style))
@@ -1109,12 +1109,12 @@ function heroiconsParity(label, reconstruct, fileFor) {
   for (const w of worst) assert.ok(w.diff <= 16, `${w.icon}: ${w.diff} pixels`)
 }
 
-test('heroicons: VectorDrawables render like the IR and the upstream SVG (316 x 4, each at its own size)', () => {
-  heroiconsParity('VectorDrawable', vectorDrawableToSvg, (style, name) => read(path.join(H[style].drawableDir, `${identifiers(heroicons, name, style).android.drawable}.xml`)))
+test('heroicons: VectorDrawables render like the IR and the upstream SVG (316 x 4, each at its own size)', async () => {
+  await heroiconsParity('VectorDrawable', vectorDrawableToSvg, (style, name) => read(path.join(H[style].drawableDir, `${identifiers(heroicons, name, style).android.drawable}.xml`)))
 })
 
-test('heroicons: Compose files render like the IR and the upstream SVG (316 x 4, each at its own size)', () => {
-  heroiconsParity('Compose', composeToSvg, (style, name) => read(path.join(H[style].composeDir, `${pascalCase(name)}.kt`)))
+test('heroicons: Compose files render like the IR and the upstream SVG (316 x 4, each at its own size)', async () => {
+  await heroiconsParity('Compose', composeToSvg, (style, name) => read(path.join(H[style].composeDir, `${pascalCase(name)}.kt`)))
 })
 
 test('heroicons: paint reaches both formats (outline stroke 1.5 round, solid fill with even-odd, no alpha)', () => {
@@ -1290,7 +1290,7 @@ test('phosphor: file counts, the core object and the Compose accessor', () => {
   assert.ok(kt.includes('name = "PhosphorIcons.Regular.Heart"'))
 })
 
-test('phosphor: the drawable and Compose size is 24 dp and the viewport is the 256 grid, in every file of every style', () => {
+test('phosphor: the drawable and Compose size is 24 dp and the viewport is the 256 grid, in every file of every style', async () => {
   assert.deepEqual(PSTYLES.map((s) => phosphor.sizeOf(s)), PSTYLES.map(() => PSIZE))
   for (const style of PSTYLES) {
     const sizes = new Set()
@@ -1305,9 +1305,9 @@ test('phosphor: the drawable and Compose size is 24 dp and the viewport is the 2
   }
 })
 
-function phosphorParity(label, reconstruct, fileFor) {
+async function phosphorParity(label, reconstruct, fileFor) {
   bothPaints = 0
-  const { checked, masked, worst } = compareToUpstream(
+  const { checked, masked, worst } = await compareToUpstream(
     phosphor,
     (ir, name, style) => reconstruct(fileFor(style, name), PSIZE),
     { size: 64, tolerance: 8 },
@@ -1319,12 +1319,12 @@ function phosphorParity(label, reconstruct, fileFor) {
   assert.deepEqual(worst, [], 'every icon of every style, duotone included, renders exactly like the upstream SVG')
 }
 
-test('phosphor: VectorDrawables render like the upstream SVG (1512 x 6, duotone included)', () => {
-  phosphorParity('VectorDrawable', vectorDrawableToSvg, pDrawable)
+test('phosphor: VectorDrawables render like the upstream SVG (1512 x 6, duotone included)', async () => {
+  await phosphorParity('VectorDrawable', vectorDrawableToSvg, pDrawable)
 })
 
-test('phosphor: Compose files render like the upstream SVG (1512 x 6, duotone included)', () => {
-  phosphorParity('Compose', composeToSvg, pCompose)
+test('phosphor: Compose files render like the upstream SVG (1512 x 6, duotone included)', async () => {
+  await phosphorParity('Compose', composeToSvg, pCompose)
 })
 
 test('phosphor duotone: no group overlaps, so nothing is rewritten; the 20% layer is one path painted under the primary', () => {
@@ -1540,14 +1540,14 @@ test('tabler: filled-and-stroked shapes keep both paints in both formats; the on
   for (const name of tabler.namesIn('filled')) assert.ok(!/android:(fill|stroke)Alpha=/.test(tDrawable('filled', name)) && !/(fill|stroke)Alpha = /.test(tCompose('filled', name)), name)
 })
 
-test('tabler: filled uses the even-odd fill rule where upstream does', () => {
+test('tabler: filled uses the even-odd fill rule where upstream does', async () => {
   assert.ok(tDrawable('filled', 'parking').includes('android:fillType="evenOdd"'))
   assert.ok(tCompose('filled', 'parking').includes('PathFillType.EvenOdd'))
 })
 
-function tablerParity(label, reconstruct, fileFor) {
+async function tablerParity(label, reconstruct, fileFor) {
   bothPaints = 0
-  const { checked, masked, worst } = compareToUpstream(tabler, (ir, name, style) => reconstruct(fileFor(style, name), TSIZE), { size: 64, tolerance: 8 })
+  const { checked, masked, worst } = await compareToUpstream(tabler, (ir, name, style) => reconstruct(fileFor(style, name), TSIZE), { size: 64, tolerance: 8 })
   assert.equal(checked, 5525 + 1056)
   assert.equal(masked, 0)
   assert.equal(bothPaints, 68, 'the filled-and-stroked shapes keep both paints')
@@ -1555,12 +1555,12 @@ function tablerParity(label, reconstruct, fileFor) {
   assert.deepEqual(worst, [], 'every icon of both styles renders exactly like the upstream SVG')
 }
 
-test('tabler: VectorDrawables render like the upstream SVG (5525 outline + 1056 filled)', () => {
-  tablerParity('VectorDrawable', vectorDrawableToSvg, tDrawable)
+test('tabler: VectorDrawables render like the upstream SVG (5525 outline + 1056 filled)', async () => {
+  await tablerParity('VectorDrawable', vectorDrawableToSvg, tDrawable)
 })
 
-test('tabler: Compose files render like the upstream SVG (5525 outline + 1056 filled)', () => {
-  tablerParity('Compose', composeToSvg, tCompose)
+test('tabler: Compose files render like the upstream SVG (5525 outline + 1056 filled)', async () => {
+  await tablerParity('Compose', composeToSvg, tCompose)
 })
 
 test('tabler: build scripts and licence files exist for every module (MIT, Paweł Kuna)', () => {
@@ -1796,7 +1796,7 @@ test('bootstrap: fill-only output, a constant opacity on one icon only, even-odd
   assert.ok(withEvenOdd.length > 300)
 })
 
-test('bootstrap: an outline icon and its -fill twin are two separate drawables and accessors', () => {
+test('bootstrap: an outline icon and its -fill twin are two separate drawables and accessors', async () => {
   assert.equal(bootstrap.fillTwinOf('heart'), 'heart-fill')
   for (const [outline, filled] of bootstrap.twinPairs.slice(0, 50)) {
     assert.notEqual(bDrawable(outline), bDrawable(filled), `${outline} and ${filled} differ`)
@@ -1805,10 +1805,10 @@ test('bootstrap: an outline icon and its -fill twin are two separate drawables a
   assert.ok(!bootstrap.names.includes('person-lines'), 'person-lines-fill has no twin')
 })
 
-function bootstrapParity(label, reconstruct, fileFor) {
+async function bootstrapParity(label, reconstruct, fileFor) {
   const options = literalOptions(bootstrap)
   const asPaths = []
-  const { checked, masked, worst } = compareToUpstream(
+  const { checked, masked, worst } = await compareToUpstream(
     bootstrap,
     (ir, name) => {
       const svg = reconstruct(fileFor(name), BSIZE)
@@ -1824,12 +1824,12 @@ function bootstrapParity(label, reconstruct, fileFor) {
   assert.deepEqual(worst, [], 'every icon renders exactly like the upstream SVG')
 }
 
-test('bootstrap: VectorDrawables render like the upstream SVG (all 2078 icons)', () => {
-  bootstrapParity('VectorDrawable', vectorDrawableToSvg, bDrawable)
+test('bootstrap: VectorDrawables render like the upstream SVG (all 2078 icons)', async () => {
+  await bootstrapParity('VectorDrawable', vectorDrawableToSvg, bDrawable)
 })
 
-test('bootstrap: Compose files render like the upstream SVG (all 2078 icons)', () => {
-  bootstrapParity('Compose', composeToSvg, bCompose)
+test('bootstrap: Compose files render like the upstream SVG (all 2078 icons)', async () => {
+  await bootstrapParity('Compose', composeToSvg, bCompose)
 })
 
 test('bootstrap: the gallery index and catalog are generated for the pack', () => {
@@ -2007,17 +2007,17 @@ test('material: fill-only output with the one fill paint, no stroke, no alpha, n
   assert.deepEqual(evenOdd, upstream, 'the even-odd rule reaches the drawable exactly where upstream has it (none in the current source)')
 })
 
-test('material: the source files have no paint, so the generated paint is the tint colour: black at full alpha', () => {
+test('material: the source files have no paint, so the generated paint is the tint colour: black at full alpha', async () => {
   const xml = noComments(mDrawable('outlined', 'home'))
   assert.ok(xml.includes('android:fillColor="#FF000000"') && !xml.includes('fillAlpha'))
   assert.ok(!material.readSvg('home', 'outlined').includes('fill='), 'upstream really has no fill attribute')
   assert.ok(mCompose('outlined', 'home').includes('fill = androidx.compose.ui.graphics.SolidColor(androidx.compose.ui.graphics.Color.Black)'))
 })
 
-function materialParity(label, reconstruct, fileFor) {
+async function materialParity(label, reconstruct, fileFor) {
   bothPaints = 0
   const asPaths = []
-  const { checked, masked, worst } = compareToUpstream(
+  const { checked, masked, worst } = await compareToUpstream(
     material,
     (ir, name, style) => reconstruct(fileFor(style, name), MSIZE),
     { size: 48, tolerance: 8 },
@@ -2030,12 +2030,12 @@ function materialParity(label, reconstruct, fileFor) {
   assert.deepEqual(worst, [], 'every icon of every style renders exactly like the upstream SVG (the translation puts the path where the viewBox origin does)')
 }
 
-test('material: VectorDrawables render like the upstream SVG (3945 x 6)', () => {
-  materialParity('VectorDrawable', vectorDrawableToSvg, mDrawable)
+test('material: VectorDrawables render like the upstream SVG (3945 x 6)', async () => {
+  await materialParity('VectorDrawable', vectorDrawableToSvg, mDrawable)
 })
 
-test('material: Compose files render like the upstream SVG (3945 x 6)', () => {
-  materialParity('Compose', composeToSvg, mCompose)
+test('material: Compose files render like the upstream SVG (3945 x 6)', async () => {
+  await materialParity('Compose', composeToSvg, mCompose)
 })
 
 test('material: a translation that is wrong by one unit is caught by the parity render (the harness does see the origin)', () => {

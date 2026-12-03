@@ -1,12 +1,99 @@
-# IconKit
+<div align="center">
 
-[![Code licence: MIT](https://img.shields.io/badge/code%20licence-MIT-blue.svg)](LICENSE)
+<h1>IconKit</h1>
 
-IconKit is a static icon library for iOS/macOS, Android and the web, generated from seven open-source icon sets (17,219 icons) by one Node program. The Swift package keeps each icon as an SVG in an asset catalog, the Android modules ship VectorDrawables and Compose `ImageVector`s, and the web packages ship tree-shakeable data, React components, SVG files and sprites. An AI agent skill (`skills/icon-kit`) searches the icons by meaning in English or Vietnamese and prints compile-checked snippets for each platform. Within a pack an icon has the same geometry on every platform.
+<p>
+  <strong>17,219 open-source icons from seven icon sets, as one library for iOS, macOS, Android and the web.</strong><br>
+  It comes with an AI agent skill that finds the right icon by meaning, in English or Vietnamese.
+</p>
 
-**Status: version 0.1.0.** Nothing is published to npm, Maven Central or any other registry yet, and the names `@iconkit/*` (npm) and `dev.iconkit` (Maven) are not reserved. Swift works today straight from the Git URL, because the generated `apple/Sources` is committed. Android and web output is git-ignored: you generate it from a clone (the steps are below).
+<p>
+  <a href="https://github.com/thuyetngocluong/IconKit/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/thuyetngocluong/IconKit/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/thuyetngocluong/IconKit/tags"><img alt="Release" src="https://img.shields.io/github/v/tag/thuyetngocluong/IconKit?label=release&color=0969da"></a>
+  <a href="LICENSE"><img alt="Code licence: MIT" src="https://img.shields.io/badge/code-MIT-0969da"></a>
+  <a href="#packs"><img alt="17,219 icons" src="https://img.shields.io/badge/icons-17%2C219-8250df"></a>
+  <a href="#packs"><img alt="7 icon sets" src="https://img.shields.io/badge/icon%20sets-7-8250df"></a>
+</p>
 
-Contents: [Packs](#packs) | [Quick start](#quick-start) ([iOS / macOS](#ios--macos-swiftpm), [Android](#android), [Web](#web)) | [AI skill](#ai-skill) | [Sample apps](#sample-apps) | [Building from source](#building-from-source) | [Adding an icon pack](#adding-an-icon-pack) | [Renaming the library](#renaming-the-library) | [Repository layout](#repository-layout) | [Licences, attribution and trademarks](#licences-attribution-and-trademarks) | [Verified and not verified](#verified-and-not-verified) | [Contributing](#contributing)
+<p>
+  <img alt="Swift 5.9+" src="https://img.shields.io/badge/Swift-5.9%2B-F05138?logo=swift&logoColor=white">
+  <img alt="SwiftUI, UIKit, AppKit" src="https://img.shields.io/badge/SwiftUI%20%C2%B7%20UIKit%20%C2%B7%20AppKit-0A84FF?logo=apple&logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
+  <img alt="Node.js 22+" src="https://img.shields.io/badge/Node.js-22%2B-5FA04E?logo=nodedotjs&logoColor=white">
+</p>
+
+<p>
+  <img alt="iOS 15+" src="https://img.shields.io/badge/iOS-15%2B-111111?logo=apple&logoColor=white">
+  <img alt="macOS 12+" src="https://img.shields.io/badge/macOS-12%2B-111111?logo=apple&logoColor=white">
+  <img alt="Android API 24+" src="https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white">
+  <img alt="Web: ESM, SVG, sprites" src="https://img.shields.io/badge/Web-ESM%20%C2%B7%20SVG%20%C2%B7%20sprites-E34F26?logo=html5&logoColor=white">
+  <img alt="AI agent skill" src="https://img.shields.io/badge/AI-agent%20skill-D97757">
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/preview-dark.svg">
+  <img src="docs/preview-light.svg" width="880" alt="Ten sample icons from each of the seven icon sets: Solar, Lucide, Heroicons, Phosphor, Tabler, Bootstrap Icons and Material Symbols">
+</picture>
+
+<p><sub>The same ten ideas in each set, drawn from the data the library ships. Solar icons by 480 Design (CC BY 4.0); the other sets are MIT, ISC or Apache-2.0: see <a href="#licences-attribution-and-trademarks">Licences</a>.</sub></p>
+
+<p>
+  <a href="#quick-start"><strong>Quick start</strong></a> ·
+  <a href="#packs">Packs</a> ·
+  <a href="#ai-skill">AI skill</a> ·
+  <a href="#sample-apps">Sample apps</a> ·
+  <a href="#building-from-source">Build from source</a> ·
+  <a href="#licences-attribution-and-trademarks">Licences</a>
+</p>
+
+</div>
+
+## Why IconKit
+
+- **One icon, every platform.** `map-pin` is `Image(lucide: .mapPin)` in SwiftUI, `LucideIcons.MapPin` in Compose, `@drawable/lucide_map_pin` in Android XML and `<MapPinIcon />` in React. The names follow one rule, so nothing has to be looked up twice.
+- **The same drawing everywhere.** Every platform's output is generated from one intermediate form of the upstream SVG, and the tests render every icon of every pack against the upstream file.
+- **You ship only what you use.** Each style is its own SwiftPM product and its own Gradle module, and the web packages are tree-shakeable down to a single icon (about half a kilobyte).
+- **Icons take your colour.** They are template images on Apple platforms, tintable vectors on Android and `currentColor` on the web, including the two-tone styles of Solar and Phosphor.
+- **An AI skill that does not invent names.** `skills/icon-kit` searches all seven sets by meaning ("giỏ hàng", "delete", "back arrow"), verifies the name offline and prints the snippet for your platform. It runs with Node alone: no network, no install.
+- **Licences handled.** The licence text of every icon set travels with each generated package, and `NOTICE` says which sets need a visible credit (only Solar does).
+
+## At a glance
+
+```swift
+import LucideIcons
+
+Image(lucide: .mapPin)
+    .foregroundStyle(.tint)
+```
+
+```kotlin
+import dev.iconkit.lucide.compose.LucideIcons
+import dev.iconkit.lucide.compose.MapPin
+
+Icon(imageVector = LucideIcons.MapPin, contentDescription = null)
+```
+
+```tsx
+import { MapPinIcon } from '@iconkit/icons-lucide/react/icons'
+
+<MapPinIcon size={20} color="crimson" />
+```
+
+```sh
+# ask the skill, in English or Vietnamese
+node skills/icon-kit/scripts/icons.mjs search "giỏ hàng" --pack lucide
+node skills/icon-kit/scripts/icons.mjs get shopping-cart --pack lucide --platform swiftui
+```
+
+> [!NOTE]
+> **Status: version 0.1.0.** Swift works today straight from the Git URL, because the generated `apple/Sources` is committed. Nothing is published to npm, Maven Central or any other registry yet (the names `@iconkit/*` and `dev.iconkit` are not reserved), and the Android and web output is git-ignored: you generate it from a clone, and the steps are below.
+
+IconKit is generated by one Node program from pinned upstream packages. The Swift package keeps each icon as an SVG in an asset catalog, the Android modules ship VectorDrawables and Compose `ImageVector`s, and the web packages ship tree-shakeable data, React components, SVG files and sprites.
+
+**Contents:** [Packs](#packs) | [Quick start](#quick-start) ([iOS / macOS](#ios--macos-swiftpm), [Android](#android), [Web](#web)) | [AI skill](#ai-skill) | [Sample apps](#sample-apps) | [Building from source](#building-from-source) | [Adding an icon pack](#adding-an-icon-pack) | [Renaming the library](#renaming-the-library) | [Repository layout](#repository-layout) | [Licences, attribution and trademarks](#licences-attribution-and-trademarks) | [Verified and not verified](#verified-and-not-verified) | [Contributing](#contributing)
 
 ## Packs
 
@@ -624,6 +711,7 @@ Some files name the library and are hand-written, so a rename needs a manual pas
 | `samples/apple`, `samples/web` | the SwiftUI and Vite + React galleries | yes |
 | `.claude-plugin/` | Claude Code marketplace and plugin manifests | yes |
 | `.github/` | CI workflow, issue and pull-request templates | yes |
+| `docs/` | the preview pictures at the top of this README, drawn by `node tools/readme-preview.mjs` | yes (generated by that script) |
 | `LICENSE`, `NOTICE` | code licence; artwork licences, credits and trademarks of every pack | yes |
 | `DESIGN.md`, `CONTRIBUTING.md`, `SECURITY.md` | design document, contribution rules, security policy | yes |
 
@@ -677,7 +765,7 @@ Not verified:
 - **Browsers other than Chrome.** Safari, Firefox and other engines were not tried.
 - **VoiceOver and TalkBack speech.** Tests check the accessibility label strings; nobody listened to a screen reader read them.
 - **Registries.** Nothing is published to a registry, so `npm install` and a Maven Central dependency are untested. The Claude Code plugin install, `npx skills add` and the Gemini and Codex install paths are checked against their documentation only.
-- **CI.** The workflow in `.github/workflows` has run on GitHub: generation is reproducible on Linux (a fresh clone regenerates the committed files byte for byte), and every test file passes there except `tools/test/ir.test.mjs`, which needs a 16 GB runner and had not run on GitHub when this was written (it runs in a public repository only). The Swift tests pass on the macOS runner through `xcodebuild`.
+- **CI.** The workflow in `.github/workflows` runs on GitHub for every push and pull request: generation is reproducible on Linux (a fresh clone regenerates the committed files byte for byte), the Node tests pass there in five shards, and the Swift tests pass on the macOS runner through `xcodebuild`.
 - **Node 18** for the skill CLI (the script declares it; Node 22 is what was run).
 - **The licence of the Material Symbols tag and category data** (see [Licences](#licences-attribution-and-trademarks)).
 
